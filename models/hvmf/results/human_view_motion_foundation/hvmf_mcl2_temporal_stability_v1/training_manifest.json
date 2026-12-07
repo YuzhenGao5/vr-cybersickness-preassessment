@@ -1,0 +1,6 @@
+{
+  "status": "COMPLETE",
+  "export_scope": "Inference provenance stub; no training metadata",
+  "original_binding_required": true,
+  "original_sha256": "27a127ff8e0f3707396095edca34273f6692d19773abdd2e399105f8b3a77a06"
+}

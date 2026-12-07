@@ -1,0 +1,153 @@
+{
+  "schema": "hvmf-collaboration-engineering-verification-1",
+  "status": "PASS",
+  "publication_status": "LOCAL_PREPARATION_ONLY_NOT_UPLOADED",
+  "training_calls": 0,
+  "new_scientific_evaluation": false,
+  "frozen_source_files_rechecked": 112,
+  "original_assets_unchanged": true,
+  "source_ast_checks": 78,
+  "inference_checkpoints": 14,
+  "retained_numeric_leaves_exact": 967,
+  "portable_generation": {
+    "plan": "demo/hvmf/plans/synthetic12.json",
+    "plan_binding": {
+      "bytes": 4451,
+      "sha256": "1b94241fd82edfc609d4e92a6bc850ebd8a5d41d7ee622039ba4a88d8c51c891"
+    },
+    "synthetic_initialization": true,
+    "raw_arrays_exact_against_original": true,
+    "repeat_exact": true,
+    "arrays": [
+      {
+        "name": "increments",
+        "dtype": "float64",
+        "shape": [
+          1,
+          8,
+          120,
+          2
+        ],
+        "bytes": 15360,
+        "sha256": "429a28d88d9804d9f6d2503937576cf4bc479479feddd85b3d6c3bff16cfa70a"
+      },
+      {
+        "name": "world_position",
+        "dtype": "float64",
+        "shape": [
+          1,
+          8,
+          120,
+          2
+        ],
+        "bytes": 15360,
+        "sha256": "f577eb41539a0b8f92deeca6d536b7de24b2cc2fa6d7bfcf84f166645f583a04"
+      },
+      {
+        "name": "uniform",
+        "dtype": "float64",
+        "shape": [
+          1,
+          8,
+          120
+        ],
+        "bytes": 7680,
+        "sha256": "63221f6127ebec6edd2160c49cfb0223cd9670221985c0ecae98675736bb1218"
+      },
+      {
+        "name": "normal",
+        "dtype": "float64",
+        "shape": [
+          1,
+          8,
+          120,
+          2
+        ],
+        "bytes": 15360,
+        "sha256": "5fa9ce8511d02642defc7a57c255b159e9d302a6caf952764a3772d7ec41996c"
+      },
+      {
+        "name": "initial_history",
+        "dtype": "float64",
+        "shape": [
+          20,
+          2
+        ],
+        "bytes": 320,
+        "sha256": "2bcaef6d895003a65cceca426526b69ff1ab4d4686a36d78d424553cf46fc6a1"
+      },
+      {
+        "name": "initial_position",
+        "dtype": "float64",
+        "shape": [
+          2
+        ],
+        "bytes": 16,
+        "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+      },
+      {
+        "name": "final_history",
+        "dtype": "float64",
+        "shape": [
+          8,
+          20,
+          2
+        ],
+        "bytes": 2560,
+        "sha256": "794a299e1b3d7741a14ef08ebadfb0d4456518140fa1e811c08ae72c4b1a66b2"
+      },
+      {
+        "name": "final_position",
+        "dtype": "float64",
+        "shape": [
+          8,
+          2
+        ],
+        "bytes": 128,
+        "sha256": "6dbd76af498682024d63e9d5682e5cb6c4bd93a9e85009aac399e21c5b2126ec"
+      }
+    ],
+    "member_ticks": 960,
+    "all_8_members_retained": true,
+    "request_and_state_logs_exact": true,
+    "continuous_history_position_and_random_cursor": true,
+    "private_workspace_read_attempts": 0,
+    "training_seed": 2902,
+    "noise_seed": 8401,
+    "increments_float64_sha256": "429a28d88d9804d9f6d2503937576cf4bc479479feddd85b3d6c3bff16cfa70a",
+    "weights_unchanged": true,
+    "cpu_seconds_final_command": 5.796875,
+    "wall_seconds_final_command": 6.605453299998771
+  },
+  "event_interface": {
+    "member_ticks": 672,
+    "original_interface": "Runner.event_run/JOINT_RETURN/CONTINUOUS_HORIZON",
+    "explicit_synthetic_namespace": true,
+    "private_workspace_read_attempts": 0,
+    "weights_unchanged": true,
+    "all_members_succeeded_in_this_fixture": true,
+    "failed_release_newly_exercised": false,
+    "STATE_BRIDGE_exercised": false
+  },
+  "repository_regression": {
+    "existing_unittests_passed": 42,
+    "failed": 0,
+    "command": "python -m unittest scripts.test_unity_parser scripts.test_compile_scene_agent_contract scripts.test_generic_scene_agent_collision scripts.test_generic_scene_agent_interaction_lock scripts.test_scene_agent_terminal_acceptance -q"
+  },
+  "unity": "See unity_source_preservation.json and UNITY_SHARED_PLAYBACK_VALIDATION.json for actual build/playback checks. Existing original module hashes remain intact.",
+  "environment": {
+    "python": "3.11.5",
+    "torch": "2.7.0+cu118",
+    "numpy": "1.24.3",
+    "os": "Windows",
+    "device": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "other_platforms_verified": false
+  },
+  "limitations": [
+    "No disk checkpoint/resume API or hard realtime service was added.",
+    "The short example is an installation check, not a human benchmark or new scientific acceptance.",
+    "Original 60-second real initialization stays private, so its target-only plan is not standalone regeneration input.",
+    "An initial test harness placed under the denied workspace was blocked while PyTorch read its stack source. Moving the test harness outside that workspace resolved the harness-only issue; both final model commands had zero forbidden reads.",
+    "One legacy unused evaluation label key was additionally anonymized after first inference; the final repeat remained exact."
+  ]
+}

@@ -98,3 +98,16 @@ release-packages/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Reviewed HVMF inference-only export (exact allowlist checked by release tooling).
+# This does not authorize historical checkpoints, data, or experiment outputs.
+!models/hvmf/
+!models/hvmf/**
+demo/UnityNormalHmdAgentDemo/Assets/StreamingAssets/HvmfDemo1/
+demo/UnityNormalHmdAgentDemo/Assets/StreamingAssets/HvmfDemo1.meta
+demo/hvmf/Generated/
+demo/UnityNormalHmdAgentDemo/Assets/StreamingAssets.meta
+.venv-hvmf/
+runs/
+# Earlier local viewer check retained locally; the later verified receipt is shared.
+demo/hvmf/Viewer/checks/20261206_215946/

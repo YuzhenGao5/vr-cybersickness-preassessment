@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "models": {
+    "FLEX_SELECTIVE_fold0_seed2901": {
+      "checkpoint": "checkpoints/FLEX_SELECTIVE_fold0_seed2901.pt",
+      "binding": {
+        "bytes": 313732,
+        "sha256": "c5eb7677c54f6f38cec629b9577f5ade05eefe67f63538a47f860e2618de38fc"
+      },
+      "selected_step": 3000
+    },
+    "FLEX_SELECTIVE_fold0_seed2902": {
+      "checkpoint": "checkpoints/FLEX_SELECTIVE_fold0_seed2902.pt",
+      "binding": {
+        "bytes": 313732,
+        "sha256": "06800e1c4e0d890607984ecb9819c18e988be3bc58b6d3570c5a4f6f904b8b8f"
+      },
+      "selected_step": 3000
+    }
+  }
+}

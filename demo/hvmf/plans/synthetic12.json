@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "hvmf-demo1-plan-1",
+  "planId": "synthetic_straight12",
+  "fold": 0,
+  "trainingSeed": 2902,
+  "noiseSeed": 8401,
+  "members": 8,
+  "totalTicks": 120,
+  "initialHistory": [
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ],
+    [
+      0.0,
+      0.06
+    ]
+  ],
+  "initialPosition": [
+    0.0,
+    0.0
+  ],
+  "sourceScale": 0.04152921097194805,
+  "localRadius": 0.023660651185427786,
+  "macroRadius": 0.0724774988094423,
+  "unitsPerL": 1.0,
+  "sourceUnits": "L",
+  "translationMode": "frozen_model_inference",
+  "parser": "structured_plan",
+  "initialHistoryOrigin": "Mathematically constructed constant increments; not a human excerpt.",
+  "planSemantics": "Five predeclared absolute targets at original2.4s deadlines; terminal three chord windows plus frozen path cap; engineering interface check.",
+  "controlPlan": {
+    "planId": "synthetic_straight12",
+    "title": "Synthetic12s interface fixture",
+    "source": "predeclared_before_generation",
+    "initialPosition": [
+      0.0,
+      0.0
+    ],
+    "coordinateFrame": "world_XZ_+Z_forward_+X_right",
+    "speedSemantics": "terminal_three_0.3s_chord_windows_plus_Q95_path_cap",
+    "selection": "all8members; member0 default predeclared",
+    "syntheticInitialHistory": true
+  },
+  "requests": [
+    {
+      "requestId": "straight12/task0/revision0",
+      "taskIndex": 0,
+      "revision": 0,
+      "visibleTick": 0,
+      "deadlineTick": 24,
+      "target": [
+        0.0,
+        1.44
+      ],
+      "speedLow": 0.55,
+      "speedHigh": 0.65,
+      "positionActive": true,
+      "replacement": false,
+      "description": "Predeclared straight request",
+      "phaseLabel": "SUSTAINED_FORWARD",
+      "plannedDirectionX": 0.0,
+      "plannedDirectionZ": 1.0,
+      "hasPlannedDirection": true
+    },
+    {
+      "requestId": "straight12/task1/revision0",
+      "taskIndex": 1,
+      "revision": 0,
+      "visibleTick": 24,
+      "deadlineTick": 48,
+      "target": [
+        0.0,
+        2.88
+      ],
+      "speedLow": 0.55,
+      "speedHigh": 0.65,
+      "positionActive": true,
+      "replacement": false,
+      "description": "Predeclared straight request",
+      "phaseLabel": "SUSTAINED_FORWARD",
+      "plannedDirectionX": 0.0,
+      "plannedDirectionZ": 1.0,
+      "hasPlannedDirection": true
+    },
+    {
+      "requestId": "straight12/task2/revision0",
+      "taskIndex": 2,
+      "revision": 0,
+      "visibleTick": 48,
+      "deadlineTick": 72,
+      "target": [
+        0.0,
+        4.32
+      ],
+      "speedLow": 0.55,
+      "speedHigh": 0.65,
+      "positionActive": true,
+      "replacement": false,
+      "description": "Predeclared straight request",
+      "phaseLabel": "SUSTAINED_FORWARD",
+      "plannedDirectionX": 0.0,
+      "plannedDirectionZ": 1.0,
+      "hasPlannedDirection": true
+    },
+    {
+      "requestId": "straight12/task3/revision0",
+      "taskIndex": 3,
+      "revision": 0,
+      "visibleTick": 72,
+      "deadlineTick": 96,
+      "target": [
+        0.0,
+        5.76
+      ],
+      "speedLow": 0.55,
+      "speedHigh": 0.65,
+      "positionActive": true,
+      "replacement": false,
+      "description": "Predeclared straight request",
+      "phaseLabel": "SUSTAINED_FORWARD",
+      "plannedDirectionX": 0.0,
+      "plannedDirectionZ": 1.0,
+      "hasPlannedDirection": true
+    },
+    {
+      "requestId": "straight12/task4/revision0",
+      "taskIndex": 4,
+      "revision": 0,
+      "visibleTick": 96,
+      "deadlineTick": 120,
+      "target": [
+        0.0,
+        7.199999999999999
+      ],
+      "speedLow": 0.55,
+      "speedHigh": 0.65,
+      "positionActive": true,
+      "replacement": false,
+      "description": "Predeclared straight request",
+      "phaseLabel": "SUSTAINED_FORWARD",
+      "plannedDirectionX": 0.0,
+      "plannedDirectionZ": 1.0,
+      "hasPlannedDirection": true
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "hvmf-branch-document-projection-1",
+  "date": "2026-12-07",
+  "source_local_package_date": "2026-12-06",
+  "original_archives_modified": false,
+  "original_research_validation_retained": true,
+  "partner_existing_documents_modified": false,
+  "original_root_readme_patch_omitted": true,
+  "original_root_agents_relocated_to": [
+    "docs/hvmf/AGENTS.md",
+    "scripts/hvmf_motion_engine/AGENTS.md"
+  ],
+  "changed_new_hvmf_documents": {
+    "demo/hvmf/README.md": {
+      "original": {
+        "bytes": 5686,
+        "sha256": "5b8846a80745642d740ba211b0cc468655b80fc3a05ca98e67fb143c017247df"
+      },
+      "branch": {
+        "bytes": 5965,
+        "sha256": "80be48c77152c36dc1f3bc1a069afa3d7b911f175d3857d7b4c4de4927b41848"
+      },
+      "change": "Publication-status/context clarification only; numerical scientific results unchanged."
+    },
+    "docs/hvmf/LOCAL_HANDOFF_STATUS.md": {
+      "original": {
+        "bytes": 2927,
+        "sha256": "e33cb24a62bcea8ce042c2bd4a5fa8679bab71d3bc7b546f640eec54ae9e1038"
+      },
+      "branch": {
+        "bytes": 3209,
+        "sha256": "870b119c879f3e5b41d3d0b1a86e21ade01b94adaff9b0d7c82d0ee62f32c397"
+      },
+      "change": "Publication-status/context clarification only; numerical scientific results unchanged."
+    },
+    "docs/hvmf/NEXT_STEPS.md": {
+      "original": {
+        "bytes": 6930,
+        "sha256": "944057c30ace9386a38771596ee249162179a2de5df00b8334d640e2ee90b6a8"
+      },
+      "branch": {
+        "bytes": 7012,
+        "sha256": "1a101871a8c95e2f5d42d055da19debb437f04675fda4ce978e2da2c7b62ed72"
+      },
+      "change": "Publication-status/context clarification only; numerical scientific results unchanged."
+    },
+    "docs/hvmf/README_RESEARCH_EVIDENCE.md": {
+      "original": {
+        "bytes": 2193,
+        "sha256": "929f077e5e324829dc3f47e405a35d6969c7d8313f9119fe5bbd6d94d679a11e"
+      },
+      "branch": {
+        "bytes": 2507,
+        "sha256": "5713380a266bab033c6c5eeb4b1f18d9f82e292ea2bfce2231af0c8edc049d0e"
+      },
+      "change": "Publication-status/context clarification only; numerical scientific results unchanged."
+    },
+    "docs/hvmf/RESEARCH_OVERVIEW.md": {
+      "original": {
+        "bytes": 32506,
+        "sha256": "ac305b82bc931a4cca906b7591b34d45640a32cdf628be991422188439be5768"
+      },
+      "branch": {
+        "bytes": 32584,
+        "sha256": "f9b9cdfdbdfff75af7a8974a6b720a83a14a9149d6e9fcdb8b5eebd1dcdfc493"
+      },
+      "change": "Publication-status/context clarification only; numerical scientific results unchanged."
+    },
+    "docs/hvmf/SHARING_AND_PROVENANCE.md": {
+      "original": {
+        "bytes": 5302,
+        "sha256": "18c0209ee1d8be0e9f02fe813bfa5602b0e4e463b2255ff4161303b9faad7c64"
+      },
+      "branch": {
+        "bytes": 5475,
+        "sha256": "3e7777d8e327054c84354580994093c77531f0c3a66306c12fa8e9dd0691ad4f"
+      },
+      "change": "Publication-status/context clarification only; numerical scientific results unchanged."
+    }
+  },
+  "unchanged_runtime_model_plan_and_clip_files": 166,
+  "training_or_generation": 0,
+  "note": "The historical research_validation.json binds its original extraction drafts. This projection and the current release manifest bind branch wording; neither claims fresh scientific replication."
+}

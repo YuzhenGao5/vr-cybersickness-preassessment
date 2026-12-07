@@ -1,0 +1,12 @@
+{
+  "outer_models": {
+    "GT_fold0_seed1701": {
+      "checkpoint": "checkpoints/GT_fold0_seed1701_complete.pt",
+      "binding": {
+        "bytes": 10459,
+        "sha256": "1acd93a7697bf4295d6f5a0c7063d6ad9842d3845edf3a2cb575e71add12af0b"
+      }
+    }
+  },
+  "status": "COMPLETE"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "classifiers": {
+    "C_fold0": {
+      "path": "middle_classifiers/C_fold0.json",
+      "binding": {
+        "bytes": 12936,
+        "sha256": "8a07462a74de1faca24bb654563abc13644570af8031f52cbd8fcedbf61f676b"
+      }
+    }
+  },
+  "speed_heads": {
+    "C_fold0": {
+      "checkpoint": "middle_checkpoints/C_fold0_selected.pt",
+      "binding": {
+        "bytes": 33995,
+        "sha256": "cb68734798d42c0a4471502a4f529f07e8d3634af9a83be5694e39c39d71e7c1"
+      }
+    }
+  }
+}

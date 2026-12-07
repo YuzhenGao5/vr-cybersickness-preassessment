@@ -1,0 +1,43 @@
+{
+  "status": "ENGINEERING_INTERFACE_EXECUTED",
+  "family": "JOINT_RETURN",
+  "variant": "CONTINUOUS_HORIZON",
+  "fold": 0,
+  "trainingSeed": 2902,
+  "namespace": "HVMF-COLLAB/engineering-event-v1/noise8401",
+  "ticksPerMember": 84,
+  "members": 8,
+  "syntheticHistory": true,
+  "scientificEvaluation": false,
+  "finalFailure": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "originalFailureCodesPreserved": true,
+  "weightsUnchanged": true,
+  "optimizerUpdates": 0,
+  "ledger": {
+    "actual_generated_motion_ticks": 672,
+    "attempted_motion_ticks": 672,
+    "selected_sample_rows": 672,
+    "joint_block_draw_rows": 112,
+    "encoder_rows": 672,
+    "organizer_rows": 0,
+    "speed_head_rows": 0,
+    "spatial_head_rows": 0,
+    "legacy_step_density_rows": 0,
+    "packet_forward_rows": 112,
+    "feedback_head_rows": 672,
+    "optimizer_updates": 0,
+    "conditioned_packet_rows": 64
+  },
+  "rawFileSha256": "c382e89068f5319a0009f5073c5ca8dd5590ef1087105bab108f3751fa82944d"
+}

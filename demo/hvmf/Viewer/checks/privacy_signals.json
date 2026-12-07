@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "clips": 16,
+  "appSha256": "6b8fc8ecb8beff7bb929999d8ee685e3636d54b8e7f6829c805aebbb124eface",
+  "checks": [
+    "valid explicit availability for every numeric metric",
+    "t0 velocity/direction absent",
+    "first3 chord/path absent",
+    "first3 jerk absent",
+    "generated speed from t0.1 retained",
+    "generated jerk from t0.3 retained",
+    "missing plot values stay null"
+  ],
+  "browserVisualCheck": "PASS; see checks timestamped verification and screenshots"
+}

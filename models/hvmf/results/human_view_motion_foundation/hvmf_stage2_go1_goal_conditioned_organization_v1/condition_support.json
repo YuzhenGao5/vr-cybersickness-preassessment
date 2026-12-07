@@ -1,0 +1,64 @@
+{
+  "original_GT_support": [
+    {
+      "fold": 0,
+      "class": 0,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 1,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 2,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 3,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 4,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 5,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 6,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 7,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 8,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 9,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 10,
+      "available": true
+    },
+    {
+      "fold": 0,
+      "class": 11,
+      "available": true
+    }
+  ]
+}

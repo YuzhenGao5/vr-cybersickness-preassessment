@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "models": {
+    "C_fold0": {
+      "checkpoint": "adapter_checkpoints/C_fold0_best.pt",
+      "binding": {
+        "bytes": 39251,
+        "sha256": "1080291cd59b642b24d4aed1617b8b23bd3d809e20450e6f76f8691a99aa871e"
+      }
+    }
+  }
+}

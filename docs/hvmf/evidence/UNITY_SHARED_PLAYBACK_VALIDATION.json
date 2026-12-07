@@ -1,0 +1,148 @@
+{
+  "status": "PASS_NUMERICAL_AND_VISIBLE_FIXED_RECHECK",
+  "scope": "Local collaborative handoff verification only; no new model, data, optimization, or scientific acceptance.",
+  "sharedClipId": "generated_ordinary_walk60_training2902_noise8301_member0_MCL8",
+  "sharedClipSha256": "625a287d894b4c8a7fa7926b8d053011b687e7c8069aa955cf0061b94a138bf0",
+  "runs": [
+    {
+      "headingMode": "movement_follow",
+      "status": "PASS",
+      "completionStatus": "COMPLETE",
+      "completionReason": "full_clip_played",
+      "durationSeconds": 60.0,
+      "wallSeconds": 60.044187599206346,
+      "frames": 3603,
+      "seekEpochs": 0,
+      "maxAbsoluteErrors": {
+        "root_mapping": 9.514138668009764e-07,
+        "camera_horizontal": 0.0,
+        "camera_vertical": 2.3841857821338408e-08,
+        "q_norm": 7.431049287021096e-08,
+        "head_slerp": 8.687028846848799e-06,
+        "camera_rotation_composition": 5.960464477539063e-08,
+        "expected_mapping_log": 8.881784197001252e-15
+      },
+      "headingReplay": {
+        "status": "PASS",
+        "maxYawErrorDegrees": 9.444409550951605e-05,
+        "maxAngularVelocityDifference": 0.00019121409603783945,
+        "sourceIndicesAndCausalChordVerified": true
+      },
+      "availabilityMatchesEverySourceKnot": true,
+      "missingSignedVelocitiesAreNull": true,
+      "unavailableFrames": {
+        "incrementAvailable": 8,
+        "velocityAvailable": 8,
+        "accelerationAvailable": 14,
+        "jerkAvailable": 20,
+        "chordSpeed3Available": 20,
+        "pathSpeed3Available": 20
+      },
+      "realDeviceTracking": false,
+      "extraHeadApplied": false,
+      "all25RequestsObserved": true,
+      "normalEndpointExitObserved": true
+    },
+    {
+      "headingMode": "fixed",
+      "status": "PASS",
+      "completionStatus": "COMPLETE",
+      "completionReason": "full_clip_played",
+      "durationSeconds": 60.0,
+      "wallSeconds": 60.04236060090703,
+      "frames": 3603,
+      "seekEpochs": 0,
+      "maxAbsoluteErrors": {
+        "root_mapping": 9.528652746837452e-07,
+        "camera_horizontal": 0.0,
+        "camera_vertical": 2.3841857821338408e-08,
+        "q_norm": 0.0,
+        "head_slerp": 8.999167904848865e-06,
+        "camera_rotation_composition": 0.0,
+        "expected_mapping_log": 7.105427357601002e-15
+      },
+      "headingReplay": {
+        "status": "PASS",
+        "maxYawErrorDegrees": 8.745566935886018e-05,
+        "maxAngularVelocityDifference": 0.00018834299469716598,
+        "sourceIndicesAndCausalChordVerified": true
+      },
+      "availabilityMatchesEverySourceKnot": true,
+      "missingSignedVelocitiesAreNull": true,
+      "unavailableFrames": {
+        "incrementAvailable": 8,
+        "velocityAvailable": 8,
+        "accelerationAvailable": 14,
+        "jerkAvailable": 20,
+        "chordSpeed3Available": 20,
+        "pathSpeed3Available": 20
+      },
+      "realDeviceTracking": false,
+      "extraHeadApplied": false,
+      "all25RequestsObserved": true,
+      "normalEndpointExitObserved": true
+    }
+  ],
+  "pair": {
+    "status": "PASS",
+    "clipId": "generated_ordinary_walk60_training2902_noise8301_member0_MCL8",
+    "sharedClipSha256": "625a287d894b4c8a7fa7926b8d053011b687e7c8069aa955cf0061b94a138bf0",
+    "framesFollow": 3603,
+    "framesFixed": 3603,
+    "durationSeconds": 60,
+    "realTimeSampling": true,
+    "rawGeneratedTrajectoryBytesEqual": true,
+    "privateHeadNativeStreamEqual": true,
+    "privateHeadStreamPublished": false,
+    "mappingAndConfigurationEqual": true,
+    "exactCommonModelTimesCompared": 2,
+    "exactCommonModelTimes": [
+      0.0,
+      60.0
+    ],
+    "sharedTimeRootTaskAndCandidateEqual": true,
+    "allOtherFramesIndependentlyCheckedAgainstSameRawPiecewiseLinearTrajectory": true,
+    "frameByFrameEqualClaimed": false,
+    "reason": "Independent real-time runs sample slightly different model times; equal frame counts do not establish a locked-clock pair.",
+    "extraHeadApplied": false,
+    "rotationOnlyContract": "Previous unchanged algorithm03 evidence retained; no new three-mode experiment."
+  },
+  "viewerActualLogImport": {
+    "status": "PASS",
+    "checks": 19,
+    "bothRealRunsLoaded": true,
+    "clipAndHeadingConfigHashesMatched": true,
+    "quaternionCompositionChecked": true,
+    "noFabricatedUnityData": true
+  },
+  "visualEvidence": {
+    "earlierHiddenFollowRun": "FAILED_BLACK_CAPTURES: all7 identical black PNGs retained privately; not visual evidence",
+    "visibleFixedRun": "PASS: directly inspected t0 N/A, t0.3 recovered generated metrics, and t30 actual scene/plan/path display",
+    "screenshots": [
+      {
+        "file": "unity_shared_t0_missing_metrics.png",
+        "bytes": 406442,
+        "sha256": "dfa4118b77358b7ca9f8487308623014f0de8f7c65e252832736f57edbc678f7"
+      },
+      {
+        "file": "unity_shared_fixed_t30.png",
+        "bytes": 410817,
+        "sha256": "a8f27370fe1a90a564f0b9269510c6820559082438d3506c24ba5690dab3459f"
+      }
+    ]
+  },
+  "privacy": {
+    "rawLogsPublished": false,
+    "headNativePublished": false,
+    "realInitializationPublished": false,
+    "privatePathsPublished": false,
+    "sharedScreenshotCount": 2
+  },
+  "limitations": [
+    "Independent real-time render times differ; only0 and60 seconds exactly coincide, so no all-frame bitwise equality claim. Each frame was independently checked against the same unchanged raw trajectory.",
+    "Fixed screenshot demonstrates the fixed view; unchanged algorithm03 evidence covers previous mode switching. No new UI experiment was run.",
+    "N/A means deliberate removal of real-history-dependent metrics; generated trajectory positions remain unchanged.",
+    "No cybersickness, comfort or full human-motion scientific acceptance is established.",
+    "Prior hidden screenshot failure remains recorded; original runtime logs remain in ignored Generated."
+  ]
+}

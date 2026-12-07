@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "models": {
+    "B_fold0": {
+      "checkpoint": "subgoal_checkpoints/B_fold0_best.pt",
+      "binding": {
+        "bytes": 35731,
+        "sha256": "e87a55310f0511548261cb25eff3ca5c5c01423375f3ee651489120192246a7a"
+      }
+    }
+  }
+}

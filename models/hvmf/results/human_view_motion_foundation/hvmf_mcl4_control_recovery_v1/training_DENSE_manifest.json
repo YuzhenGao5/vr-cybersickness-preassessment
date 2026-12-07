@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "models": {
+    "DENSE_fold0_seed2901": {
+      "checkpoint": "checkpoints/DENSE_fold0_seed2901/step0800.pt",
+      "binding": {
+        "bytes": 36257,
+        "sha256": "44027ee3f2d15d6733f146ac91593621edff8e110ab0531abe6c6d73bfd17d27"
+      },
+      "selected_step": 800
+    },
+    "DENSE_fold0_seed2902": {
+      "checkpoint": "checkpoints/DENSE_fold0_seed2902/step0800.pt",
+      "binding": {
+        "bytes": 36257,
+        "sha256": "c8c7baf08ae3ed3bb56b97975d0a6312e90d9afa88e49a23109364cd8934827b"
+      },
+      "selected_step": 800
+    }
+  }
+}

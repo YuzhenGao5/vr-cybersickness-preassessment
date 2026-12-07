@@ -33,3 +33,16 @@ models/unity_decision_brain_v0_unity.json whitespace=-blank-at-eol
 *.jpg binary
 *.jpeg binary
 *.png binary
+
+# HVMF provenance and load bindings refer to exact bytes, including line endings.
+models/hvmf/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+models/hvmf/**/*.pt binary
+demo/hvmf/Config/** -text
+demo/hvmf/Trajectories/** -text
+demo/hvmf/plans/** -text
+docs/hvmf/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+scripts/hvmf_motion_engine/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+scripts/verify_hvmf_package.py -text
+demo/hvmf/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1.meta -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

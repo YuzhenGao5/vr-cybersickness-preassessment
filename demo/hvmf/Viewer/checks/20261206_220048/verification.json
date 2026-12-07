@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "no_fabricated_unity_before_import",
+      "passed": true
+    },
+    {
+      "name": "all_16_clips_load",
+      "passed": true
+    },
+    {
+      "name": "new_predeclared60_default",
+      "passed": true
+    },
+    {
+      "name": "history_velocity_NA_not_zero",
+      "passed": true
+    },
+    {
+      "name": "first3_chord_path_NA",
+      "passed": true
+    },
+    {
+      "name": "generated_speed_available",
+      "passed": true
+    },
+    {
+      "name": "N_A_visible_in_actual_DOM",
+      "passed": true
+    },
+    {
+      "name": "old48_member3_failure_preserved",
+      "passed": true
+    },
+    {
+      "name": "actual_browser_animation_advances",
+      "passed": true
+    },
+    {
+      "name": "narrow430_no_document_overflow",
+      "passed": true
+    },
+    {
+      "name": "no_javascript_runtime_errors",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "checks/20261206_220048/privacy_t0_NA.png",
+      "binding": {
+        "bytes": 209916,
+        "sha256": "e6775b682e9321c3cf02d239cee3232e83d37c04024f453752196fc612c1cff6"
+      }
+    },
+    {
+      "path": "checks/20261206_220048/new60_plan_current.png",
+      "binding": {
+        "bytes": 211387,
+        "sha256": "cf85cb6b26d600075b1924d402efc29955b4ac6cbd049090b31ea87030394538"
+      }
+    },
+    {
+      "path": "checks/20261206_220048/new60_raw_signals.png",
+      "binding": {
+        "bytes": 241711,
+        "sha256": "da5ba5c47d23a33d8a20103cdc949253eb9aa82800f957540d8c418b0e962658"
+      }
+    },
+    {
+      "path": "checks/20261206_220048/old48_member3_failed.png",
+      "binding": {
+        "bytes": 199668,
+        "sha256": "92135b1520761c8b68727e37c2b070ab3046d27bc8f5f073606f3175ad07085a"
+      }
+    },
+    {
+      "path": "checks/20261206_220048/new_viewer_narrow430.png",
+      "binding": {
+        "bytes": 65747,
+        "sha256": "309074614bc0dbceb50b22231345cb2f360c18c4c0c901d26ffedbf3325fe583"
+      }
+    }
+  ],
+  "new_model_calls": 0,
+  "new_motion_samples": 0,
+  "browser_process_owned_by_root": true,
+  "import_only": false,
+  "inputs": {
+    "app.js": {
+      "bytes": 42602,
+      "sha256": "6b8fc8ecb8beff7bb929999d8ee685e3636d54b8e7f6829c805aebbb124eface"
+    },
+    "index.html": {
+      "bytes": 8925,
+      "sha256": "2e094714a41ee63541af34ec52289ea4a79d02509bf17f8b2cbef8428e1aa4b4"
+    },
+    "style.css": {
+      "bytes": 3335,
+      "sha256": "3443e019cbbde5b7d25b0b1c7e400c92a3d2523089917990327d5abb74e932a1"
+    },
+    "catalog.js": {
+      "bytes": 24777,
+      "sha256": "33a2d525c0ae39ffa66831accccfcdafd4c2cc02e565de78da090fc99a726e87"
+    },
+    "viewer_manifest.json": {
+      "bytes": 4064,
+      "sha256": "df766ec264c3260fdf37605594e98c6c07d8e8044efc035b1804a187cf8eb24e"
+    }
+  },
+  "loaded_objects": {
+    "clips": 16,
+    "knots": 8656
+  },
+  "raw_peaks": {
+    "speed": 1.2404458197491397,
+    "acceleration": 5.322504107150813,
+    "jerk": 85.3069759134939
+  },
+  "runtime_exceptions": [],
+  "cpu_seconds": 0.203125,
+  "wall_seconds": 1.3001241000019945,
+  "browser_cpu_seconds": "Owned and accounted separately by root"
+}

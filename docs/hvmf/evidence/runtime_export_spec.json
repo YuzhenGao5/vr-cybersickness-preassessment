@@ -1,0 +1,562 @@
+{
+  "schema": "hvmf-runtime-export-spec-1",
+  "status": "SOURCE_KEYS_VERIFIED_NO_MODEL_EXECUTION",
+  "scope": "fold0; training seeds2901/2902; ordinary plan plus event mechanisms; no historical dataset export",
+  "checkpoint_rules": [
+    {
+      "path": "results/human_view_motion_foundation/gru_mdn_v1_3_budget_extension_v1/checkpoints/fold0_seed1701_outer_complete.pt",
+      "keep_leaf_paths": [
+        "model",
+        "scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "f162a56bb19f47ea8779a2d7f41b5dd5f9f3dab58510c3ee3fb247264781ee51",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_i2_goal_trend_execution_v1/checkpoints/GT_fold0_seed1701_complete.pt",
+      "keep_leaf_paths": [
+        "adapter"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "aaecdd9210cfb96ab84bd9ef0f42c47211d296a34bc73160ed3c81997dd9fabd",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/checkpoints/FLEX_SELECTIVE_fold0_seed2901.pt",
+      "keep_leaf_paths": [
+        "parent_state",
+        "parent_normalization.center",
+        "parent_normalization.scale",
+        "selected_state"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "51d1e37f18051aa057e31e0cb2ad29a9d0062f4501ee013372d9755ff9041986",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/checkpoints/FLEX_SELECTIVE_fold0_seed2902.pt",
+      "keep_leaf_paths": [
+        "parent_state",
+        "parent_normalization.center",
+        "parent_normalization.scale",
+        "selected_state"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "8d92b7221390b21f262fdb574349597e150a80e0c442cacbebe85fda0728705a",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/checkpoints/DENSE_fold0_seed2901/step0800.pt",
+      "keep_leaf_paths": [
+        "selected_state",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "8a82fed8f8d9038be9d8e5093bc1a94a8012fcc5d68e4a5c25ecd736353cb4d5",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/checkpoints/DENSE_fold0_seed2902/step0800.pt",
+      "keep_leaf_paths": [
+        "selected_state",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "8683acbc5833982af83d1c46c419e538c60e0269032c380254cd1c17a0d28c76",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/checkpoints/POSITION_fold0_seed2901/step0400.pt",
+      "keep_leaf_paths": [
+        "state"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "5df4257451c1e54bda059b7870d729aa738ce55358ff3dda3edff504a645af55",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/checkpoints/POSITION_fold0_seed2902/step0400.pt",
+      "keep_leaf_paths": [
+        "state"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "95d9073c25460b57bae3961bfd22f25866dc85bffbaab08a548a8f5fdc38aff5",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/adapter_checkpoints/B_fold0_best.pt",
+      "keep_leaf_paths": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "8fe16bc4c5fed5621953ee2a4aa9ac0765eacec072c21e670643e0da780e081c",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/adapter_checkpoints/C_fold0_best.pt",
+      "keep_leaf_paths": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "26954c16b6bd4c3918242d91eaab2657d014841d3e6ea949ad98c8fdeb28c990",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_checkpoints/C_fold0_selected.pt",
+      "keep_leaf_paths": [
+        "head",
+        "normalization.center",
+        "normalization.scale",
+        "normalization.target_scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "d181c752e7ad2eaa08115e1019614f5c9275e4140e37967afe1e489ad6876a4a",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2j2_joint_execution_v1/adapter_checkpoints/J_fold0_best.pt",
+      "keep_leaf_paths": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "753f91559c818759b6574875e676f9b876d97eb2fea54d16b3f8fab033b5f954",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/adapter_checkpoints/C_fold0_best.pt",
+      "keep_leaf_paths": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "9c73d038ac6cec8876f95d68b3d0dacaa46eba480dfaf955341405d5bc73fccf",
+      "require_exact_retained_tensors": true
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/subgoal_checkpoints/B_fold0_best.pt",
+      "keep_leaf_paths": [
+        "head",
+        "normalization.center",
+        "normalization.scale",
+        "normalization.target_scale"
+      ],
+      "optional_identity_keys": [
+        "schema",
+        "status",
+        "arm",
+        "architecture",
+        "fold",
+        "seed",
+        "training_seed",
+        "step",
+        "selected_step",
+        "selected_epoch"
+      ],
+      "source_sha256": "b0712b08eb6c0d2860184bafb8041c1565fbec0259d53509b6cc03f373afea69",
+      "require_exact_retained_tensors": true
+    }
+  ],
+  "json_rules": [
+    {
+      "path": "results/human_view_motion_foundation/gru_mdn_v1_5_behavior_factorized_v1/foundation_checkpoint_manifest.json",
+      "keep_leaf_paths": [
+        "fold0_seed1701_outer.path",
+        "fold0_seed1701_outer.binding",
+        "fold0_seed1701_outer.parameter_hash"
+      ],
+      "source_sha256": "fbd608ae7b0c6bac1d72333eefe8e00ab7ad796409726f5b43ebc1d07f56a55d"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_i1_goal_conditioned_execution_v1/initialization_manifest.json",
+      "keep_leaf_paths": [
+        "1701.hash"
+      ],
+      "source_sha256": "602363c6aea0829156606773f005fc4b5edbb93d5114c0c10d152729c91bf972"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_i2_goal_trend_execution_v1/training_manifest.json",
+      "keep_leaf_paths": [
+        "outer_models.GT_fold0_seed1701.checkpoint",
+        "outer_models.GT_fold0_seed1701.binding",
+        "status"
+      ],
+      "source_sha256": "362d15376d38705e322e53d03738d1f02789f103e67917a1acb59ac9e6f7d635"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/training_FLEX_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.FLEX_SELECTIVE_fold0_seed2901.checkpoint",
+        "models.FLEX_SELECTIVE_fold0_seed2901.binding",
+        "models.FLEX_SELECTIVE_fold0_seed2901.selected_step",
+        "models.FLEX_SELECTIVE_fold0_seed2902.checkpoint",
+        "models.FLEX_SELECTIVE_fold0_seed2902.binding",
+        "models.FLEX_SELECTIVE_fold0_seed2902.selected_step"
+      ],
+      "source_sha256": "e0e7edce511ec651774bb256a6d07467e2a3f87568abb93bb384040d473ca43a"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/training_DENSE_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.DENSE_fold0_seed2901.checkpoint",
+        "models.DENSE_fold0_seed2901.binding",
+        "models.DENSE_fold0_seed2901.selected_step",
+        "models.DENSE_fold0_seed2902.checkpoint",
+        "models.DENSE_fold0_seed2902.binding",
+        "models.DENSE_fold0_seed2902.selected_step"
+      ],
+      "source_sha256": "0dc1dd4e15576be025337a04fe4386418f7a7737c9c72379d071b3c51d2d1015"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/reference_manifest.json",
+      "keep_leaf_paths": [
+        "folds.0.radii.local",
+        "folds.0.radii.macro"
+      ],
+      "source_sha256": "79cc3c031f2fa45baec0c6b350d07e27798154e88fe787802e3ac979f2a62f81"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/calibration_POSITION_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.POSITION_fold0_seed2901.checkpoint",
+        "models.POSITION_fold0_seed2901.binding",
+        "models.POSITION_fold0_seed2901.selected_step",
+        "models.POSITION_fold0_seed2902.checkpoint",
+        "models.POSITION_fold0_seed2902.binding",
+        "models.POSITION_fold0_seed2902.selected_step"
+      ],
+      "source_sha256": "222d166980b85cc6ee1bb72124c285a134986594cfc10b278100a8532b9b8d9f"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/selection.json",
+      "keep_leaf_paths": [
+        "status",
+        "selected_arm",
+        "selected_calibration_manifest.binding"
+      ],
+      "source_sha256": "7eca310d6144b6a633457c07f716e01d0113d95c74d1fee2a7b693042311459f"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/adapter_training_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.B_fold0.checkpoint",
+        "models.B_fold0.binding"
+      ],
+      "source_sha256": "3c9acde20a8eabab4fb83a1df59d5c3735d4dcb299224edf4cbc3349eac4bf89"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/adapter_training_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.C_fold0.checkpoint",
+        "models.C_fold0.binding"
+      ],
+      "source_sha256": "95bb6fad0f6636e4de952cef73bc3d3bd9a1f29901c7859d5134588fbd10ab58"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2j2_joint_execution_v1/adapter_training_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.J_fold0.checkpoint",
+        "models.J_fold0.binding"
+      ],
+      "source_sha256": "0e149a71c5baaeb2431fc08f684f9c5337d1577c440ed32383057b21327a1932"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/adapter_training_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.C_fold0.checkpoint",
+        "models.C_fold0.binding"
+      ],
+      "source_sha256": "b637ddab3d3948a9635ceb5dd2c313cf244ea5e1ae764b82beb4abda4a9a297d"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/subgoal_training_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "models.B_fold0.checkpoint",
+        "models.B_fold0.binding"
+      ],
+      "source_sha256": "ce6868e894076c3f0034c541bfff53db87243ac76bc824b6d661777b591035f3"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_training_manifest.json",
+      "keep_leaf_paths": [
+        "status",
+        "classifiers.C_fold0.path",
+        "classifiers.C_fold0.binding",
+        "speed_heads.C_fold0.checkpoint",
+        "speed_heads.C_fold0.binding"
+      ],
+      "source_sha256": "6e725fa04c109e2e7d0513ae1eb3df8bc3688c617ee9ab45163d56bf7e1d33e7"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_classifiers/C_fold0.json",
+      "keep_leaf_paths": [
+        "0.classes",
+        "0.center",
+        "0.scale",
+        "0.W",
+        "0.intercept",
+        "1.classes",
+        "1.center",
+        "1.scale",
+        "1.W",
+        "1.intercept"
+      ],
+      "source_sha256": "21e770657b9a8a50763742c0721f8c6387fdd8ede0192c7055dd8ae230c569df"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_stage2_go1_goal_conditioned_organization_v1/condition_support.json",
+      "keep_leaf_paths": [],
+      "list_transform": {
+        "key": "original_GT_support",
+        "select": {
+          "fold": 0
+        },
+        "keep": [
+          "fold",
+          "class",
+          "available"
+        ]
+      },
+      "source_sha256": "4e3e6d0755de09ba502c3d69b4925aefbc961d372c1541ca69e60100af5f5d4d"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/dynamics/fold0_outer_train.json",
+      "keep_leaf_paths": [
+        "beta",
+        "innovation_variance_native"
+      ],
+      "source_sha256": "14e8bb3940b1c2fbaac531f505c08e6589b2f443985ff53f90e09bf16b4a64d3"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/human_reference/thresholds.json",
+      "keep_leaf_paths": [
+        "references.outer.0.chord_tertile_edges",
+        "references.outer.0.cells.0.gap_window_q95",
+        "references.outer.0.cells.1.gap_window_q95",
+        "references.outer.0.cells.2.gap_window_q95"
+      ],
+      "source_sha256": "8a453def6359410ffefa9ee4c03bc06d5dde30ff56a7921ec2acae4ba696ba3d"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/protocol.json",
+      "keep_leaf_paths": [],
+      "replace_document": {
+        "export_scope": "Inference provenance stub; original protocol stays sealed",
+        "original_binding_required": true
+      },
+      "source_sha256": "2e70e5053071d0bcc4c456b7c4c2a151c4735f74474933ab67f008356e9fd18d"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/training_manifest.json",
+      "keep_leaf_paths": [],
+      "replace_document": {
+        "status": "COMPLETE",
+        "export_scope": "Inference provenance stub; no training metadata",
+        "original_binding_required": true
+      },
+      "source_sha256": "27a127ff8e0f3707396095edca34273f6692d19773abdd2e399105f8b3a77a06"
+    },
+    {
+      "path": "results/human_view_motion_foundation/v2/participant_split_manifest.json",
+      "keep_leaf_paths": [],
+      "replace_document": {
+        "fit_people": [],
+        "export_scope": "Import-only stub; participant splits are intentionally excluded"
+      },
+      "reason": "hvmf_budget_extension/budget_common.py imports PEOPLE=tuple(sorted(...fit_people)); ordinary runtime does not use training membership",
+      "source_sha256": "99c41df89a5c7068d0d9a18eb0f02453aa643564bea416e992a1559ec2474098"
+    },
+    {
+      "path": "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/derivative_reference.json",
+      "keep_leaf_paths": [
+        "folds.0.increment_second_difference_sigma"
+      ],
+      "extra_source_relative_to_project": "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/derivative_reference.json",
+      "optional_mechanism": "STATE_BRIDGE only",
+      "source_sha256": "923be362e0d93df525077e4e8f19ceb2f064adda05bfad0fcd1a149a963b7f5a"
+    }
+  ],
+  "extra_code": [
+    "scripts/hvmf_mcl8/transition_probability.py"
+  ],
+  "binding_order": [
+    "export checkpoints; compare every retained tensor/normalization exactly",
+    "export ordinary manifests; replace bindings referencing exported checkpoints/classifier",
+    "export calibration manifest then selection.selected_calibration_manifest.binding",
+    "produce new vendor/export manifest; never impersonate original hashes"
+  ],
+  "required_postexport_checks": [
+    "recursive identifier and absolute path scan",
+    "all kept numeric tensors equal source",
+    "import/open trace contains only packaged dependencies",
+    "authorized public-API execution exact regression versus unchanged numerical baseline",
+    "event fixture namespace explicitly non-None"
+  ],
+  "notes": [
+    "Source files remain untouched. Do not delete data from sealed originals.",
+    "Source scale of GRU is checkpoint.scale, not manifest scale.",
+    "A sanitized tensor bundle is not a new model; metadata hashes change and must be recorded.",
+    "Normalization keep rules intentionally remove person lists without changing numerical center/scale/target_scale.",
+    "No participant aliases are substituted into trained parameters. The import-only empty fit_people list is never a training split."
+  ]
+}

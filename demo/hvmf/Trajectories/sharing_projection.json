@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "schemaVersion": "hvmf-sharing-projection-1",
+  "sourceSeal": {
+    "bytes": 669,
+    "sha256": "96dd64064285ff3197ae0629366a1b97043ec86f4309ddcf3da206745001b08f"
+  },
+  "clips": [
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member0_MCL8",
+      "sourceArtifact": {
+        "bytes": 467563,
+        "sha256": "97b0b4c9c797ed5f52f6d702d10d0103b717269f2db6f0077f5065ca67398aab"
+      },
+      "sharedArtifact": {
+        "bytes": 592287,
+        "sha256": "625a287d894b4c8a7fa7926b8d053011b687e7c8069aa955cf0061b94a138bf0"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member1_MCL8",
+      "sourceArtifact": {
+        "bytes": 467434,
+        "sha256": "db136453441120420fd554ea6a5c6b5fe231f3eed8c8f45d11f000f8bf9c4f7a"
+      },
+      "sharedArtifact": {
+        "bytes": 592160,
+        "sha256": "19bae4efd4f432c0e103d976975791753febc945a976697c9071540fddc10bc4"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member2_MCL8",
+      "sourceArtifact": {
+        "bytes": 467536,
+        "sha256": "9d49d4746b06c5a3b2db585473f72e28006441f65de51684a406be9c73da30e8"
+      },
+      "sharedArtifact": {
+        "bytes": 592264,
+        "sha256": "6add8545aa8db0a9faf0baaa1353cf739eff96027c98abbb0e1c66dbc56bd887"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member3_MCL8",
+      "sourceArtifact": {
+        "bytes": 467549,
+        "sha256": "71b763b55a98f658f1f7096481baffe41ea8758cc86a219466c8a385d939303f"
+      },
+      "sharedArtifact": {
+        "bytes": 592278,
+        "sha256": "30db6ee00f41df5fceb144deac1e58f1c1d6d1b822b9e3ea537078c3ac161859"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member4_MCL8",
+      "sourceArtifact": {
+        "bytes": 467495,
+        "sha256": "eba169d5f6d30ad9a505601661f82f8cc098747bdadc2f09f2ed15efe789a47c"
+      },
+      "sharedArtifact": {
+        "bytes": 592221,
+        "sha256": "3cd387e5a0c69ee390e9499da2a48c928d7205e46618d95552ea85a938417377"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member5_MCL8",
+      "sourceArtifact": {
+        "bytes": 467523,
+        "sha256": "c1bd99c82d5d57ddb92bba3f67c48f80d7b0cf3e3c8895e18402bd76197f2dff"
+      },
+      "sharedArtifact": {
+        "bytes": 592247,
+        "sha256": "404120a9c416e322a70d211e06c751e682fcc761318c72af664c7ce327950bff"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member6_MCL8",
+      "sourceArtifact": {
+        "bytes": 467503,
+        "sha256": "6075ef4b50ea95e5a6c7685d39cc98e29781ae18401a89f46e18eb925245e5bc"
+      },
+      "sharedArtifact": {
+        "bytes": 592237,
+        "sha256": "20e563bd7711a3a31cf1d81bec469073b8ec8c6cfafd55e231f8ff81d3cc5f86"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_ordinary_walk60_training2902_noise8301_member7_MCL8",
+      "sourceArtifact": {
+        "bytes": 467399,
+        "sha256": "870efdf90a8521b885274717cf67e0b353f1b4143e64213b1af5a247ced9b3b5"
+      },
+      "sharedArtifact": {
+        "bytes": 592123,
+        "sha256": "056f81d0fb6c844daf08d8169be2d7f002559e7509dd16fc21375a054ebe1d78"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member0_MCL8",
+      "sourceArtifact": {
+        "bytes": 376125,
+        "sha256": "099e10e0567357e21d35b0962bcc601ec62c091abad4d71cbd1552a8b3f82f36"
+      },
+      "sharedArtifact": {
+        "bytes": 475612,
+        "sha256": "47809afe789f27f39f2d1e3818c2399f63f1dbfc57366b1016b935cdd3eeb568"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member1_MCL8",
+      "sourceArtifact": {
+        "bytes": 375702,
+        "sha256": "fd5923c1ca4b78aa5b18b40065a41781423800281970ecda7f5ad4c16e12506f"
+      },
+      "sharedArtifact": {
+        "bytes": 475189,
+        "sha256": "b6de96531347a496f95e6f1acfb9dce66c67fe5db89a63d2e9b92578e232f0a9"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member2_MCL8",
+      "sourceArtifact": {
+        "bytes": 375780,
+        "sha256": "bdc7d6e6f2fbd379fbe219a4ccd4d0efd0d21c5c67cfe2c19587fd469fc0b542"
+      },
+      "sharedArtifact": {
+        "bytes": 475270,
+        "sha256": "96d27986b41f2317edf4395cac6319887b731635ed614ac24772fdd5cb82704c"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member3_MCL8",
+      "sourceArtifact": {
+        "bytes": 376507,
+        "sha256": "f23aec61f5accce104658cc13c6a1cafbe7e591d3a103b7e0981efaccbc922bc"
+      },
+      "sharedArtifact": {
+        "bytes": 475988,
+        "sha256": "533d4e4ac3c54a3d4a87b941158350cae9144cd1d180edc7575fcff29768d8c4"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member4_MCL8",
+      "sourceArtifact": {
+        "bytes": 375554,
+        "sha256": "2d091182415486c35002cd5cc10cb44f8840d62cf1972d65a998bd0a1fff5054"
+      },
+      "sharedArtifact": {
+        "bytes": 475040,
+        "sha256": "91458b7c6063033641e90f07deaceb8627a47a4b43e131d449a6854e66eb1960"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member5_MCL8",
+      "sourceArtifact": {
+        "bytes": 375655,
+        "sha256": "c55321c9fc0fe5256c8ae9a62296f2fb0c8b04dcc2ffe70bb106961e457b854b"
+      },
+      "sharedArtifact": {
+        "bytes": 475138,
+        "sha256": "81bf9933b9d4cf3d31fd227d5a6b6592cf9848e5cd5a62bbe1b0329c16141bac"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member6_MCL8",
+      "sourceArtifact": {
+        "bytes": 375570,
+        "sha256": "bf3c49651968f5074ab7f38155eca65b8528ccc0749f6a8e1cc415073f45de6a"
+      },
+      "sharedArtifact": {
+        "bytes": 475058,
+        "sha256": "24f94d6affd97bc7798c45fea221d91f7e96cc0886f2212a4f823ad12d889812"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    },
+    {
+      "clipId": "generated_cardinal_control48_training2902_noise8201_member7_MCL8",
+      "sourceArtifact": {
+        "bytes": 376374,
+        "sha256": "81baea6e6e822d0bb05112fc6374de551d12331c7b17235d3e9111ecd42d6c43"
+      },
+      "sharedArtifact": {
+        "bytes": 475864,
+        "sha256": "7979359e7cdbaf236ec1834456ad5dcbba5ab7fdcbe529aa51d57eda97594eb4"
+      },
+      "generatedPositionAndIncrementEquality": true,
+      "allTasksAndFailuresUnchanged": true
+    }
+  ],
+  "sourceTrajectoryCount": 16,
+  "defaultClipId": "generated_ordinary_walk60_training2902_noise8301_member0_MCL8",
+  "noNewModelCalls": true,
+  "sourceHumanHistoryIncluded": false,
+  "rawPositionsAndGeneratedIncrementsUnchanged": true,
+  "missingEarlyFields": "i0: increment/velocity/acceleration/jerk/chord/path; i1: acceleration/jerk/chord/path; i2: jerk/chord/path",
+  "oldFailuresPreserved": true,
+  "scientificConclusionsUnchanged": true
+}

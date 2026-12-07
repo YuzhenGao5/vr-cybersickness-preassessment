@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "models": {
+    "J_fold0": {
+      "checkpoint": "adapter_checkpoints/J_fold0_best.pt",
+      "binding": {
+        "bytes": 41043,
+        "sha256": "e788643f1774d5ee67311484dd8ecba15810c5dc7ee30a1a9e7e0ebd433c9ba3"
+      }
+    }
+  }
+}

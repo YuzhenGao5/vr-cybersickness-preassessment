@@ -1,0 +1,10 @@
+{
+  "fold0_seed1701_outer": {
+    "path": "results/human_view_motion_foundation/gru_mdn_v1_3_budget_extension_v1/checkpoints/fold0_seed1701_outer_complete.pt",
+    "binding": {
+      "bytes": 19047,
+      "sha256": "9d9e8646a99260b97af879de780b84db9cba58ee67a3cd605171d6d9212cb6e7"
+    },
+    "parameter_hash": "b292fef8689d98b914ace9365ff9e74f05ced95fae8c5cda6e2607ae3fcfd984"
+  }
+}

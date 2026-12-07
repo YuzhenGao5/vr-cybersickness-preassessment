@@ -1,0 +1,62 @@
+{
+  "schema": "hvmf-research-handoff-validation-1",
+  "status": "PASS",
+  "date": "2026-12-06",
+  "source_files_hash_verified": 56,
+  "evidence_entries": 355,
+  "json_pointer_values_checked": 333,
+  "privacy_text_files_checked": 9,
+  "local_links": "PASS",
+  "cohort_and_nonpromotion_invariants": "PASS",
+  "figure_visual_inspection": "PASS: locally rendered PNG inspected; all points, intervals, labels, 90% line, and strict-cohort caption readable.",
+  "model_calls": 0,
+  "training_calls": 0,
+  "trajectory_exports": 0,
+  "participant_identifier_exports": 0,
+  "statistical_resampling": 0,
+  "remote_writes": 0,
+  "scope": "Source/file integrity and aggregate extraction only. Original scientific independent verification remains in the archived studies; this check does not claim fresh scientific replication.",
+  "access_limitations": [
+    "One direct publisher-HTML request for the source dataset failed; bibliographic metadata verified using PubMed and publisher-indexed records.",
+    "Official external implementations were inspected, not executed.",
+    "Original source files are private-archive locators and may not accompany the local portable handoff."
+  ],
+  "deliverables": {
+    "RESEARCH_OVERVIEW.md": {
+      "bytes": 32506,
+      "sha256": "ac305b82bc931a4cca906b7591b34d45640a32cdf628be991422188439be5768"
+    },
+    "README_RESEARCH_EVIDENCE.md": {
+      "bytes": 2193,
+      "sha256": "929f077e5e324829dc3f47e405a35d6969c7d8313f9119fe5bbd6d94d679a11e"
+    },
+    "evidence_ledger.json": {
+      "bytes": 250408,
+      "sha256": "c3fb2f9ab3aefadb0a38555737ac6bb8e2f6e5bc3e3ca4ee90029dd6793e8582"
+    },
+    "source_sha256_bindings.json": {
+      "bytes": 12468,
+      "sha256": "64a22a01c5be4339cf6b1023dbefac1411a55177032ff76b2d4a08c6ef2c5962"
+    },
+    "AGGREGATE_TABLES.md": {
+      "bytes": 2447,
+      "sha256": "b34951c2141f3c29cedb80c03402f8c6d8c212eff634feb557f92e3a81232425"
+    },
+    "aggregate_tables.json": {
+      "bytes": 2281,
+      "sha256": "f64d4cc9170f50005bb900b7a11e15619980e33edbbee964ce4fccb1eb0de0d2"
+    },
+    "figures/mcl8_return_tradeoff.png": {
+      "bytes": 125404,
+      "sha256": "77cbdc925b3401bfd2f3789bd203eb6f91dce2408d52bb5f4460f7ae78d4841a"
+    },
+    "figures/mcl8_return_tradeoff.svg": {
+      "bytes": 88233,
+      "sha256": "0fc9a6242d55a0a99014bac7e9be0d5f4b1df93ffa49bde902d765701e3c65d2"
+    },
+    "figures/mcl8_return_tradeoff_data.json": {
+      "bytes": 1376,
+      "sha256": "309aee96f3607f6c41ed1fb6f5fc94490cfbd063194907134b845403d1064249"
+    }
+  }
+}

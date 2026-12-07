@@ -1,0 +1,973 @@
+{
+  "schema": "hvmf-collaboration-branch-release-1",
+  "status": "AUTHORIZED_INDEPENDENT_BRANCH_HANDOFF",
+  "base_repository": "https://github.com/YuzhenGao5/vr-cybersickness-preassessment",
+  "base_commit": "79399501db852ba877685ea339990c0e3720c01b",
+  "preparation_branch": "codex/hvmf-motion-engine-handoff",
+  "scientific_status": "NOT_PROMOTED; MCL8 passed22of24; strict return0.8912 below0.90 gate; no human-perception/cybersickness validation",
+  "scope": "Minimal frozen inference bundle, synthetic installation example, reviewed generated replay subset, additive Unity source, aggregate research context. Optional local Player stays outside Git.",
+  "files": {
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1.meta": {
+      "bytes": 172,
+      "sha256": "0ef2e9bd12191359d1b6410f7e6dfb0103cb2baf65231acf00b793f43b17f823"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/CausalMovementHeading.cs": {
+      "bytes": 4964,
+      "sha256": "5b7520d29590eea4209be289d070df601c1eb5aa4a7e257d7b582c4079b812ff"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/CausalMovementHeading.cs.meta": {
+      "bytes": 59,
+      "sha256": "831770257a802377e32b4e5d5e29109fefd5ffdd0ebd5e7e5effb62567429204"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor.meta": {
+      "bytes": 172,
+      "sha256": "15a589f3111d469429b33eb9d6d0eda2f246aaaf072d16f37fd6390297a72348"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HeadingGeometryChecks.cs": {
+      "bytes": 6218,
+      "sha256": "91e44ae8aca864fa86edd729310a630937792522c727e6beab3a62eef515368c"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HeadingGeometryChecks.cs.meta": {
+      "bytes": 59,
+      "sha256": "66d11650b2b56c9dd396d8c67c127ea32ed625813ec609d9ec2e1f81602207e7"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HvmfDemoBuilder.cs": {
+      "bytes": 6246,
+      "sha256": "91dcee588e8fb9ba9b4f7f22cecb6e114b39c18c942bb0861ae2928919166a59"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HvmfDemoBuilder.cs.meta": {
+      "bytes": 59,
+      "sha256": "eca2893aef16a4c66625c1234e15e2eb875edb9d83fdc272b6ceb980d9b9d898"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemo1.unity": {
+      "bytes": 4829,
+      "sha256": "8cbf1c88863c63ecb8a56ac3b06110a37bcebe9457364f30a0966d8845b64ba5"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemo1.unity.meta": {
+      "bytes": 155,
+      "sha256": "f7d133ae48782445372ca6b8e928523022add061db125c37b936fe92b68fdd59"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoData.cs": {
+      "bytes": 7432,
+      "sha256": "0c17464d80187a7e7b98180cf35e000a130e0bab00f31a90cca82d26fbd801aa"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoData.cs.meta": {
+      "bytes": 59,
+      "sha256": "7e3869ed5f262f272fd468d2aecabb37d5a30b3a00da20ebc35e78e8e956e02e"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoPlayer.cs": {
+      "bytes": 47306,
+      "sha256": "340c83137c20a95f26ee5fa6f0ce58eea25d2917352fcd05abe02da55d3ba1c0"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoPlayer.cs.meta": {
+      "bytes": 59,
+      "sha256": "b5bc8f64b247247cc89ca9a02fa620534e59e17d523712993f76877db7a5a9e9"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/LegacyHeadRotationStream.cs": {
+      "bytes": 3601,
+      "sha256": "182d476228855ba3592bfadcebab845eecf964f2270b77ed1f12906bdbb753d5"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/LegacyHeadRotationStream.cs.meta": {
+      "bytes": 59,
+      "sha256": "1bc9069b377cc468ae78a95d71f84efca08b3ad699d1d8dddd86bbeca840bf92"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/README.md": {
+      "bytes": 4887,
+      "sha256": "5f2de083c519ce37e013c9c34404b16ae156182984c9eb4769a4936517905cfd"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/README.md.meta": {
+      "bytes": 158,
+      "sha256": "0e69b76c0d7bd34d4d909ced6cb76a945838eceb3ba655180474e08dcdbb4007"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Resources.meta": {
+      "bytes": 172,
+      "sha256": "2ff303fbb667327109d98ebf21eeb1541705394313fc3bae71e968f6fa491d98"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Resources/HvmfSurfaceMaterial.mat": {
+      "bytes": 2213,
+      "sha256": "fa0d9f22dfc8d6e9831c87e504543a92c9d3df2a538a6202c6aeeae36831479b"
+    },
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Resources/HvmfSurfaceMaterial.mat.meta": {
+      "bytes": 188,
+      "sha256": "c45f108f4dcbb0802fb1f26052a1a6c2e227689d53553a933d83693ea7900de3"
+    },
+    "demo/hvmf/Config/heading_config.json": {
+      "bytes": 623,
+      "sha256": "bca94c00cb40568c29feae71cafa7c39c8b1640f4d30ae02922f27dfa862fe1b"
+    },
+    "demo/hvmf/README.md": {
+      "bytes": 5965,
+      "sha256": "80be48c77152c36dc1f3bc1a069afa3d7b911f175d3857d7b4c4de4927b41848"
+    },
+    "demo/hvmf/Trajectories/catalog.json": {
+      "bytes": 24066,
+      "sha256": "aa3879be9b75310b350413de2996598eabfed6c7ae6df47f0eaf5c5f2c178b93"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member0_MCL8.json": {
+      "bytes": 475612,
+      "sha256": "47809afe789f27f39f2d1e3818c2399f63f1dbfc57366b1016b935cdd3eeb568"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member1_MCL8.json": {
+      "bytes": 475189,
+      "sha256": "b6de96531347a496f95e6f1acfb9dce66c67fe5db89a63d2e9b92578e232f0a9"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member2_MCL8.json": {
+      "bytes": 475270,
+      "sha256": "96d27986b41f2317edf4395cac6319887b731635ed614ac24772fdd5cb82704c"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member3_MCL8.json": {
+      "bytes": 475988,
+      "sha256": "533d4e4ac3c54a3d4a87b941158350cae9144cd1d180edc7575fcff29768d8c4"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member4_MCL8.json": {
+      "bytes": 475040,
+      "sha256": "91458b7c6063033641e90f07deaceb8627a47a4b43e131d449a6854e66eb1960"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member5_MCL8.json": {
+      "bytes": 475138,
+      "sha256": "81bf9933b9d4cf3d31fd227d5a6b6592cf9848e5cd5a62bbe1b0329c16141bac"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member6_MCL8.json": {
+      "bytes": 475058,
+      "sha256": "24f94d6affd97bc7798c45fea221d91f7e96cc0886f2212a4f823ad12d889812"
+    },
+    "demo/hvmf/Trajectories/clips/generated_cardinal_control48_training2902_noise8201_member7_MCL8.json": {
+      "bytes": 475864,
+      "sha256": "7979359e7cdbaf236ec1834456ad5dcbba5ab7fdcbe529aa51d57eda97594eb4"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member0_MCL8.json": {
+      "bytes": 592287,
+      "sha256": "625a287d894b4c8a7fa7926b8d053011b687e7c8069aa955cf0061b94a138bf0"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member1_MCL8.json": {
+      "bytes": 592160,
+      "sha256": "19bae4efd4f432c0e103d976975791753febc945a976697c9071540fddc10bc4"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member2_MCL8.json": {
+      "bytes": 592264,
+      "sha256": "6add8545aa8db0a9faf0baaa1353cf739eff96027c98abbb0e1c66dbc56bd887"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member3_MCL8.json": {
+      "bytes": 592278,
+      "sha256": "30db6ee00f41df5fceb144deac1e58f1c1d6d1b822b9e3ea537078c3ac161859"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member4_MCL8.json": {
+      "bytes": 592221,
+      "sha256": "3cd387e5a0c69ee390e9499da2a48c928d7205e46618d95552ea85a938417377"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member5_MCL8.json": {
+      "bytes": 592247,
+      "sha256": "404120a9c416e322a70d211e06c751e682fcc761318c72af664c7ce327950bff"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member6_MCL8.json": {
+      "bytes": 592237,
+      "sha256": "20e563bd7711a3a31cf1d81bec469073b8ec8c6cfafd55e231f8ff81d3cc5f86"
+    },
+    "demo/hvmf/Trajectories/clips/generated_ordinary_walk60_training2902_noise8301_member7_MCL8.json": {
+      "bytes": 592123,
+      "sha256": "056f81d0fb6c844daf08d8169be2d7f002559e7509dd16fc21375a054ebe1d78"
+    },
+    "demo/hvmf/Trajectories/sharing_projection.json": {
+      "bytes": 8584,
+      "sha256": "75029ad27b9e28c07bde53d2d392163ea202fdc2118abd729a7171bda21a65fa"
+    },
+    "demo/hvmf/Viewer/README.md": {
+      "bytes": 2989,
+      "sha256": "e248e533aaf3dce56e72b23d35b42e131278b9b4795824995e0344ab365a5183"
+    },
+    "demo/hvmf/Viewer/app.js": {
+      "bytes": 42602,
+      "sha256": "6b8fc8ecb8beff7bb929999d8ee685e3636d54b8e7f6829c805aebbb124eface"
+    },
+    "demo/hvmf/Viewer/catalog.js": {
+      "bytes": 24777,
+      "sha256": "33a2d525c0ae39ffa66831accccfcdafd4c2cc02e565de78da090fc99a726e87"
+    },
+    "demo/hvmf/Viewer/check_browser.py": {
+      "bytes": 12783,
+      "sha256": "df5ee80b741be86dbe2860814a891d57a73c8060911ce80ce7b3fa3f706d306a"
+    },
+    "demo/hvmf/Viewer/checks/20261206_220048/new60_plan_current.png": {
+      "bytes": 211387,
+      "sha256": "cf85cb6b26d600075b1924d402efc29955b4ac6cbd049090b31ea87030394538"
+    },
+    "demo/hvmf/Viewer/checks/20261206_220048/new60_raw_signals.png": {
+      "bytes": 241711,
+      "sha256": "da5ba5c47d23a33d8a20103cdc949253eb9aa82800f957540d8c418b0e962658"
+    },
+    "demo/hvmf/Viewer/checks/20261206_220048/new_viewer_narrow430.png": {
+      "bytes": 65747,
+      "sha256": "309074614bc0dbceb50b22231345cb2f360c18c4c0c901d26ffedbf3325fe583"
+    },
+    "demo/hvmf/Viewer/checks/20261206_220048/old48_member3_failed.png": {
+      "bytes": 199668,
+      "sha256": "92135b1520761c8b68727e37c2b070ab3046d27bc8f5f073606f3175ad07085a"
+    },
+    "demo/hvmf/Viewer/checks/20261206_220048/privacy_t0_NA.png": {
+      "bytes": 209916,
+      "sha256": "e6775b682e9321c3cf02d239cee3232e83d37c04024f453752196fc612c1cff6"
+    },
+    "demo/hvmf/Viewer/checks/20261206_220048/verification.json": {
+      "bytes": 3259,
+      "sha256": "7173411b87f23c94f7e9daabe8014bdc1aba2e442fa0a16c7a6a035f5973f20c"
+    },
+    "demo/hvmf/Viewer/checks/privacy_signals.json": {
+      "bytes": 513,
+      "sha256": "5303f7ec9c1bde313ae41f50e1c715de4796e52c7c895eb53661f3c840d1f513"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member0_MCL8.js": {
+      "bytes": 344296,
+      "sha256": "35a1c64969309e76b3fc2df153d41d43c1637e6ee29e5ef487892742e10cc86a"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member1_MCL8.js": {
+      "bytes": 344042,
+      "sha256": "a88f70364f43222f3663316c1dc5e1f8d1c5753f8820e96b958d80b605b0123f"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member2_MCL8.js": {
+      "bytes": 344123,
+      "sha256": "c3dc339110ea1f4aa4fa5e72f1fcef5ab5dab5550a0b1d1621c83f20c7167acf"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member3_MCL8.js": {
+      "bytes": 344503,
+      "sha256": "e2023bd10cd15b1905f2bf6c74fa4b19b37518f1d4dcf7d68e12d0ba709073a0"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member4_MCL8.js": {
+      "bytes": 343893,
+      "sha256": "5f73bc25b3a56e3b1fc0ca893cbaa12694b3b36de6a5c32d3e132ac44c1db833"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member5_MCL8.js": {
+      "bytes": 343991,
+      "sha256": "34b4888302e0471d2c5d91ffcdc4a7acda9f577a2a598f798e517b0641a8dc50"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member6_MCL8.js": {
+      "bytes": 343911,
+      "sha256": "3995fe99008a9af9834b390a3d4806ca14e3b22bda9f4d06ec666538b09ce83c"
+    },
+    "demo/hvmf/Viewer/clips/generated_cardinal_control48_training2902_noise8201_member7_MCL8.js": {
+      "bytes": 344548,
+      "sha256": "77d6947799ab0e6603d983129fe99347cdc6a72952f5f72ea4ec548aee43c19c"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member0_MCL8.js": {
+      "bytes": 428250,
+      "sha256": "f480ff74193eef05ad302ef858ddb8b510b68765dc21c4fd9a11e3b472dac534"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member1_MCL8.js": {
+      "bytes": 428123,
+      "sha256": "95632f56e7ef66153db4c84d5109844302073a65732f75ace637ad5e3d0443c3"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member2_MCL8.js": {
+      "bytes": 428227,
+      "sha256": "8a6b1f91fa2872d93b87489fed953a18d87e692fa3f1348dd81bf38ff9d7d72c"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member3_MCL8.js": {
+      "bytes": 428241,
+      "sha256": "f2590b1efa71cc9ccb92b3ee1b80c3d0a69266f05bf4ae86d3e2cb10a9e50bf1"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member4_MCL8.js": {
+      "bytes": 428184,
+      "sha256": "51dab37a9f980503e5938e551248d9c8b232e2c0a338a9f8c0c86092b7b764d0"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member5_MCL8.js": {
+      "bytes": 428210,
+      "sha256": "19968a0135aae76ec563310d5e80e33c300bf8eff68f2cad5b7a6e1c01972137"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member6_MCL8.js": {
+      "bytes": 428200,
+      "sha256": "7b9e4159f2e4dc2a4913d5504bdf8ebf9907fdb09d0a1ceabd1c263e5867cbbc"
+    },
+    "demo/hvmf/Viewer/clips/generated_ordinary_walk60_training2902_noise8301_member7_MCL8.js": {
+      "bytes": 428086,
+      "sha256": "d6c0bee838e92521df5bef9b816516260d4dc2e9a1569241fe6f6a0f567219f5"
+    },
+    "demo/hvmf/Viewer/index.html": {
+      "bytes": 8925,
+      "sha256": "2e094714a41ee63541af34ec52289ea4a79d02509bf17f8b2cbef8428e1aa4b4"
+    },
+    "demo/hvmf/Viewer/prepare_viewer.py": {
+      "bytes": 2623,
+      "sha256": "75651af8a680d49a99358332d996667adf2ed29d7de868fd2bed9d50e496e9d1"
+    },
+    "demo/hvmf/Viewer/style.css": {
+      "bytes": 3335,
+      "sha256": "3443e019cbbde5b7d25b0b1c7e400c92a3d2523089917990327d5abb74e932a1"
+    },
+    "demo/hvmf/Viewer/viewer_manifest.json": {
+      "bytes": 4206,
+      "sha256": "acb7457e90177fb3bad33459c88555390918b2755e24844b0c04f2fae216f8c2"
+    },
+    "demo/hvmf/build_hvmf_demo.ps1": {
+      "bytes": 2062,
+      "sha256": "90a9d0d1fcbe729ca9ab69bb1d21c5e7f9201061fec4232b029a8d6d50c6899c"
+    },
+    "demo/hvmf/plans/ordinary_walk60_targets.json": {
+      "bytes": 17911,
+      "sha256": "9e8caa9087cb2684890ab2d19d355ae428ebee159b13b594dcc332bd1e6f0af5"
+    },
+    "demo/hvmf/plans/synthetic12.json": {
+      "bytes": 4451,
+      "sha256": "1b94241fd82edfc609d4e92a6bc850ebd8a5d41d7ee622039ba4a88d8c51c891"
+    },
+    "docs/hvmf/AGENTS.md": {
+      "bytes": 2789,
+      "sha256": "62ecff22762624398c92e373eba15e12734dc54ca39a9e1d4c9b9bb68b427183"
+    },
+    "docs/hvmf/AGGREGATE_TABLES.md": {
+      "bytes": 2447,
+      "sha256": "b34951c2141f3c29cedb80c03402f8c6d8c212eff634feb557f92e3a81232425"
+    },
+    "docs/hvmf/ARCHITECTURE.md": {
+      "bytes": 15660,
+      "sha256": "a0d3db701a40646773d8d73c64a55e71bbc04d97ed7c365c3b465311a0d52d3f"
+    },
+    "docs/hvmf/HANDOFF_STATUS.md": {
+      "bytes": 3496,
+      "sha256": "101fe092d2dda4d59a664d8bc7521f7f7ae0c9a65ea48df9a5a40c9604a6ced6"
+    },
+    "docs/hvmf/INTEGRATION_GUIDE.md": {
+      "bytes": 13035,
+      "sha256": "8d2e5f900b155f632a168ea34c0d12657a0bbe3ad2ee08729e6e05fed58663e1"
+    },
+    "docs/hvmf/LOCAL_HANDOFF_STATUS.md": {
+      "bytes": 3209,
+      "sha256": "870b119c879f3e5b41d3d0b1a86e21ade01b94adaff9b0d7c82d0ee62f32c397"
+    },
+    "docs/hvmf/NEXT_STEPS.md": {
+      "bytes": 7012,
+      "sha256": "1a101871a8c95e2f5d42d055da19debb437f04675fda4ce978e2da2c7b62ed72"
+    },
+    "docs/hvmf/PORTABILITY_AND_PRIVACY.md": {
+      "bytes": 12072,
+      "sha256": "9f64684ec41c8b3c305857848a72505849021de197ef0f4ee3a8ddd771d13661"
+    },
+    "docs/hvmf/README_RESEARCH_EVIDENCE.md": {
+      "bytes": 2507,
+      "sha256": "5713380a266bab033c6c5eeb4b1f18d9f82e292ea2bfce2231af0c8edc049d0e"
+    },
+    "docs/hvmf/RESEARCH_OVERVIEW.md": {
+      "bytes": 32584,
+      "sha256": "f9b9cdfdbdfff75af7a8974a6b720a83a14a9149d6e9fcdb8b5eebd1dcdfc493"
+    },
+    "docs/hvmf/SHARING_AND_PROVENANCE.md": {
+      "bytes": 5475,
+      "sha256": "3e7777d8e327054c84354580994093c77531f0c3a66306c12fa8e9dd0691ad4f"
+    },
+    "docs/hvmf/SOURCES.md": {
+      "bytes": 7962,
+      "sha256": "cd35e90dba832c2ccab54deef051d2c7894985af9b87ae6b6cacfae0a0d295b8"
+    },
+    "docs/hvmf/aggregate_tables.json": {
+      "bytes": 2281,
+      "sha256": "f64d4cc9170f50005bb900b7a11e15619980e33edbbee964ce4fccb1eb0de0d2"
+    },
+    "docs/hvmf/evidence/UNITY_SHARED_PLAYBACK_VALIDATION.json": {
+      "bytes": 6017,
+      "sha256": "fed1483faaebb37b8d905047f69abf63657bec4f128689c64a6844eb551d712b"
+    },
+    "docs/hvmf/evidence/UNITY_SHARED_PLAYBACK_VALIDATION.md": {
+      "bytes": 2519,
+      "sha256": "d4d5072d3c98cec84977601a222044e3e995897bc5eacc0778aca435ca309c28"
+    },
+    "docs/hvmf/evidence/branch_document_projection.json": {
+      "bytes": 3375,
+      "sha256": "428b1d139bb7f821f28f395a178d6c19773b33a3f905d547cb7eabe2fcf20180"
+    },
+    "docs/hvmf/evidence/event_execution_isolation.json": {
+      "bytes": 377,
+      "sha256": "57d32159dbe1154fcca9a7963d1e15e4a5f214364d286c6fb32840f09e7e5a8c"
+    },
+    "docs/hvmf/evidence/event_interface_receipt.json": {
+      "bytes": 1070,
+      "sha256": "410279895587c9d88bd70fa73af1f898260d8be9a18f7f3db87b2e8fe5835d50"
+    },
+    "docs/hvmf/evidence/packaging_verification.json": {
+      "bytes": 5174,
+      "sha256": "3c162228eb222e394dc3a3fb4e3a39bd7d42e48258fc7707fabaee09fdae9473"
+    },
+    "docs/hvmf/evidence/portable_execution_isolation.json": {
+      "bytes": 366,
+      "sha256": "82624339ee0198017f9e4574ad3bec913e66824472bba91502da1b085bd7ba8a"
+    },
+    "docs/hvmf/evidence/runtime_export_spec.json": {
+      "bytes": 20254,
+      "sha256": "cbe0fd71ecdb9449248c68d882d2d0ce1bc61d9aeae542bfd7b661417d97371d"
+    },
+    "docs/hvmf/evidence/synthetic12_generation_receipt.json": {
+      "bytes": 28660,
+      "sha256": "abf53988c179217dc3d573b8a1042cfd94766528ee8a967a1b420d19a9137e3e"
+    },
+    "docs/hvmf/evidence/synthetic12_raw_execution.npz": {
+      "bytes": 55826,
+      "sha256": "a054bbf4b3b40f7a6bef72c43e5c409f799ae1e8dfa0fa5e4f614cd8d241c6db"
+    },
+    "docs/hvmf/evidence/synthetic12_state_and_request_log.json": {
+      "bytes": 83411,
+      "sha256": "ec506fbe878a96e7b28bfd40bab910a587f5699268c4c1dde9107af015ffefd5"
+    },
+    "docs/hvmf/evidence/unity_shared_fixed_t30.png": {
+      "bytes": 410817,
+      "sha256": "a8f27370fe1a90a564f0b9269510c6820559082438d3506c24ba5690dab3459f"
+    },
+    "docs/hvmf/evidence/unity_shared_t0_missing_metrics.png": {
+      "bytes": 406442,
+      "sha256": "dfa4118b77358b7ca9f8487308623014f0de8f7c65e252832736f57edbc678f7"
+    },
+    "docs/hvmf/evidence/unity_source_preservation.json": {
+      "bytes": 3506,
+      "sha256": "712036ff13833cc3f850c54921fe25916a4bd9b6d96f4d1095c252009a0df6b1"
+    },
+    "docs/hvmf/evidence_ledger.json": {
+      "bytes": 250408,
+      "sha256": "c3fb2f9ab3aefadb0a38555737ac6bb8e2f6e5bc3e3ca4ee90029dd6793e8582"
+    },
+    "docs/hvmf/figures/mcl8_return_tradeoff.png": {
+      "bytes": 125404,
+      "sha256": "77cbdc925b3401bfd2f3789bd203eb6f91dce2408d52bb5f4460f7ae78d4841a"
+    },
+    "docs/hvmf/figures/mcl8_return_tradeoff.svg": {
+      "bytes": 88233,
+      "sha256": "0fc9a6242d55a0a99014bac7e9be0d5f4b1df93ffa49bde902d765701e3c65d2"
+    },
+    "docs/hvmf/figures/mcl8_return_tradeoff_data.json": {
+      "bytes": 1376,
+      "sha256": "309aee96f3607f6c41ed1fb6f5fc94490cfbd063194907134b845403d1064249"
+    },
+    "docs/hvmf/research_validation.json": {
+      "bytes": 2592,
+      "sha256": "10a99adf3300e70981dfbd32f1e804b10bb6ceefc46e6ca91c0f15e273ecdf00"
+    },
+    "docs/hvmf/source_sha256_bindings.json": {
+      "bytes": 12468,
+      "sha256": "64a22a01c5be4339cf6b1023dbefac1411a55177032ff76b2d4a08c6ef2c5962"
+    },
+    "models/hvmf/README.md": {
+      "bytes": 2202,
+      "sha256": "ad1fd336dcd58120da7bed83f281c89ee32630a599a74a95ffff493e9299bcba"
+    },
+    "models/hvmf/export_manifest.json": {
+      "bytes": 65783,
+      "sha256": "a362bd423619daba869c3ac33423b5b2332447726e708a956ad074c5f70b2d20"
+    },
+    "models/hvmf/results/human_view_motion_foundation/gru_mdn_v1_3_budget_extension_v1/checkpoints/fold0_seed1701_outer_complete.pt": {
+      "bytes": 19047,
+      "sha256": "9d9e8646a99260b97af879de780b84db9cba58ee67a3cd605171d6d9212cb6e7"
+    },
+    "models/hvmf/results/human_view_motion_foundation/gru_mdn_v1_5_behavior_factorized_v1/foundation_checkpoint_manifest.json": {
+      "bytes": 394,
+      "sha256": "605935b0cfc8fa307bfb1a8e07ef6530bac89c337a6ce23b10e0e0e379880bdf"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_i1_goal_conditioned_execution_v1/initialization_manifest.json": {
+      "bytes": 104,
+      "sha256": "38323d09359af9dd3c9f62610ed7c9636aa524498adf6fca282bc034430f517f"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_i2_goal_trend_execution_v1/checkpoints/GT_fold0_seed1701_complete.pt": {
+      "bytes": 10459,
+      "sha256": "1acd93a7697bf4295d6f5a0c7063d6ad9842d3845edf3a2cb575e71add12af0b"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_i2_goal_trend_execution_v1/training_manifest.json": {
+      "bytes": 298,
+      "sha256": "162e432383c7769ad6cc00147c7696548be7b97c967e4cbb6c1ac732373c7628"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/protocol.json": {
+      "bytes": 213,
+      "sha256": "60b14cb881cd6cf13824e1c5a9baa3071f15b5b6117e3ff2e5cbb33302afadb2"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/training_manifest.json": {
+      "bytes": 228,
+      "sha256": "917cc9a634836d63ef473a7a46a79b1532f62657c9fa1930f9b1292856759d9f"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/checkpoints/FLEX_SELECTIVE_fold0_seed2901.pt": {
+      "bytes": 313732,
+      "sha256": "c5eb7677c54f6f38cec629b9577f5ade05eefe67f63538a47f860e2618de38fc"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/checkpoints/FLEX_SELECTIVE_fold0_seed2902.pt": {
+      "bytes": 313732,
+      "sha256": "06800e1c4e0d890607984ecb9819c18e988be3bc58b6d3570c5a4f6f904b8b8f"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/training_FLEX_manifest.json": {
+      "bytes": 626,
+      "sha256": "6abc1b0304ba25e30c9ea1b19838239fde9ee410e9883522bb42bafdaa119bfc"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/checkpoints/DENSE_fold0_seed2901/step0800.pt": {
+      "bytes": 36257,
+      "sha256": "44027ee3f2d15d6733f146ac91593621edff8e110ab0531abe6c6d73bfd17d27"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/checkpoints/DENSE_fold0_seed2902/step0800.pt": {
+      "bytes": 36257,
+      "sha256": "c8c7baf08ae3ed3bb56b97975d0a6312e90d9afa88e49a23109364cd8934827b"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/reference_manifest.json": {
+      "bytes": 148,
+      "sha256": "9059c647aec45a4c59ebb67b96e3469782f7ce527025e235add093f5c6d8fc26"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/training_DENSE_manifest.json": {
+      "bytes": 604,
+      "sha256": "ac3d9b5764150202b3fa922d1310af20c8d27257b5f3b8b1e3997a7d6f0fac85"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/calibration_POSITION_manifest.json": {
+      "bytes": 614,
+      "sha256": "0aa38b5cdbe1fa5e1c26fb3442f4d61c953f529d06b764d3345143f9db2a1da5"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/checkpoints/POSITION_fold0_seed2901/step0400.pt": {
+      "bytes": 1776,
+      "sha256": "ea445874a305f9cd591ae2f882d687d21e633ab6d165d33f7035425b453d3aea"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/checkpoints/POSITION_fold0_seed2902/step0400.pt": {
+      "bytes": 1776,
+      "sha256": "baf07c52e35be1736bb462b1b15b42dbb251a9d20e5bfe793b93068c66754c74"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/selection.json": {
+      "bytes": 250,
+      "sha256": "d1d188619d589080b5921665551c6431825c6c8a238b0c33801d45e0268ee72f"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/dynamics/fold0_outer_train.json": {
+      "bytes": 130,
+      "sha256": "42f69bbd9254950c4eabf7bb9b5df82f03a2ba49f4422022d5c28b9328acd1d2"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/human_reference/thresholds.json": {
+      "bytes": 464,
+      "sha256": "7c4c9ed6e172b1e2027132657f5c712cd094739548df2c0432da5f2a3f15d7da"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/derivative_reference.json": {
+      "bytes": 108,
+      "sha256": "aa0e3a2aec286ade13d46941878cd5d8db511baaa7ca1ef44f9da27528f0cc6b"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/adapter_checkpoints/B_fold0_best.pt": {
+      "bytes": 37651,
+      "sha256": "4e732fd245371d73e2f08e551b8ba609dcf207815f50281a61c99f3c5180b889"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/adapter_training_manifest.json": {
+      "bytes": 276,
+      "sha256": "c3c3fd526ba15e2b4d859cfd4ff2ca03c56c989921511503ef4515443226f600"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/adapter_checkpoints/C_fold0_best.pt": {
+      "bytes": 39955,
+      "sha256": "b66c091082b64272281c853deec1512233a6f3c8a2ccd3d0c349b6de4084b2ef"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/adapter_training_manifest.json": {
+      "bytes": 276,
+      "sha256": "f81b674e1388390f44252389536c167cf8cc001cfb7f8ec22dacf1fdcd5fe0e1"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_go1_goal_conditioned_organization_v1/condition_support.json": {
+      "bytes": 964,
+      "sha256": "ce7bb7ac5bb950a97005760a6fe5cb4c6b511768a43f8230b11c5ca35a89c036"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_checkpoints/C_fold0_selected.pt": {
+      "bytes": 33995,
+      "sha256": "cb68734798d42c0a4471502a4f529f07e8d3634af9a83be5694e39c39d71e7c1"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_classifiers/C_fold0.json": {
+      "bytes": 12936,
+      "sha256": "8a07462a74de1faca24bb654563abc13644570af8031f52cbd8fcedbf61f676b"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_training_manifest.json": {
+      "bytes": 525,
+      "sha256": "68c0bbbd5216f5c2de01e07ec11579331c9b4c62c1fbf6808c96fcb05ad523ec"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2j2_joint_execution_v1/adapter_checkpoints/J_fold0_best.pt": {
+      "bytes": 41043,
+      "sha256": "e788643f1774d5ee67311484dd8ecba15810c5dc7ee30a1a9e7e0ebd433c9ba3"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2j2_joint_execution_v1/adapter_training_manifest.json": {
+      "bytes": 276,
+      "sha256": "f6e8335807f15977cf88f1633efe4a4794f382e06c4b1f094f91c1b11ddcc5a5"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/adapter_checkpoints/C_fold0_best.pt": {
+      "bytes": 39251,
+      "sha256": "1080291cd59b642b24d4aed1617b8b23bd3d809e20450e6f76f8691a99aa871e"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/adapter_training_manifest.json": {
+      "bytes": 276,
+      "sha256": "5002de193d0ca6730664034df22095994fa14612d26dac980eb006001288a592"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/subgoal_checkpoints/B_fold0_best.pt": {
+      "bytes": 35731,
+      "sha256": "e87a55310f0511548261cb25eff3ca5c5c01423375f3ee651489120192246a7a"
+    },
+    "models/hvmf/results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/subgoal_training_manifest.json": {
+      "bytes": 276,
+      "sha256": "d830996d42409f60804fc8edc8e8e8bdabd2441445ebde09218c8dc9e863694f"
+    },
+    "models/hvmf/results/human_view_motion_foundation/v2/evidence/score_features.py": {
+      "bytes": 11670,
+      "sha256": "ea3458d06f444bf863fc46e59bb69d48736e1ad0c92de6a965f549b0f4ea2210"
+    },
+    "models/hvmf/results/human_view_motion_foundation/v2/participant_split_manifest.json": {
+      "bytes": 202,
+      "sha256": "32d5b9354b91d5520236d9aaea8a9e30e8389e5261a92f9d86cd4abb2e88b142"
+    },
+    "models/hvmf/scripts/hvmf_behavior_factorized/bf_common.py": {
+      "bytes": 3151,
+      "sha256": "d1ff272dab57bd4aa210c8762365b4784ab38c4e4276ba0af99816f2fbc61fe7"
+    },
+    "models/hvmf/scripts/hvmf_budget_extension/budget_common.py": {
+      "bytes": 4929,
+      "sha256": "31541b0036ad37005a10257a9c5ba71a24a935d24fd3ea86c975f9b62ac4288c"
+    },
+    "models/hvmf/scripts/hvmf_bva3/b3common.py": {
+      "bytes": 4757,
+      "sha256": "4d689436f0dd3cf6f772607cef90f7ca07aa0ca44658c6539691b50edae885ef"
+    },
+    "models/hvmf/scripts/hvmf_bva3/fixed_operator.py": {
+      "bytes": 862,
+      "sha256": "2f9e7324b80f40908117d2754fa6e6f5c5040b768873c7a650320230c81defd3"
+    },
+    "models/hvmf/scripts/hvmf_bva3/resource.py": {
+      "bytes": 1562,
+      "sha256": "8e11234336beb416afe133273ebdbd96607c9a74d0b08bed9e0642f03cdcec40"
+    },
+    "models/hvmf/scripts/hvmf_e1_conditional_execution/analyze.py": {
+      "bytes": 14228,
+      "sha256": "a612534d48c0e08b848f2654c77fd38dd97b74d53e58f026c4154fa54a4173c1"
+    },
+    "models/hvmf/scripts/hvmf_e1_conditional_execution/ecommon.py": {
+      "bytes": 5295,
+      "sha256": "20df5e1e52ce362d689581ef3a2c81cf38c1d4108c8323ff5d84b9f84c01981c"
+    },
+    "models/hvmf/scripts/hvmf_gru_mdn/common.py": {
+      "bytes": 6142,
+      "sha256": "12304fb7b08f97898694dafd58a08e79d1e5431e624fc650f3c618e9368d5f91"
+    },
+    "models/hvmf/scripts/hvmf_gru_mdn/model.py": {
+      "bytes": 4018,
+      "sha256": "951cca54d101102efa3831fc2accb6577caf1b4fb94d314bdf199fc75c46c012"
+    },
+    "models/hvmf/scripts/hvmf_gru_mdn/motion_metrics.py": {
+      "bytes": 21943,
+      "sha256": "af51c51b0bc4d2a9f984add05e2acbbb227aac9b5398a447273a679f8d2ce854"
+    },
+    "models/hvmf/scripts/hvmf_gru_mdn/score_motion.py": {
+      "bytes": 31607,
+      "sha256": "37e37648d9716bd08dd809378342ba195d4c045c1fc7c04431c76c00f35c65e7"
+    },
+    "models/hvmf/scripts/hvmf_gru_mdn/train.py": {
+      "bytes": 10148,
+      "sha256": "2972a75cb46dbdeeb0dc99c61690cacb009e4dbd3e245898f83911fc79cb012e"
+    },
+    "models/hvmf/scripts/hvmf_i1_goal_execution/icommon.py": {
+      "bytes": 3638,
+      "sha256": "91eb4c3ebfdc54f1ec171a9cc74e4d481a9b2ab0401c4ab3647bf1d55ce76201"
+    },
+    "models/hvmf/scripts/hvmf_i1_goal_execution/imodel.py": {
+      "bytes": 1564,
+      "sha256": "2bededd1b2df88d310aa7226620f26d9dcfc6b7717f11505d2433877a26aa6a4"
+    },
+    "models/hvmf/scripts/hvmf_i1_goal_execution/iscore.py": {
+      "bytes": 7547,
+      "sha256": "954d7376fd7583cc317fcc8342ac33e95abd5998b514fe74e01a3c93a4fa8560"
+    },
+    "models/hvmf/scripts/hvmf_i2_goal_trend_execution/common2.py": {
+      "bytes": 4577,
+      "sha256": "2c06ac8feb5232207acc74c967ab50a6c0a50ced8886e9900805de0152d21d1c"
+    },
+    "models/hvmf/scripts/hvmf_i2_goal_trend_execution/model2.py": {
+      "bytes": 1559,
+      "sha256": "5ef653ae8950fcdadecdce6dcf6ad624059a420dec25130509e70cad23612ede"
+    },
+    "models/hvmf/scripts/hvmf_mcl1/continuity_model.py": {
+      "bytes": 2299,
+      "sha256": "fff6bf11f75ea592f6804f276a74214ca688cac551229954c36cdfbdd4f55379"
+    },
+    "models/hvmf/scripts/hvmf_mcl1/cross_source.py": {
+      "bytes": 27543,
+      "sha256": "2cf93d09f51a45b1a9722128d3ec510af5563f5278f7d3ba8d9b1a92a68ea9f4"
+    },
+    "models/hvmf/scripts/hvmf_mcl1/event_execute.py": {
+      "bytes": 12579,
+      "sha256": "52e0642d8b29b775515a6c06111cea33aeb730b6b2d53e0df52f197c86997df7"
+    },
+    "models/hvmf/scripts/hvmf_mcl1/macro_execute.py": {
+      "bytes": 12561,
+      "sha256": "b95b4b17ff2e1fb116ef08c81dbaf8c0288049bd04f61cdfa733c5c2560a2d67"
+    },
+    "models/hvmf/scripts/hvmf_mcl1/mcommon.py": {
+      "bytes": 2542,
+      "sha256": "de92149ba4933ebb6f60c111f67e47e146b1a85f39c68482cf85b8cdc71b4481"
+    },
+    "models/hvmf/scripts/hvmf_mcl2/execute.py": {
+      "bytes": 32793,
+      "sha256": "29aeb415de31dd4afe50266e16da708546226f10a41a2ba150d780534a02d72e"
+    },
+    "models/hvmf/scripts/hvmf_mcl2/m2common.py": {
+      "bytes": 3597,
+      "sha256": "1b4653f4320072a24ff35d9a10829dd086db0513a08adb431407099dcefa0906"
+    },
+    "models/hvmf/scripts/hvmf_mcl2/sequence_model.py": {
+      "bytes": 5798,
+      "sha256": "3f5a71aebfeb023a9ed6b7d54c228df5f9c1654c413aed089810e15c61aca14c"
+    },
+    "models/hvmf/scripts/hvmf_mcl3l/execute.py": {
+      "bytes": 9487,
+      "sha256": "7e0d1ee428e0ff9b0c33911ae77d7d8190ff5ab2e670538439df63572e36e9a7"
+    },
+    "models/hvmf/scripts/hvmf_mcl3l/m3lcommon.py": {
+      "bytes": 4165,
+      "sha256": "7215a1f63da6d828360e2cc44814cbdac67a3c166e494c836acd014e8fd59ed7"
+    },
+    "models/hvmf/scripts/hvmf_mcl3l/model.py": {
+      "bytes": 10608,
+      "sha256": "4a65371c53e2aa26804f103bbe5f882861b0a1c78082a8348832e481d11744f0"
+    },
+    "models/hvmf/scripts/hvmf_mcl4/engine.py": {
+      "bytes": 24723,
+      "sha256": "1aa05a549f180eca9f8794ea0d19cac8a23a94739975614fe19533456879a8b1"
+    },
+    "models/hvmf/scripts/hvmf_mcl4/execute.py": {
+      "bytes": 14767,
+      "sha256": "88ad4405c56ced37551f160e4699a8359a44ec0933c7cbcb396e17213414ab07"
+    },
+    "models/hvmf/scripts/hvmf_mcl4/m4common.py": {
+      "bytes": 4624,
+      "sha256": "604b557b08293832ed00c483f06ee67ec940741f9293905ca0f5f88d022ee98d"
+    },
+    "models/hvmf/scripts/hvmf_mcl4/model.py": {
+      "bytes": 12633,
+      "sha256": "d6bb8d2e286bced838b653887a66277b9635bd1a253711b75fc6da268f20c9ec"
+    },
+    "models/hvmf/scripts/hvmf_mcl5/bridge.py": {
+      "bytes": 6640,
+      "sha256": "4eb1961ab568c11340d84804f0976318bc8eaeee41a5fc0ba87e331489933856"
+    },
+    "models/hvmf/scripts/hvmf_mcl5/bridge_engine.py": {
+      "bytes": 8473,
+      "sha256": "dfce5edf38c8ec354b74bb956814c97e976001ad22b6a6d9077e8aca3ecb48de"
+    },
+    "models/hvmf/scripts/hvmf_mcl5/bridge_score.py": {
+      "bytes": 3051,
+      "sha256": "90f50f693c6267ab33e51ca4afdaccc8ce9c73057e2c521e01e0c3ed225e03e4"
+    },
+    "models/hvmf/scripts/hvmf_mcl5/calibrate.py": {
+      "bytes": 12003,
+      "sha256": "ffc702f07195a7b7c01ccc1ace0f000992a67d948b82ff8a39f9871ff40d0678"
+    },
+    "models/hvmf/scripts/hvmf_mcl5/execute_candidate.py": {
+      "bytes": 6362,
+      "sha256": "0ec04d86e2509af71b213f40d476d9c936995fd885d9eda5e8f9ab0afc0ab991"
+    },
+    "models/hvmf/scripts/hvmf_mcl5/m5common.py": {
+      "bytes": 3735,
+      "sha256": "28abc4ef4407b8a2914893bfd933c07437ddab2e1a119e2a31a67bbe4ac453b1"
+    },
+    "models/hvmf/scripts/hvmf_mcl6/external_engine.py": {
+      "bytes": 8232,
+      "sha256": "1cb586f4480cdf933fa697610f3ec5ae04132f62718e08040fcd08c19b7c5018"
+    },
+    "models/hvmf/scripts/hvmf_mcl6/m6common.py": {
+      "bytes": 3657,
+      "sha256": "f7db8b9e357f93747262eb1c11f72415222143ded0f0fade09f2add46e2e3fa6"
+    },
+    "models/hvmf/scripts/hvmf_mcl6/polar_law.py": {
+      "bytes": 24299,
+      "sha256": "5f333a34bc41d15c5d366162a58e81deb938cf097aa8c6dc9062e99d012990b4"
+    },
+    "models/hvmf/scripts/hvmf_mcl7/declared_probability.py": {
+      "bytes": 5818,
+      "sha256": "4b917f98c9075587f4d87eb1b826da10c3b301a55251b6a483cc04c7785d0f04"
+    },
+    "models/hvmf/scripts/hvmf_mcl7/human_reference.py": {
+      "bytes": 32253,
+      "sha256": "bc6d3e4a96f22fdb274f42fc7ec9187b958f5047c0eaf7c1817f852757498ec4"
+    },
+    "models/hvmf/scripts/hvmf_mcl7/m7common.py": {
+      "bytes": 3589,
+      "sha256": "4ec24981302b234d185a750e7051d99d40b6efe6d40f57c2c15d21ec4acddab5"
+    },
+    "models/hvmf/scripts/hvmf_mcl7/polar_domain.py": {
+      "bytes": 29706,
+      "sha256": "c60639465fa80f214aff478f53c5dc864366b14f7a17fa362ba9c947d7b8efb0"
+    },
+    "models/hvmf/scripts/hvmf_mcl7/runner.py": {
+      "bytes": 20590,
+      "sha256": "b999ac0afbbf53d5e3b74516dc0d134cd2543add51f3138a7910fbe79fad9f74"
+    },
+    "models/hvmf/scripts/hvmf_mcl8/m8common.py": {
+      "bytes": 4415,
+      "sha256": "cb7c4d3748a2ef4c7dc1142e2821bc53fe53c92d9a5dadc6074c688836c44a2e"
+    },
+    "models/hvmf/scripts/hvmf_mcl8/runner.py": {
+      "bytes": 7917,
+      "sha256": "49753fa6f89187fcf5d6fa483dd4d59a37eca3f835c917d1462deae8005ad7b1"
+    },
+    "models/hvmf/scripts/hvmf_mcl8/stream_block.py": {
+      "bytes": 4504,
+      "sha256": "3c4a078070e53f4273f4704caf7cd62c6a39a85b5849bb7f9bd96dcb6b41ae92"
+    },
+    "models/hvmf/scripts/hvmf_mcl8/transition_probability.py": {
+      "bytes": 2668,
+      "sha256": "25a47d6477ddd7d47772f322482837a7206503f4ef3af7848c8b3613d54a12c8"
+    },
+    "models/hvmf/scripts/hvmf_mcl8/transition_state.py": {
+      "bytes": 4605,
+      "sha256": "368224516f918025155d7370d303d2f1e250b37c45cdf54e62d9df4d487c5ef0"
+    },
+    "models/hvmf/scripts/hvmf_scale_aware/scale_common.py": {
+      "bytes": 6369,
+      "sha256": "e239492bb49322b72399c05a800ffa3f6ee419e7b58e6d7a85980a02821a43e8"
+    },
+    "models/hvmf/scripts/hvmf_stage2_ce1/ccommon.py": {
+      "bytes": 3711,
+      "sha256": "e5f7b1c67463b3479352010291efa3a2a4d711814e811796397923e363bb0373"
+    },
+    "models/hvmf/scripts/hvmf_stage2_ce1/generate_joint.py": {
+      "bytes": 11066,
+      "sha256": "3961c445eed9dc8be470973b08243a5339a7b36c20d268de956b8d9f54c4d14f"
+    },
+    "models/hvmf/scripts/hvmf_stage2_ce1/model.py": {
+      "bytes": 4398,
+      "sha256": "ddd2c409ea892e711c6a59f01c29954ec15a40182931635cb1913d2e79210367"
+    },
+    "models/hvmf/scripts/hvmf_stage2_ce1/subgoal_model.py": {
+      "bytes": 9111,
+      "sha256": "065bcc251f4ca1d5b9fa156c965e01f0e6a4eb476f2e07a9a489f0cc6db4cb7a"
+    },
+    "models/hvmf/scripts/hvmf_stage2_ce2t/generate_joint.py": {
+      "bytes": 9940,
+      "sha256": "85c3c89fc1d0f0e92244e0e7745b79b4e703d4452c1319f2a1df59eb22bf5818"
+    },
+    "models/hvmf/scripts/hvmf_stage2_ce2t/model.py": {
+      "bytes": 6491,
+      "sha256": "7be30554c68d54ef61df6cce5557883b88914a90284df08255dd02692a1f8c55"
+    },
+    "models/hvmf/scripts/hvmf_stage2_ce2t/qcommon.py": {
+      "bytes": 3396,
+      "sha256": "9abad802e039eaf4fff280e50c1a4aa4ba82393da2621597ebcd62fefb326a3b"
+    },
+    "models/hvmf/scripts/hvmf_stage2_go1/gcommon.py": {
+      "bytes": 4117,
+      "sha256": "9ca5db499392794f4fd1f77465591f96119fcf1b69b0f6d61efa3d07d72ef00d"
+    },
+    "models/hvmf/scripts/hvmf_stage2_go1/generate.py": {
+      "bytes": 10363,
+      "sha256": "1f99983a2a0f39dea6536ce02cc95cb5763de3ee687eae8441cc9983e84ec552"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t1_baseline_anchored_rollout/brcommon.py": {
+      "bytes": 3220,
+      "sha256": "44d79f98351d2e60a3f91090fd48643cc13fddd020088833e590e5be2b41a5a9"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t1_closed_loop_execution/clcommon.py": {
+      "bytes": 7298,
+      "sha256": "78621d3202979bd202e451cc06c02242d04dc4769c3e2bdaebab3bab77f89a10"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t1_closed_loop_execution/reproduce.py": {
+      "bytes": 4411,
+      "sha256": "63996f8f9dcc60e4605a479a03f2734de6d5cee3ed36d85969ecf6fc7a757948"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t1_predictive_planning/ppcommon.py": {
+      "bytes": 5245,
+      "sha256": "f4f3d964d9fe61de427e139b66bca0d39eaef0e7acf59ee0ddb14d982d240e22"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t1_temporal_organization/generate.py": {
+      "bytes": 10323,
+      "sha256": "3947b9d61c09265c7d75db696d5feda76e47348987cfd42d8baef956c6e25767"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t1_temporal_organization/tcommon.py": {
+      "bytes": 11097,
+      "sha256": "bf76762685007ed0f6432aaf0e8e152a6a82dc0e5f0051fdeb6cfd22fe08bedd"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2j1/generate.py": {
+      "bytes": 14656,
+      "sha256": "fddd97d830a655110524b2d078b28de0663beb2a602a83fe61d2f32ee8b45079"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2j1/j1common.py": {
+      "bytes": 1960,
+      "sha256": "929a73dafeed913f82546206981267ec2e73ffaae62f3280cc183dc49bf76a00"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2j1/middle_model.py": {
+      "bytes": 7528,
+      "sha256": "092eca6777372da73400b3127847587edf3aba6ff77c2c3f875e73b576317a83"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2j2/generate.py": {
+      "bytes": 15264,
+      "sha256": "74497628e8101e6a233bfed9b366bfc4127ae3a475ffc46f940c79c3cfd9824f"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2j2/j2common.py": {
+      "bytes": 2141,
+      "sha256": "3d6b9903eb5d4d8a53e6872576ce92d9a635b95d8b9e9d754bfc3253e9e122c3"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2j2/model.py": {
+      "bytes": 5832,
+      "sha256": "3c15566f83635fa4a7e625b5e33ea5a16ce15e2a93d4ced760af26dbb6ead54f"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2s1/generate_joint.py": {
+      "bytes": 11974,
+      "sha256": "ceafa8ff8fc5d54910f645ea6102c73949f6856ae49f95611e1ca1327a00bce0"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2s1/model.py": {
+      "bytes": 3074,
+      "sha256": "37344bd818bc655006aa97179448c34f8c0060bfcf097ffacbb0736921299223"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2s1/scommon.py": {
+      "bytes": 2289,
+      "sha256": "61b2e99f9af7183de690fb807daa7d96b5927a8d0890d3a35c446eac0b4406b3"
+    },
+    "models/hvmf/scripts/hvmf_stage2_t2s1/subgoal.py": {
+      "bytes": 26474,
+      "sha256": "86ff9dd3518e6b819def5e42da18fb2d1482ffdc052f538afe5d1b28bc8dba7d"
+    },
+    "models/hvmf/tensor_inventory.json": {
+      "bytes": 212296,
+      "sha256": "e3c2f011a7614707324978756a4e2480eb30bd1e158fde6295f7b1574b8ad9d1"
+    },
+    "scripts/hvmf_motion_engine/AGENTS.md": {
+      "bytes": 361,
+      "sha256": "f6de6dc3a401300375b8efb735f38de73220da999835b7344044c9a28b1e024f"
+    },
+    "scripts/hvmf_motion_engine/README.md": {
+      "bytes": 3094,
+      "sha256": "99942adb87524c0463d8c1279a9f2a87088f6b65314b933892bfe0f6a2edf6a1"
+    },
+    "scripts/hvmf_motion_engine/clip_format.py": {
+      "bytes": 7178,
+      "sha256": "29c42b7ac77a01a6826c01d4a1003316b4bdb8603f493b29726435e75f051489"
+    },
+    "scripts/hvmf_motion_engine/event_smoke_example.py": {
+      "bytes": 4037,
+      "sha256": "55c3384ca83fd695efd6cd0f6f3bd220a3451dd46644fcb438d9447f9ef67edf"
+    },
+    "scripts/hvmf_motion_engine/hvmf_engine.py": {
+      "bytes": 20226,
+      "sha256": "3e3af343b8e465840fcbc210a588d04305498428e71c984542ecf7ef82a2667a"
+    },
+    "scripts/hvmf_motion_engine/plan_metadata.py": {
+      "bytes": 3458,
+      "sha256": "6a9ebe151afa5f859acbc1bc4e78db51ee6b08d4dbfb129efe8984ddb264a209"
+    },
+    "scripts/hvmf_motion_engine/requirements-inference.txt": {
+      "bytes": 231,
+      "sha256": "73ab257bd80b377ee61189cc699b8419f4cd5dee5ace248936630fdc10b2939e"
+    },
+    "scripts/hvmf_motion_engine/run_plan.py": {
+      "bytes": 968,
+      "sha256": "101f87dd193344fbcf96086cffab2e263164104c0712bbbb4b8ee714416bcd13"
+    },
+    "scripts/verify_hvmf_package.py": {
+      "bytes": 2690,
+      "sha256": "89c929cc494341b2726e461be9f68cfb2987ee41c3140e70d04794fac05b6513"
+    }
+  },
+  "source_file_count": 234,
+  "source_bytes": 19543353,
+  "original_tracked_files_modified": [
+    ".gitattributes",
+    ".gitignore",
+    "scripts/check_release_package.py"
+  ],
+  "original_unity_files_modified": 0,
+  "training_calls": 0,
+  "excluded": [
+    "raw_human_data",
+    "real_HVMF_initialization_history",
+    "participant_metadata",
+    "training_caches",
+    "historical_full_archives",
+    "unrelated_checkpoints",
+    "Unity_Library_Temp_Logs",
+    "old_builds",
+    "raw_head_seed_logs",
+    "credentials"
+  ],
+  "verification": "docs/hvmf/evidence/packaging_verification.json",
+  "original_existing_documents_modified": 0,
+  "root_AGENTS_added": false,
+  "publication_scope": "User authorized this independent branch in the existing public collaborator repository; no automatic merge or PR. Git identifies the current commit.",
+  "historical_preparation": "Sealed 2026-12-06 local packages remain unchanged; this branch omits the root README edit and scopes AGENTS to HVMF."
+}

@@ -1,0 +1,1883 @@
+{
+  "schema": "hvmf-reviewed-runtime-export-1",
+  "status": "NUMERICAL_EXPORT_AND_PORTABLE_INFERENCE_VERIFIED",
+  "scope": "fold0, seeds2901/2902; inference only",
+  "source_vendor_manifest_sha256": "6719f00128779818790cb3e9d5053df85c422642d720b63bca7844653c8f92d0",
+  "files": {
+    "results/human_view_motion_foundation/v2/evidence/score_features.py": {
+      "original": {
+        "bytes": 11670,
+        "sha256": "ea3458d06f444bf863fc46e59bb69d48736e1ad0c92de6a965f549b0f4ea2210"
+      },
+      "exported": {
+        "bytes": 11670,
+        "sha256": "ea3458d06f444bf863fc46e59bb69d48736e1ad0c92de6a965f549b0f4ea2210"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_behavior_factorized/bf_common.py": {
+      "original": {
+        "bytes": 3157,
+        "sha256": "6ec3240a4b271449fbd95c4f8e97fc0d0950ade51957066c43155872cf0373b5"
+      },
+      "exported": {
+        "bytes": 3151,
+        "sha256": "d1ff272dab57bd4aa210c8762365b4784ab38c4e4276ba0af99816f2fbc61fe7"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_budget_extension/budget_common.py": {
+      "original": {
+        "bytes": 4929,
+        "sha256": "31541b0036ad37005a10257a9c5ba71a24a935d24fd3ea86c975f9b62ac4288c"
+      },
+      "exported": {
+        "bytes": 4929,
+        "sha256": "31541b0036ad37005a10257a9c5ba71a24a935d24fd3ea86c975f9b62ac4288c"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_bva3/b3common.py": {
+      "original": {
+        "bytes": 4757,
+        "sha256": "4d689436f0dd3cf6f772607cef90f7ca07aa0ca44658c6539691b50edae885ef"
+      },
+      "exported": {
+        "bytes": 4757,
+        "sha256": "4d689436f0dd3cf6f772607cef90f7ca07aa0ca44658c6539691b50edae885ef"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_bva3/fixed_operator.py": {
+      "original": {
+        "bytes": 862,
+        "sha256": "2f9e7324b80f40908117d2754fa6e6f5c5040b768873c7a650320230c81defd3"
+      },
+      "exported": {
+        "bytes": 862,
+        "sha256": "2f9e7324b80f40908117d2754fa6e6f5c5040b768873c7a650320230c81defd3"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_bva3/resource.py": {
+      "original": {
+        "bytes": 1562,
+        "sha256": "8e11234336beb416afe133273ebdbd96607c9a74d0b08bed9e0642f03cdcec40"
+      },
+      "exported": {
+        "bytes": 1562,
+        "sha256": "8e11234336beb416afe133273ebdbd96607c9a74d0b08bed9e0642f03cdcec40"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_e1_conditional_execution/analyze.py": {
+      "original": {
+        "bytes": 14178,
+        "sha256": "bc7664e654ae980e1e7bf1c10fcf0b0338e5e3070973de4d85cfe480193d020e"
+      },
+      "exported": {
+        "bytes": 14228,
+        "sha256": "a612534d48c0e08b848f2654c77fd38dd97b74d53e58f026c4154fa54a4173c1"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 2
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_e1_conditional_execution/ecommon.py": {
+      "original": {
+        "bytes": 5183,
+        "sha256": "313aaefaa42e95aa76b8bf848cc66976b5017a258ce1b9c7d89d187b9936d751"
+      },
+      "exported": {
+        "bytes": 5295,
+        "sha256": "20df5e1e52ce362d689581ef3a2c81cf38c1d4108c8323ff5d84b9f84c01981c"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 2
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_gru_mdn/common.py": {
+      "original": {
+        "bytes": 6142,
+        "sha256": "12304fb7b08f97898694dafd58a08e79d1e5431e624fc650f3c618e9368d5f91"
+      },
+      "exported": {
+        "bytes": 6142,
+        "sha256": "12304fb7b08f97898694dafd58a08e79d1e5431e624fc650f3c618e9368d5f91"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_gru_mdn/model.py": {
+      "original": {
+        "bytes": 4018,
+        "sha256": "951cca54d101102efa3831fc2accb6577caf1b4fb94d314bdf199fc75c46c012"
+      },
+      "exported": {
+        "bytes": 4018,
+        "sha256": "951cca54d101102efa3831fc2accb6577caf1b4fb94d314bdf199fc75c46c012"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_gru_mdn/motion_metrics.py": {
+      "original": {
+        "bytes": 21943,
+        "sha256": "af51c51b0bc4d2a9f984add05e2acbbb227aac9b5398a447273a679f8d2ce854"
+      },
+      "exported": {
+        "bytes": 21943,
+        "sha256": "af51c51b0bc4d2a9f984add05e2acbbb227aac9b5398a447273a679f8d2ce854"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_gru_mdn/score_motion.py": {
+      "original": {
+        "bytes": 31607,
+        "sha256": "37e37648d9716bd08dd809378342ba195d4c045c1fc7c04431c76c00f35c65e7"
+      },
+      "exported": {
+        "bytes": 31607,
+        "sha256": "37e37648d9716bd08dd809378342ba195d4c045c1fc7c04431c76c00f35c65e7"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_gru_mdn/train.py": {
+      "original": {
+        "bytes": 10148,
+        "sha256": "2972a75cb46dbdeeb0dc99c61690cacb009e4dbd3e245898f83911fc79cb012e"
+      },
+      "exported": {
+        "bytes": 10148,
+        "sha256": "2972a75cb46dbdeeb0dc99c61690cacb009e4dbd3e245898f83911fc79cb012e"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_i1_goal_execution/icommon.py": {
+      "original": {
+        "bytes": 3647,
+        "sha256": "049bfb66ac8edd3adfc72dfb01ec21be88775ba37f877afe9317285b2e6a7b96"
+      },
+      "exported": {
+        "bytes": 3638,
+        "sha256": "91eb4c3ebfdc54f1ec171a9cc74e4d481a9b2ab0401c4ab3647bf1d55ce76201"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_i1_goal_execution/imodel.py": {
+      "original": {
+        "bytes": 1564,
+        "sha256": "2bededd1b2df88d310aa7226620f26d9dcfc6b7717f11505d2433877a26aa6a4"
+      },
+      "exported": {
+        "bytes": 1564,
+        "sha256": "2bededd1b2df88d310aa7226620f26d9dcfc6b7717f11505d2433877a26aa6a4"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_i1_goal_execution/iscore.py": {
+      "original": {
+        "bytes": 7454,
+        "sha256": "2c77f4d18b76563ac9f0de05c1dc346d713eda3a2f602ee01134f092e3387b23"
+      },
+      "exported": {
+        "bytes": 7547,
+        "sha256": "954d7376fd7583cc317fcc8342ac33e95abd5998b514fe74e01a3c93a4fa8560"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 1
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_i2_goal_trend_execution/common2.py": {
+      "original": {
+        "bytes": 4582,
+        "sha256": "54da82060c741c2a0808be2183698a3d7a112bd90c9f9fe554622d2ae6fa946f"
+      },
+      "exported": {
+        "bytes": 4577,
+        "sha256": "2c06ac8feb5232207acc74c967ab50a6c0a50ced8886e9900805de0152d21d1c"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_i2_goal_trend_execution/model2.py": {
+      "original": {
+        "bytes": 1559,
+        "sha256": "5ef653ae8950fcdadecdce6dcf6ad624059a420dec25130509e70cad23612ede"
+      },
+      "exported": {
+        "bytes": 1559,
+        "sha256": "5ef653ae8950fcdadecdce6dcf6ad624059a420dec25130509e70cad23612ede"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl1/continuity_model.py": {
+      "original": {
+        "bytes": 2299,
+        "sha256": "fff6bf11f75ea592f6804f276a74214ca688cac551229954c36cdfbdd4f55379"
+      },
+      "exported": {
+        "bytes": 2299,
+        "sha256": "fff6bf11f75ea592f6804f276a74214ca688cac551229954c36cdfbdd4f55379"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl1/cross_source.py": {
+      "original": {
+        "bytes": 27543,
+        "sha256": "2cf93d09f51a45b1a9722128d3ec510af5563f5278f7d3ba8d9b1a92a68ea9f4"
+      },
+      "exported": {
+        "bytes": 27543,
+        "sha256": "2cf93d09f51a45b1a9722128d3ec510af5563f5278f7d3ba8d9b1a92a68ea9f4"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl1/event_execute.py": {
+      "original": {
+        "bytes": 12579,
+        "sha256": "52e0642d8b29b775515a6c06111cea33aeb730b6b2d53e0df52f197c86997df7"
+      },
+      "exported": {
+        "bytes": 12579,
+        "sha256": "52e0642d8b29b775515a6c06111cea33aeb730b6b2d53e0df52f197c86997df7"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl1/macro_execute.py": {
+      "original": {
+        "bytes": 12561,
+        "sha256": "b95b4b17ff2e1fb116ef08c81dbaf8c0288049bd04f61cdfa733c5c2560a2d67"
+      },
+      "exported": {
+        "bytes": 12561,
+        "sha256": "b95b4b17ff2e1fb116ef08c81dbaf8c0288049bd04f61cdfa733c5c2560a2d67"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl1/mcommon.py": {
+      "original": {
+        "bytes": 2542,
+        "sha256": "de92149ba4933ebb6f60c111f67e47e146b1a85f39c68482cf85b8cdc71b4481"
+      },
+      "exported": {
+        "bytes": 2542,
+        "sha256": "de92149ba4933ebb6f60c111f67e47e146b1a85f39c68482cf85b8cdc71b4481"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl2/execute.py": {
+      "original": {
+        "bytes": 32793,
+        "sha256": "29aeb415de31dd4afe50266e16da708546226f10a41a2ba150d780534a02d72e"
+      },
+      "exported": {
+        "bytes": 32793,
+        "sha256": "29aeb415de31dd4afe50266e16da708546226f10a41a2ba150d780534a02d72e"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl2/m2common.py": {
+      "original": {
+        "bytes": 3597,
+        "sha256": "1b4653f4320072a24ff35d9a10829dd086db0513a08adb431407099dcefa0906"
+      },
+      "exported": {
+        "bytes": 3597,
+        "sha256": "1b4653f4320072a24ff35d9a10829dd086db0513a08adb431407099dcefa0906"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl2/sequence_model.py": {
+      "original": {
+        "bytes": 5798,
+        "sha256": "3f5a71aebfeb023a9ed6b7d54c228df5f9c1654c413aed089810e15c61aca14c"
+      },
+      "exported": {
+        "bytes": 5798,
+        "sha256": "3f5a71aebfeb023a9ed6b7d54c228df5f9c1654c413aed089810e15c61aca14c"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl3l/execute.py": {
+      "original": {
+        "bytes": 9487,
+        "sha256": "7e0d1ee428e0ff9b0c33911ae77d7d8190ff5ab2e670538439df63572e36e9a7"
+      },
+      "exported": {
+        "bytes": 9487,
+        "sha256": "7e0d1ee428e0ff9b0c33911ae77d7d8190ff5ab2e670538439df63572e36e9a7"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl3l/m3lcommon.py": {
+      "original": {
+        "bytes": 4162,
+        "sha256": "09c64676b537a189466cd89ce14345979f9e965c7c171e144532b5ed3eea4a29"
+      },
+      "exported": {
+        "bytes": 4165,
+        "sha256": "7215a1f63da6d828360e2cc44814cbdac67a3c166e494c836acd014e8fd59ed7"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl3l/model.py": {
+      "original": {
+        "bytes": 10608,
+        "sha256": "4a65371c53e2aa26804f103bbe5f882861b0a1c78082a8348832e481d11744f0"
+      },
+      "exported": {
+        "bytes": 10608,
+        "sha256": "4a65371c53e2aa26804f103bbe5f882861b0a1c78082a8348832e481d11744f0"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl4/engine.py": {
+      "original": {
+        "bytes": 24723,
+        "sha256": "1aa05a549f180eca9f8794ea0d19cac8a23a94739975614fe19533456879a8b1"
+      },
+      "exported": {
+        "bytes": 24723,
+        "sha256": "1aa05a549f180eca9f8794ea0d19cac8a23a94739975614fe19533456879a8b1"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl4/execute.py": {
+      "original": {
+        "bytes": 14767,
+        "sha256": "88ad4405c56ced37551f160e4699a8359a44ec0933c7cbcb396e17213414ab07"
+      },
+      "exported": {
+        "bytes": 14767,
+        "sha256": "88ad4405c56ced37551f160e4699a8359a44ec0933c7cbcb396e17213414ab07"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl4/m4common.py": {
+      "original": {
+        "bytes": 4599,
+        "sha256": "b604d8c87d9f6d0d77de19b14e7b4079f9e4c1a5c6042852d67a469d8b4105eb"
+      },
+      "exported": {
+        "bytes": 4624,
+        "sha256": "604b557b08293832ed00c483f06ee67ec940741f9293905ca0f5f88d022ee98d"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl4/model.py": {
+      "original": {
+        "bytes": 12633,
+        "sha256": "d6bb8d2e286bced838b653887a66277b9635bd1a253711b75fc6da268f20c9ec"
+      },
+      "exported": {
+        "bytes": 12633,
+        "sha256": "d6bb8d2e286bced838b653887a66277b9635bd1a253711b75fc6da268f20c9ec"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl5/bridge.py": {
+      "original": {
+        "bytes": 6640,
+        "sha256": "4eb1961ab568c11340d84804f0976318bc8eaeee41a5fc0ba87e331489933856"
+      },
+      "exported": {
+        "bytes": 6640,
+        "sha256": "4eb1961ab568c11340d84804f0976318bc8eaeee41a5fc0ba87e331489933856"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl5/bridge_engine.py": {
+      "original": {
+        "bytes": 8473,
+        "sha256": "dfce5edf38c8ec354b74bb956814c97e976001ad22b6a6d9077e8aca3ecb48de"
+      },
+      "exported": {
+        "bytes": 8473,
+        "sha256": "dfce5edf38c8ec354b74bb956814c97e976001ad22b6a6d9077e8aca3ecb48de"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl5/bridge_score.py": {
+      "original": {
+        "bytes": 3051,
+        "sha256": "90f50f693c6267ab33e51ca4afdaccc8ce9c73057e2c521e01e0c3ed225e03e4"
+      },
+      "exported": {
+        "bytes": 3051,
+        "sha256": "90f50f693c6267ab33e51ca4afdaccc8ce9c73057e2c521e01e0c3ed225e03e4"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl5/calibrate.py": {
+      "original": {
+        "bytes": 12003,
+        "sha256": "ffc702f07195a7b7c01ccc1ace0f000992a67d948b82ff8a39f9871ff40d0678"
+      },
+      "exported": {
+        "bytes": 12003,
+        "sha256": "ffc702f07195a7b7c01ccc1ace0f000992a67d948b82ff8a39f9871ff40d0678"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl5/execute_candidate.py": {
+      "original": {
+        "bytes": 6362,
+        "sha256": "0ec04d86e2509af71b213f40d476d9c936995fd885d9eda5e8f9ab0afc0ab991"
+      },
+      "exported": {
+        "bytes": 6362,
+        "sha256": "0ec04d86e2509af71b213f40d476d9c936995fd885d9eda5e8f9ab0afc0ab991"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl5/m5common.py": {
+      "original": {
+        "bytes": 3727,
+        "sha256": "fb5596d9a4c5b0e308f19b1c0da10f7207e7e0848ac873d0578a875e4680360b"
+      },
+      "exported": {
+        "bytes": 3735,
+        "sha256": "28abc4ef4407b8a2914893bfd933c07437ddab2e1a119e2a31a67bbe4ac453b1"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl6/external_engine.py": {
+      "original": {
+        "bytes": 8232,
+        "sha256": "1cb586f4480cdf933fa697610f3ec5ae04132f62718e08040fcd08c19b7c5018"
+      },
+      "exported": {
+        "bytes": 8232,
+        "sha256": "1cb586f4480cdf933fa697610f3ec5ae04132f62718e08040fcd08c19b7c5018"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl6/m6common.py": {
+      "original": {
+        "bytes": 3656,
+        "sha256": "696bf4f0ae5a1372d7246e9aedb8f980f2aea5985393e3f1e2cba6ef93e8290f"
+      },
+      "exported": {
+        "bytes": 3657,
+        "sha256": "f7db8b9e357f93747262eb1c11f72415222143ded0f0fade09f2add46e2e3fa6"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl6/polar_law.py": {
+      "original": {
+        "bytes": 24299,
+        "sha256": "5f333a34bc41d15c5d366162a58e81deb938cf097aa8c6dc9062e99d012990b4"
+      },
+      "exported": {
+        "bytes": 24299,
+        "sha256": "5f333a34bc41d15c5d366162a58e81deb938cf097aa8c6dc9062e99d012990b4"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl7/declared_probability.py": {
+      "original": {
+        "bytes": 5818,
+        "sha256": "4b917f98c9075587f4d87eb1b826da10c3b301a55251b6a483cc04c7785d0f04"
+      },
+      "exported": {
+        "bytes": 5818,
+        "sha256": "4b917f98c9075587f4d87eb1b826da10c3b301a55251b6a483cc04c7785d0f04"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl7/human_reference.py": {
+      "original": {
+        "bytes": 32253,
+        "sha256": "bc6d3e4a96f22fdb274f42fc7ec9187b958f5047c0eaf7c1817f852757498ec4"
+      },
+      "exported": {
+        "bytes": 32253,
+        "sha256": "bc6d3e4a96f22fdb274f42fc7ec9187b958f5047c0eaf7c1817f852757498ec4"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl7/m7common.py": {
+      "original": {
+        "bytes": 3588,
+        "sha256": "0ebd6c5bed46e5a275d4e227550175018d1b176c8154888d7ee96f8c341a3991"
+      },
+      "exported": {
+        "bytes": 3589,
+        "sha256": "4ec24981302b234d185a750e7051d99d40b6efe6d40f57c2c15d21ec4acddab5"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl7/polar_domain.py": {
+      "original": {
+        "bytes": 29706,
+        "sha256": "c60639465fa80f214aff478f53c5dc864366b14f7a17fa362ba9c947d7b8efb0"
+      },
+      "exported": {
+        "bytes": 29706,
+        "sha256": "c60639465fa80f214aff478f53c5dc864366b14f7a17fa362ba9c947d7b8efb0"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl7/runner.py": {
+      "original": {
+        "bytes": 20590,
+        "sha256": "b999ac0afbbf53d5e3b74516dc0d134cd2543add51f3138a7910fbe79fad9f74"
+      },
+      "exported": {
+        "bytes": 20590,
+        "sha256": "b999ac0afbbf53d5e3b74516dc0d134cd2543add51f3138a7910fbe79fad9f74"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl8/m8common.py": {
+      "original": {
+        "bytes": 4412,
+        "sha256": "1eab97a8d08fba3bf053bc9ec4ddc8591ef061c6a616770445818519de6c801b"
+      },
+      "exported": {
+        "bytes": 4415,
+        "sha256": "cb7c4d3748a2ef4c7dc1142e2821bc53fe53c92d9a5dadc6074c688836c44a2e"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl8/runner.py": {
+      "original": {
+        "bytes": 7917,
+        "sha256": "49753fa6f89187fcf5d6fa483dd4d59a37eca3f835c917d1462deae8005ad7b1"
+      },
+      "exported": {
+        "bytes": 7917,
+        "sha256": "49753fa6f89187fcf5d6fa483dd4d59a37eca3f835c917d1462deae8005ad7b1"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl8/stream_block.py": {
+      "original": {
+        "bytes": 4504,
+        "sha256": "3c4a078070e53f4273f4704caf7cd62c6a39a85b5849bb7f9bd96dcb6b41ae92"
+      },
+      "exported": {
+        "bytes": 4504,
+        "sha256": "3c4a078070e53f4273f4704caf7cd62c6a39a85b5849bb7f9bd96dcb6b41ae92"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl8/transition_state.py": {
+      "original": {
+        "bytes": 4605,
+        "sha256": "368224516f918025155d7370d303d2f1e250b37c45cdf54e62d9df4d487c5ef0"
+      },
+      "exported": {
+        "bytes": 4605,
+        "sha256": "368224516f918025155d7370d303d2f1e250b37c45cdf54e62d9df4d487c5ef0"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_scale_aware/scale_common.py": {
+      "original": {
+        "bytes": 6356,
+        "sha256": "09dcc54f1feb1efc2630bbac3ee33675fede0a9c3f4aa19aca6db79a42d8ddb0"
+      },
+      "exported": {
+        "bytes": 6369,
+        "sha256": "e239492bb49322b72399c05a800ffa3f6ee419e7b58e6d7a85980a02821a43e8"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_ce1/ccommon.py": {
+      "original": {
+        "bytes": 3723,
+        "sha256": "588d10e2cbdf95585d1067ffed193f926d133c11b6f4e1c7061e97f3106b0058"
+      },
+      "exported": {
+        "bytes": 3711,
+        "sha256": "e5f7b1c67463b3479352010291efa3a2a4d711814e811796397923e363bb0373"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_ce1/generate_joint.py": {
+      "original": {
+        "bytes": 11066,
+        "sha256": "3961c445eed9dc8be470973b08243a5339a7b36c20d268de956b8d9f54c4d14f"
+      },
+      "exported": {
+        "bytes": 11066,
+        "sha256": "3961c445eed9dc8be470973b08243a5339a7b36c20d268de956b8d9f54c4d14f"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_ce1/model.py": {
+      "original": {
+        "bytes": 4398,
+        "sha256": "ddd2c409ea892e711c6a59f01c29954ec15a40182931635cb1913d2e79210367"
+      },
+      "exported": {
+        "bytes": 4398,
+        "sha256": "ddd2c409ea892e711c6a59f01c29954ec15a40182931635cb1913d2e79210367"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_ce1/subgoal_model.py": {
+      "original": {
+        "bytes": 9111,
+        "sha256": "065bcc251f4ca1d5b9fa156c965e01f0e6a4eb476f2e07a9a489f0cc6db4cb7a"
+      },
+      "exported": {
+        "bytes": 9111,
+        "sha256": "065bcc251f4ca1d5b9fa156c965e01f0e6a4eb476f2e07a9a489f0cc6db4cb7a"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_ce2t/generate_joint.py": {
+      "original": {
+        "bytes": 9940,
+        "sha256": "85c3c89fc1d0f0e92244e0e7745b79b4e703d4452c1319f2a1df59eb22bf5818"
+      },
+      "exported": {
+        "bytes": 9940,
+        "sha256": "85c3c89fc1d0f0e92244e0e7745b79b4e703d4452c1319f2a1df59eb22bf5818"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_ce2t/model.py": {
+      "original": {
+        "bytes": 6491,
+        "sha256": "7be30554c68d54ef61df6cce5557883b88914a90284df08255dd02692a1f8c55"
+      },
+      "exported": {
+        "bytes": 6491,
+        "sha256": "7be30554c68d54ef61df6cce5557883b88914a90284df08255dd02692a1f8c55"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_ce2t/qcommon.py": {
+      "original": {
+        "bytes": 3405,
+        "sha256": "75c3dc53c9f19892f231703e93fc386eacab9249f1a63a1ec078f4e25d537642"
+      },
+      "exported": {
+        "bytes": 3396,
+        "sha256": "9abad802e039eaf4fff280e50c1a4aa4ba82393da2621597ebcd62fefb326a3b"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_go1/gcommon.py": {
+      "original": {
+        "bytes": 4115,
+        "sha256": "aea54e70ac674d68943fd02cbb3791aa783bf0e8f923fa7d8a6eb7cda9df7e36"
+      },
+      "exported": {
+        "bytes": 4117,
+        "sha256": "9ca5db499392794f4fd1f77465591f96119fcf1b69b0f6d61efa3d07d72ef00d"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_go1/generate.py": {
+      "original": {
+        "bytes": 10363,
+        "sha256": "1f99983a2a0f39dea6536ce02cc95cb5763de3ee687eae8441cc9983e84ec552"
+      },
+      "exported": {
+        "bytes": 10363,
+        "sha256": "1f99983a2a0f39dea6536ce02cc95cb5763de3ee687eae8441cc9983e84ec552"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t1_baseline_anchored_rollout/brcommon.py": {
+      "original": {
+        "bytes": 3235,
+        "sha256": "1a923f3fdfba26ad6e2ec13a261ef2ca12ff791155db677ac8ef49ddd3796a20"
+      },
+      "exported": {
+        "bytes": 3220,
+        "sha256": "44d79f98351d2e60a3f91090fd48643cc13fddd020088833e590e5be2b41a5a9"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t1_closed_loop_execution/clcommon.py": {
+      "original": {
+        "bytes": 7266,
+        "sha256": "f08d30aebe8bf2f71558cf91df6cef81fc53f5e8a669e3ae2018d0db12c1e6f8"
+      },
+      "exported": {
+        "bytes": 7298,
+        "sha256": "78621d3202979bd202e451cc06c02242d04dc4769c3e2bdaebab3bab77f89a10"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t1_closed_loop_execution/reproduce.py": {
+      "original": {
+        "bytes": 4411,
+        "sha256": "63996f8f9dcc60e4605a479a03f2734de6d5cee3ed36d85969ecf6fc7a757948"
+      },
+      "exported": {
+        "bytes": 4411,
+        "sha256": "63996f8f9dcc60e4605a479a03f2734de6d5cee3ed36d85969ecf6fc7a757948"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t1_predictive_planning/ppcommon.py": {
+      "original": {
+        "bytes": 5239,
+        "sha256": "71e713d2a7e0deeae6929b3de12d194dd1861e00f94ff122a60ba4c1138abe28"
+      },
+      "exported": {
+        "bytes": 5245,
+        "sha256": "f4f3d964d9fe61de427e139b66bca0d39eaef0e7acf59ee0ddb14d982d240e22"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t1_temporal_organization/generate.py": {
+      "original": {
+        "bytes": 10323,
+        "sha256": "3947b9d61c09265c7d75db696d5feda76e47348987cfd42d8baef956c6e25767"
+      },
+      "exported": {
+        "bytes": 10323,
+        "sha256": "3947b9d61c09265c7d75db696d5feda76e47348987cfd42d8baef956c6e25767"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t1_temporal_organization/tcommon.py": {
+      "original": {
+        "bytes": 10980,
+        "sha256": "be77e65229541e9b4df4b1bff46941a73e5f9170e7fc7ce96dd4aaa7b692de23"
+      },
+      "exported": {
+        "bytes": 11097,
+        "sha256": "bf76762685007ed0f6432aaf0e8e152a6a82dc0e5f0051fdeb6cfd22fe08bedd"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2j1/generate.py": {
+      "original": {
+        "bytes": 14656,
+        "sha256": "fddd97d830a655110524b2d078b28de0663beb2a602a83fe61d2f32ee8b45079"
+      },
+      "exported": {
+        "bytes": 14656,
+        "sha256": "fddd97d830a655110524b2d078b28de0663beb2a602a83fe61d2f32ee8b45079"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2j1/j1common.py": {
+      "original": {
+        "bytes": 1993,
+        "sha256": "19a7e4cca58694e8f2e9dfe9c2148fa6cfef23e520f5b1c56dc6d013ae642c18"
+      },
+      "exported": {
+        "bytes": 1960,
+        "sha256": "929a73dafeed913f82546206981267ec2e73ffaae62f3280cc183dc49bf76a00"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 1,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2j1/middle_model.py": {
+      "original": {
+        "bytes": 7528,
+        "sha256": "092eca6777372da73400b3127847587edf3aba6ff77c2c3f875e73b576317a83"
+      },
+      "exported": {
+        "bytes": 7528,
+        "sha256": "092eca6777372da73400b3127847587edf3aba6ff77c2c3f875e73b576317a83"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2j2/generate.py": {
+      "original": {
+        "bytes": 15264,
+        "sha256": "74497628e8101e6a233bfed9b366bfc4127ae3a475ffc46f940c79c3cfd9824f"
+      },
+      "exported": {
+        "bytes": 15264,
+        "sha256": "74497628e8101e6a233bfed9b366bfc4127ae3a475ffc46f940c79c3cfd9824f"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2j2/j2common.py": {
+      "original": {
+        "bytes": 2141,
+        "sha256": "3d6b9903eb5d4d8a53e6872576ce92d9a635b95d8b9e9d754bfc3253e9e122c3"
+      },
+      "exported": {
+        "bytes": 2141,
+        "sha256": "3d6b9903eb5d4d8a53e6872576ce92d9a635b95d8b9e9d754bfc3253e9e122c3"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2j2/model.py": {
+      "original": {
+        "bytes": 5832,
+        "sha256": "3c15566f83635fa4a7e625b5e33ea5a16ce15e2a93d4ced760af26dbb6ead54f"
+      },
+      "exported": {
+        "bytes": 5832,
+        "sha256": "3c15566f83635fa4a7e625b5e33ea5a16ce15e2a93d4ced760af26dbb6ead54f"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2s1/generate_joint.py": {
+      "original": {
+        "bytes": 11974,
+        "sha256": "ceafa8ff8fc5d54910f645ea6102c73949f6856ae49f95611e1ca1327a00bce0"
+      },
+      "exported": {
+        "bytes": 11974,
+        "sha256": "ceafa8ff8fc5d54910f645ea6102c73949f6856ae49f95611e1ca1327a00bce0"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2s1/model.py": {
+      "original": {
+        "bytes": 3074,
+        "sha256": "37344bd818bc655006aa97179448c34f8c0060bfcf097ffacbb0736921299223"
+      },
+      "exported": {
+        "bytes": 3074,
+        "sha256": "37344bd818bc655006aa97179448c34f8c0060bfcf097ffacbb0736921299223"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2s1/scommon.py": {
+      "original": {
+        "bytes": 2289,
+        "sha256": "61b2e99f9af7183de690fb807daa7d96b5927a8d0890d3a35c446eac0b4406b3"
+      },
+      "exported": {
+        "bytes": 2289,
+        "sha256": "61b2e99f9af7183de690fb807daa7d96b5927a8d0890d3a35c446eac0b4406b3"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_stage2_t2s1/subgoal.py": {
+      "original": {
+        "bytes": 26474,
+        "sha256": "86ff9dd3518e6b819def5e42da18fb2d1482ffdc052f538afe5d1b28bc8dba7d"
+      },
+      "exported": {
+        "bytes": 26474,
+        "sha256": "86ff9dd3518e6b819def5e42da18fb2d1482ffdc052f538afe5d1b28bc8dba7d"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "scripts/hvmf_mcl8/transition_probability.py": {
+      "original": {
+        "bytes": 2668,
+        "sha256": "25a47d6477ddd7d47772f322482837a7206503f4ef3af7848c8b3613d54a12c8"
+      },
+      "exported": {
+        "bytes": 2668,
+        "sha256": "25a47d6477ddd7d47772f322482837a7206503f4ef3af7848c8b3613d54a12c8"
+      },
+      "role": "frozen_source",
+      "non_inference_privacy_edits": {
+        "authorization_locators": 0,
+        "historical_exclusion_literals": 0
+      },
+      "inference_ast_preserved": true
+    },
+    "results/human_view_motion_foundation/gru_mdn_v1_3_budget_extension_v1/checkpoints/fold0_seed1701_outer_complete.pt": {
+      "original": {
+        "bytes": 88947,
+        "sha256": "f162a56bb19f47ea8779a2d7f41b5dd5f9f3dab58510c3ee3fb247264781ee51"
+      },
+      "exported": {
+        "bytes": 19047,
+        "sha256": "9d9e8646a99260b97af879de780b84db9cba58ee67a3cd605171d6d9212cb6e7"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "model",
+        "scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 7
+    },
+    "results/human_view_motion_foundation/hvmf_i2_goal_trend_execution_v1/checkpoints/GT_fold0_seed1701_complete.pt": {
+      "original": {
+        "bytes": 39677,
+        "sha256": "aaecdd9210cfb96ab84bd9ef0f42c47211d296a34bc73160ed3c81997dd9fabd"
+      },
+      "exported": {
+        "bytes": 10459,
+        "sha256": "1acd93a7697bf4295d6f5a0c7063d6ad9842d3845edf3a2cb575e71add12af0b"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "adapter"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 4
+    },
+    "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/checkpoints/FLEX_SELECTIVE_fold0_seed2901.pt": {
+      "original": {
+        "bytes": 529201,
+        "sha256": "51d1e37f18051aa057e31e0cb2ad29a9d0062f4501ee013372d9755ff9041986"
+      },
+      "exported": {
+        "bytes": 313732,
+        "sha256": "c5eb7677c54f6f38cec629b9577f5ade05eefe67f63538a47f860e2618de38fc"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "parent_state",
+        "parent_normalization.center",
+        "parent_normalization.scale",
+        "selected_state"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 17
+    },
+    "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/checkpoints/FLEX_SELECTIVE_fold0_seed2902.pt": {
+      "original": {
+        "bytes": 529201,
+        "sha256": "8d92b7221390b21f262fdb574349597e150a80e0c442cacbebe85fda0728705a"
+      },
+      "exported": {
+        "bytes": 313732,
+        "sha256": "06800e1c4e0d890607984ecb9819c18e988be3bc58b6d3570c5a4f6f904b8b8f"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "parent_state",
+        "parent_normalization.center",
+        "parent_normalization.scale",
+        "selected_state"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 17
+    },
+    "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/checkpoints/DENSE_fold0_seed2901/step0800.pt": {
+      "original": {
+        "bytes": 107009,
+        "sha256": "8a82fed8f8d9038be9d8e5093bc1a94a8012fcc5d68e4a5c25ecd736353cb4d5"
+      },
+      "exported": {
+        "bytes": 36257,
+        "sha256": "44027ee3f2d15d6733f146ac91593621edff8e110ab0531abe6c6d73bfd17d27"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "selected_state",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 206
+    },
+    "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/checkpoints/DENSE_fold0_seed2902/step0800.pt": {
+      "original": {
+        "bytes": 107009,
+        "sha256": "8683acbc5833982af83d1c46c419e538c60e0269032c380254cd1c17a0d28c76"
+      },
+      "exported": {
+        "bytes": 36257,
+        "sha256": "c8c7baf08ae3ed3bb56b97975d0a6312e90d9afa88e49a23109364cd8934827b"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "selected_state",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 206
+    },
+    "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/checkpoints/POSITION_fold0_seed2901/step0400.pt": {
+      "original": {
+        "bytes": 3303,
+        "sha256": "5df4257451c1e54bda059b7870d729aa738ce55358ff3dda3edff504a645af55"
+      },
+      "exported": {
+        "bytes": 1776,
+        "sha256": "ea445874a305f9cd591ae2f882d687d21e633ab6d165d33f7035425b453d3aea"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "state"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 1
+    },
+    "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/checkpoints/POSITION_fold0_seed2902/step0400.pt": {
+      "original": {
+        "bytes": 3303,
+        "sha256": "95d9073c25460b57bae3961bfd22f25866dc85bffbaab08a548a8f5fdc38aff5"
+      },
+      "exported": {
+        "bytes": 1776,
+        "sha256": "baf07c52e35be1736bb462b1b15b42dbb251a9d20e5bfe793b93068c66754c74"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "state"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 1
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/adapter_checkpoints/B_fold0_best.pt": {
+      "original": {
+        "bytes": 117407,
+        "sha256": "8fe16bc4c5fed5621953ee2a4aa9ac0765eacec072c21e670643e0da780e081c"
+      },
+      "exported": {
+        "bytes": 37651,
+        "sha256": "4e732fd245371d73e2f08e551b8ba609dcf207815f50281a61c99f3c5180b889"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 96
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/adapter_checkpoints/C_fold0_best.pt": {
+      "original": {
+        "bytes": 131359,
+        "sha256": "26954c16b6bd4c3918242d91eaab2657d014841d3e6ea949ad98c8fdeb28c990"
+      },
+      "exported": {
+        "bytes": 39955,
+        "sha256": "b66c091082b64272281c853deec1512233a6f3c8a2ccd3d0c349b6de4084b2ef"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 112
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_checkpoints/C_fold0_selected.pt": {
+      "original": {
+        "bytes": 106005,
+        "sha256": "d181c752e7ad2eaa08115e1019614f5c9275e4140e37967afe1e489ad6876a4a"
+      },
+      "exported": {
+        "bytes": 33995,
+        "sha256": "cb68734798d42c0a4471502a4f529f07e8d3634af9a83be5694e39c39d71e7c1"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "head",
+        "normalization.center",
+        "normalization.scale",
+        "normalization.target_scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 87
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2j2_joint_execution_v1/adapter_checkpoints/J_fold0_best.pt": {
+      "original": {
+        "bytes": 136287,
+        "sha256": "753f91559c818759b6574875e676f9b876d97eb2fea54d16b3f8fab033b5f954"
+      },
+      "exported": {
+        "bytes": 41043,
+        "sha256": "e788643f1774d5ee67311484dd8ecba15810c5dc7ee30a1a9e7e0ebd433c9ba3"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 120
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/adapter_checkpoints/C_fold0_best.pt": {
+      "original": {
+        "bytes": 123871,
+        "sha256": "9c73d038ac6cec8876f95d68b3d0dacaa46eba480dfaf955341405d5bc73fccf"
+      },
+      "exported": {
+        "bytes": 39251,
+        "sha256": "1080291cd59b642b24d4aed1617b8b23bd3d809e20450e6f76f8691a99aa871e"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "adapter",
+        "normalization.center",
+        "normalization.scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 10
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/subgoal_checkpoints/B_fold0_best.pt": {
+      "original": {
+        "bytes": 113439,
+        "sha256": "b0712b08eb6c0d2860184bafb8041c1565fbec0259d53509b6cc03f373afea69"
+      },
+      "exported": {
+        "bytes": 35731,
+        "sha256": "e87a55310f0511548261cb25eff3ca5c5c01423375f3ee651489120192246a7a"
+      },
+      "role": "inference_checkpoint",
+      "retained_fields": [
+        "head",
+        "normalization.center",
+        "normalization.scale",
+        "normalization.target_scale"
+      ],
+      "all_retained_numeric_values_exact": true,
+      "numeric_leaf_count": 83
+    },
+    "results/human_view_motion_foundation/gru_mdn_v1_5_behavior_factorized_v1/foundation_checkpoint_manifest.json": {
+      "original": {
+        "bytes": 21317,
+        "sha256": "fbd608ae7b0c6bac1d72333eefe8e00ab7ad796409726f5b43ebc1d07f56a55d"
+      },
+      "exported": {
+        "bytes": 394,
+        "sha256": "605935b0cfc8fa307bfb1a8e07ef6530bac89c337a6ce23b10e0e0e379880bdf"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "fold0_seed1701_outer.path",
+        "fold0_seed1701_outer.binding",
+        "fold0_seed1701_outer.parameter_hash"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_i1_goal_conditioned_execution_v1/initialization_manifest.json": {
+      "original": {
+        "bytes": 377,
+        "sha256": "602363c6aea0829156606773f005fc4b5edbb93d5114c0c10d152729c91bf972"
+      },
+      "exported": {
+        "bytes": 104,
+        "sha256": "38323d09359af9dd3c9f62610ed7c9636aa524498adf6fca282bc034430f517f"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "1701.hash"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_i2_goal_trend_execution_v1/training_manifest.json": {
+      "original": {
+        "bytes": 273474,
+        "sha256": "362d15376d38705e322e53d03738d1f02789f103e67917a1acb59ac9e6f7d635"
+      },
+      "exported": {
+        "bytes": 298,
+        "sha256": "162e432383c7769ad6cc00147c7696548be7b97c967e4cbb6c1ac732373c7628"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "outer_models.GT_fold0_seed1701.checkpoint",
+        "outer_models.GT_fold0_seed1701.binding",
+        "status"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/training_FLEX_manifest.json": {
+      "original": {
+        "bytes": 2935752,
+        "sha256": "e0e7edce511ec651774bb256a6d07467e2a3f87568abb93bb384040d473ca43a"
+      },
+      "exported": {
+        "bytes": 626,
+        "sha256": "6abc1b0304ba25e30c9ea1b19838239fde9ee410e9883522bb42bafdaa119bfc"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.FLEX_SELECTIVE_fold0_seed2901.checkpoint",
+        "models.FLEX_SELECTIVE_fold0_seed2901.binding",
+        "models.FLEX_SELECTIVE_fold0_seed2901.selected_step",
+        "models.FLEX_SELECTIVE_fold0_seed2902.checkpoint",
+        "models.FLEX_SELECTIVE_fold0_seed2902.binding",
+        "models.FLEX_SELECTIVE_fold0_seed2902.selected_step"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/training_DENSE_manifest.json": {
+      "original": {
+        "bytes": 152410,
+        "sha256": "0dc1dd4e15576be025337a04fe4386418f7a7737c9c72379d071b3c51d2d1015"
+      },
+      "exported": {
+        "bytes": 604,
+        "sha256": "ac3d9b5764150202b3fa922d1310af20c8d27257b5f3b8b1e3997a7d6f0fac85"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.DENSE_fold0_seed2901.checkpoint",
+        "models.DENSE_fold0_seed2901.binding",
+        "models.DENSE_fold0_seed2901.selected_step",
+        "models.DENSE_fold0_seed2902.checkpoint",
+        "models.DENSE_fold0_seed2902.binding",
+        "models.DENSE_fold0_seed2902.selected_step"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/reference_manifest.json": {
+      "original": {
+        "bytes": 1176002,
+        "sha256": "79cc3c031f2fa45baec0c6b350d07e27798154e88fe787802e3ac979f2a62f81"
+      },
+      "exported": {
+        "bytes": 148,
+        "sha256": "9059c647aec45a4c59ebb67b96e3469782f7ce527025e235add093f5c6d8fc26"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "folds.0.radii.local",
+        "folds.0.radii.macro"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/calibration_POSITION_manifest.json": {
+      "original": {
+        "bytes": 62870,
+        "sha256": "222d166980b85cc6ee1bb72124c285a134986594cfc10b278100a8532b9b8d9f"
+      },
+      "exported": {
+        "bytes": 614,
+        "sha256": "0aa38b5cdbe1fa5e1c26fb3442f4d61c953f529d06b764d3345143f9db2a1da5"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.POSITION_fold0_seed2901.checkpoint",
+        "models.POSITION_fold0_seed2901.binding",
+        "models.POSITION_fold0_seed2901.selected_step",
+        "models.POSITION_fold0_seed2902.checkpoint",
+        "models.POSITION_fold0_seed2902.binding",
+        "models.POSITION_fold0_seed2902.selected_step"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/selection.json": {
+      "original": {
+        "bytes": 33360,
+        "sha256": "7eca310d6144b6a633457c07f716e01d0113d95c74d1fee2a7b693042311459f"
+      },
+      "exported": {
+        "bytes": 250,
+        "sha256": "d1d188619d589080b5921665551c6431825c6c8a238b0c33801d45e0268ee72f"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "selected_arm",
+        "selected_calibration_manifest.binding"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/adapter_training_manifest.json": {
+      "original": {
+        "bytes": 351973,
+        "sha256": "3c9acde20a8eabab4fb83a1df59d5c3735d4dcb299224edf4cbc3349eac4bf89"
+      },
+      "exported": {
+        "bytes": 276,
+        "sha256": "c3c3fd526ba15e2b4d859cfd4ff2ca03c56c989921511503ef4515443226f600"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.B_fold0.checkpoint",
+        "models.B_fold0.binding"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/adapter_training_manifest.json": {
+      "original": {
+        "bytes": 286978,
+        "sha256": "95bb6fad0f6636e4de952cef73bc3d3bd9a1f29901c7859d5134588fbd10ab58"
+      },
+      "exported": {
+        "bytes": 276,
+        "sha256": "f81b674e1388390f44252389536c167cf8cc001cfb7f8ec22dacf1fdcd5fe0e1"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.C_fold0.checkpoint",
+        "models.C_fold0.binding"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2j2_joint_execution_v1/adapter_training_manifest.json": {
+      "original": {
+        "bytes": 384863,
+        "sha256": "0e149a71c5baaeb2431fc08f684f9c5337d1577c440ed32383057b21327a1932"
+      },
+      "exported": {
+        "bytes": 276,
+        "sha256": "f6e8335807f15977cf88f1633efe4a4794f382e06c4b1f094f91c1b11ddcc5a5"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.J_fold0.checkpoint",
+        "models.J_fold0.binding"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/adapter_training_manifest.json": {
+      "original": {
+        "bytes": 102548,
+        "sha256": "b637ddab3d3948a9635ceb5dd2c313cf244ea5e1ae764b82beb4abda4a9a297d"
+      },
+      "exported": {
+        "bytes": 276,
+        "sha256": "5002de193d0ca6730664034df22095994fa14612d26dac980eb006001288a592"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.C_fold0.checkpoint",
+        "models.C_fold0.binding"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/subgoal_training_manifest.json": {
+      "original": {
+        "bytes": 75203,
+        "sha256": "ce6868e894076c3f0034c541bfff53db87243ac76bc824b6d661777b591035f3"
+      },
+      "exported": {
+        "bytes": 276,
+        "sha256": "d830996d42409f60804fc8edc8e8e8bdabd2441445ebde09218c8dc9e863694f"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "models.B_fold0.checkpoint",
+        "models.B_fold0.binding"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_classifiers/C_fold0.json": {
+      "original": {
+        "bytes": 15349,
+        "sha256": "21e770657b9a8a50763742c0721f8c6387fdd8ede0192c7055dd8ae230c569df"
+      },
+      "exported": {
+        "bytes": 12936,
+        "sha256": "8a07462a74de1faca24bb654563abc13644570af8031f52cbd8fcedbf61f676b"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "0.classes",
+        "0.center",
+        "0.scale",
+        "0.W",
+        "0.intercept",
+        "1.classes",
+        "1.center",
+        "1.scale",
+        "1.W",
+        "1.intercept"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_go1_goal_conditioned_organization_v1/condition_support.json": {
+      "original": {
+        "bytes": 12317,
+        "sha256": "4e3e6d0755de09ba502c3d69b4925aefbc961d372c1541ca69e60100af5f5d4d"
+      },
+      "exported": {
+        "bytes": 964,
+        "sha256": "ce7bb7ac5bb950a97005760a6fe5cb4c6b511768a43f8230b11c5ca35a89c036"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/dynamics/fold0_outer_train.json": {
+      "original": {
+        "bytes": 343028,
+        "sha256": "14e8bb3940b1c2fbaac531f505c08e6589b2f443985ff53f90e09bf16b4a64d3"
+      },
+      "exported": {
+        "bytes": 130,
+        "sha256": "42f69bbd9254950c4eabf7bb9b5df82f03a2ba49f4422022d5c28b9328acd1d2"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "beta",
+        "innovation_variance_native"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/human_reference/thresholds.json": {
+      "original": {
+        "bytes": 59537,
+        "sha256": "8a453def6359410ffefa9ee4c03bc06d5dde30ff56a7921ec2acae4ba696ba3d"
+      },
+      "exported": {
+        "bytes": 464,
+        "sha256": "7c4c9ed6e172b1e2027132657f5c712cd094739548df2c0432da5f2a3f15d7da"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "references.outer.0.chord_tertile_edges",
+        "references.outer.0.cells.0.gap_window_q95",
+        "references.outer.0.cells.1.gap_window_q95",
+        "references.outer.0.cells.2.gap_window_q95"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/protocol.json": {
+      "original": {
+        "bytes": 14440,
+        "sha256": "2e70e5053071d0bcc4c456b7c4c2a151c4735f74474933ab67f008356e9fd18d"
+      },
+      "exported": {
+        "bytes": 213,
+        "sha256": "60b14cb881cd6cf13824e1c5a9baa3071f15b5b6117e3ff2e5cbb33302afadb2"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [],
+      "explicit_stub": true
+    },
+    "results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/training_manifest.json": {
+      "original": {
+        "bytes": 237394,
+        "sha256": "27a127ff8e0f3707396095edca34273f6692d19773abdd2e399105f8b3a77a06"
+      },
+      "exported": {
+        "bytes": 228,
+        "sha256": "917cc9a634836d63ef473a7a46a79b1532f62657c9fa1930f9b1292856759d9f"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [],
+      "explicit_stub": true
+    },
+    "results/human_view_motion_foundation/v2/participant_split_manifest.json": {
+      "original": {
+        "bytes": 3165,
+        "sha256": "99c41df89a5c7068d0d9a18eb0f02453aa643564bea416e992a1559ec2474098"
+      },
+      "exported": {
+        "bytes": 202,
+        "sha256": "32d5b9354b91d5520236d9aaea8a9e30e8389e5261a92f9d86cd4abb2e88b142"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [],
+      "explicit_stub": true
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/derivative_reference.json": {
+      "original": {
+        "bytes": 2526,
+        "sha256": "923be362e0d93df525077e4e8f19ceb2f064adda05bfad0fcd1a149a963b7f5a"
+      },
+      "exported": {
+        "bytes": 108,
+        "sha256": "aa0e3a2aec286ade13d46941878cd5d8db511baaa7ca1ef44f9da27528f0cc6b"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "folds.0.increment_second_difference_sigma"
+      ],
+      "explicit_stub": false
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/middle_training_manifest.json": {
+      "original": {
+        "bytes": 170878,
+        "sha256": "6e725fa04c109e2e7d0513ae1eb3df8bc3688c617ee9ab45163d56bf7e1d33e7"
+      },
+      "exported": {
+        "bytes": 525,
+        "sha256": "68c0bbbd5216f5c2de01e07ec11579331c9b4c62c1fbf6808c96fcb05ad523ec"
+      },
+      "role": "inference_metadata",
+      "retained_fields": [
+        "status",
+        "classifiers.C_fold0.path",
+        "classifiers.C_fold0.binding",
+        "speed_heads.C_fold0.checkpoint",
+        "speed_heads.C_fold0.binding"
+      ],
+      "explicit_stub": false
+    }
+  },
+  "originals_modified": false,
+  "training_performed": false,
+  "privacy": "Checkpoint and JSON training/participant metadata omitted. Historical authorization and excluded-label literals anonymized in non-inference code. Split and MCL2 provenance files are explicitly marked stubs, not scientific protocols.",
+  "numeric_leaf_count": 967
+}

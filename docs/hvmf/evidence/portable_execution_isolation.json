@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "private_workspace_reads": 0,
+  "private_workspace_read_attempts": 0,
+  "all_attempts_blocked": true,
+  "cpu_seconds": 5.796875,
+  "wall_seconds": 6.605453299998771,
+  "read_open_events": 2374,
+  "entry": "run_plan.py",
+  "scope": "Entire public command executed with private workspace read-denied. No training; no path repair."
+}

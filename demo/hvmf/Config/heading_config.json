@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "hvmf-demo1-visual-heading-1",
+  "input": "past_generated_0.3s_chord_XZ",
+  "integrationHz": 60,
+  "smoothTimeSeconds": 0.35,
+  "maxYawSpeedDegPerSec": 120.0,
+  "stopSpeedLps": 0.05,
+  "resumeSpeedLps": 0.075,
+  "warmupSeconds": 0.3,
+  "initialYawDegrees": 0.0,
+  "pause": "no advancement",
+  "hold": "freeze applied yaw and zero angular velocity",
+  "query": "floor cached state plus remainder; no future-state interpolation",
+  "extraHead": "independent old local rotation applied after base heading",
+  "role": "Engineering visual heading, not learned human head or comfort model"
+}

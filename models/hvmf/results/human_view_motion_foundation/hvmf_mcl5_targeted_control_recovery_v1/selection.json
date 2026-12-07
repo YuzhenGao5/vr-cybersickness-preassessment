@@ -1,0 +1,10 @@
+{
+  "status": "FROZEN_BEFORE_NEW_OUTER",
+  "selected_arm": "POSITION",
+  "selected_calibration_manifest": {
+    "binding": {
+      "bytes": 614,
+      "sha256": "0aa38b5cdbe1fa5e1c26fb3442f4d61c953f529d06b764d3345143f9db2a1da5"
+    }
+  }
+}

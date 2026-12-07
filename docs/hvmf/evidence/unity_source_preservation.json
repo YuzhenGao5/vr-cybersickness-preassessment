@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "protectedOriginalFiles": 57,
+  "originalFilesChanged": [],
+  "algorithm03Equal": {
+    "CausalMovementHeading.cs": true,
+    "LegacyHeadRotationStream.cs": true,
+    "Editor/HeadingGeometryChecks.cs": true,
+    "HvmfDemo1.unity": true
+  },
+  "moduleHashes": {
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/CausalMovementHeading.cs": "5b7520d29590eea4209be289d070df601c1eb5aa4a7e257d7b582c4079b812ff",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/CausalMovementHeading.cs.meta": "831770257a802377e32b4e5d5e29109fefd5ffdd0ebd5e7e5effb62567429204",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor.meta": "15a589f3111d469429b33eb9d6d0eda2f246aaaf072d16f37fd6390297a72348",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemo1.unity": "8cbf1c88863c63ecb8a56ac3b06110a37bcebe9457364f30a0966d8845b64ba5",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemo1.unity.meta": "f7d133ae48782445372ca6b8e928523022add061db125c37b936fe92b68fdd59",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoData.cs": "0c17464d80187a7e7b98180cf35e000a130e0bab00f31a90cca82d26fbd801aa",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoData.cs.meta": "7e3869ed5f262f272fd468d2aecabb37d5a30b3a00da20ebc35e78e8e956e02e",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoPlayer.cs": "340c83137c20a95f26ee5fa6f0ce58eea25d2917352fcd05abe02da55d3ba1c0",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/HvmfDemoPlayer.cs.meta": "b5bc8f64b247247cc89ca9a02fa620534e59e17d523712993f76877db7a5a9e9",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/LegacyHeadRotationStream.cs": "182d476228855ba3592bfadcebab845eecf964f2270b77ed1f12906bdbb753d5",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/LegacyHeadRotationStream.cs.meta": "1bc9069b377cc468ae78a95d71f84efca08b3ad699d1d8dddd86bbeca840bf92",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/README.md": "5f2de083c519ce37e013c9c34404b16ae156182984c9eb4769a4936517905cfd",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/README.md.meta": "0e69b76c0d7bd34d4d909ced6cb76a945838eceb3ba655180474e08dcdbb4007",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Resources.meta": "2ff303fbb667327109d98ebf21eeb1541705394313fc3bae71e968f6fa491d98",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HeadingGeometryChecks.cs": "91e44ae8aca864fa86edd729310a630937792522c727e6beab3a62eef515368c",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HeadingGeometryChecks.cs.meta": "66d11650b2b56c9dd396d8c67c127ea32ed625813ec609d9ec2e1f81602207e7",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HvmfDemoBuilder.cs": "91dcee588e8fb9ba9b4f7f22cecb6e114b39c18c942bb0861ae2928919166a59",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Editor/HvmfDemoBuilder.cs.meta": "eca2893aef16a4c66625c1234e15e2eb875edb9d83fdc272b6ceb980d9b9d898",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Resources/HvmfSurfaceMaterial.mat": "fa0d9f22dfc8d6e9831c87e504543a92c9d3df2a538a6202c6aeeae36831479b",
+    "demo/UnityNormalHmdAgentDemo/Assets/HVMFDemo1/Resources/HvmfSurfaceMaterial.mat.meta": "c45f108f4dcbb0802fb1f26052a1a6c2e227689d53553a933d83693ea7900de3"
+  },
+  "build": "unity_build01/build_status.json",
+  "buildScriptWaitVerification": "unity_prepare_script_check/editor.log: exit0",
+  "browserChecks": "demo/hvmf/Viewer/checks/20261206_220048/verification.json",
+  "realPlayerCheck": "Parent owns and is preparing actual execution"
+}

@@ -1,0 +1,229 @@
+{
+  "schema": "hvmf-research-source-bindings-1",
+  "sources": {
+    "results/human_view_motion_foundation/gru_mdn_v1_3_budget_extension_v1/comparison_summary.json": {
+      "sha256": "5e178d4d7fc7149166c7557b7ea497c58732464f415f7909433cd240617098ab",
+      "bytes": 503079
+    },
+    "docs/HUMAN_VIEW_MOTION_FOUNDATION_V1_3_BUDGET_EXTENSION_REPORT.md": {
+      "sha256": "4f201f1ad052c31be0968e38f5629125469ecfff6928f2cd2588fbd96fb940c1",
+      "bytes": 28207
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/heldout_adapter_results.json": {
+      "sha256": "cc36a31c6464425207a6685eb1984510d97631afeea33440a21330af1f011c75",
+      "bytes": 274320
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/heldout_adapter_results.json": {
+      "sha256": "a96a0e19eeda3d6f68a4a668050b244f1412594e39954f21d592ad2b2461b40e",
+      "bytes": 1094735
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/heldout_adapter_results.json": {
+      "sha256": "ee3fb8db12a287af163a4f9daa6f1c1ecc7146d2326bd881f112ef185dcfeefe",
+      "bytes": 746522
+    },
+    "results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/teacher/results.json": {
+      "sha256": "784993d5312469160216d4915d0f1cdd9ca4ad152a1be4bbd3651de96388f86f",
+      "bytes": 43779
+    },
+    "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/evaluation/paired_contrasts_FLEX.json": {
+      "sha256": "94292c13a7791aafa52374d25589adc3884d0eefe5505b8c253eb42243c8ffa8",
+      "bytes": 41399248
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce1_continuous_execution_v1/joint_goal_results.json": {
+      "sha256": "2b32b2768eedee2a84cea0f9ca01277aa5df5e79fe2fcbb873a404d063a19d3e",
+      "bytes": 290348
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_ce2t_temporal_subgoal_v1/joint_goal_results.json": {
+      "sha256": "e512c76d0a2273e49a372d1b73d410e41cf815649dd381647a855b0c5908b471",
+      "bytes": 68396
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/joint_goal_results.json": {
+      "sha256": "655bb93b5d7d35220f1463a317cd61387ff949e820e63d5fcebda329969f15e1",
+      "bytes": 650612
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2j1_joint_spatiotemporal_v1/goal_results.json": {
+      "sha256": "a7065ad4de3cbbdeb37f6997d94f6d6e7c64ddc4e45ed82d0a8fee342a9c64b9",
+      "bytes": 634458
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2j2_joint_execution_v1/goal_results.json": {
+      "sha256": "db3bf22821f452a16502e61d92f420d8c60d2e449711618766d8e9a0ef1f68dc",
+      "bytes": 693678
+    },
+    "docs/HVMF_STAGE2_CE1_CONTINUOUS_SUBGOAL_EXECUTION_REPORT.md": {
+      "sha256": "f4e78056e90f7d08dcc581cc085d993cbdebdfe8da0af28e1a36f86a822dd540",
+      "bytes": 23670
+    },
+    "docs/HVMF_STAGE2_CE2T_TEMPORAL_SUBGOAL_REPORT.md": {
+      "sha256": "35d829b3f4435afd42eeb1390de3284e17fd12a3dfb35f180f2f30a302ed8fbf",
+      "bytes": 12018
+    },
+    "results/human_view_motion_foundation/hvmf_stage2_t2s1_spatial_goal_v1/HVMF_STAGE2_T2S1_SPATIAL_GOAL_REPORT.md": {
+      "sha256": "ac270e4d68c6f3f416f37ac7c07dd86b1ee844d5f16bd72583199bfd9d7b0137",
+      "bytes": 31038
+    },
+    "docs/HVMF_STAGE2_T2J1_JOINT_SPATIOTEMPORAL_REPORT.md": {
+      "sha256": "dec84fc8a4b9869768b4823ed45fba2c4ce6c83927edb583c37ba025565e49ab",
+      "bytes": 13841
+    },
+    "docs/HVMF_STAGE2_T2J2_JOINT_EXECUTION_REPORT.md": {
+      "sha256": "11f0b49cb21004cadc96ee89433a54e1ec2b21f605144c58739c64af4cacb334",
+      "bytes": 13634
+    },
+    "results/human_view_motion_foundation/hvmf_bva2_event_continuity_v1/HVMF_BVA2_EVENT_CONTINUITY_REPORT.md": {
+      "sha256": "ff258087cf3079ef08fcbd2398bdb753b0f52bbe4fd946bdc7c4b6d6140143f4",
+      "bytes": 8220
+    },
+    "results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/gates.json": {
+      "sha256": "2e68ac9d840eb76c1aa843b868d3dfa555df9ce9635c41acbc8576f248b36ef1",
+      "bytes": 410832
+    },
+    "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/gates_fallback.json": {
+      "sha256": "38a3a5c55abdc25f5f26bf531c2f6be99bf60a1d0997af4b0df592fed8c63de5",
+      "bytes": 88629
+    },
+    "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/report_numbers.json": {
+      "sha256": "03d6177bf8b7aa00b0d3043d214fb77eddc982916184bcba6e1ca7011a593d19",
+      "bytes": 659778
+    },
+    "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/scientific_decision.json": {
+      "sha256": "289ecd39cf1b7d3eef5a97e6694594469da99f53af9fdffc010a00e0d12c5738",
+      "bytes": 53851
+    },
+    "results/human_view_motion_foundation/hvmf_mcl6_reliable_stochastic_control_v1/additional_analysis.json": {
+      "sha256": "f6202ceb86a38fc26c017dd76316d052ac67ffc7266d9e819438df2f0a55e566",
+      "bytes": 10034839
+    },
+    "results/human_view_motion_foundation/hvmf_mcl6_reliable_stochastic_control_v1/scientific_decision.json": {
+      "sha256": "5e5e670ad878440290b1bd94c73033de950d953d7344aa716dda66071f08f5b5",
+      "bytes": 1880
+    },
+    "results/human_view_motion_foundation/hvmf_mcl2_temporal_stability_v1/SCIENTIFIC_REPORT.md": {
+      "sha256": "1e338d50f78e97a9d179ae6370e2d5f064f4a19f192fa06ef7704c09dc1a3856",
+      "bytes": 10362
+    },
+    "results/human_view_motion_foundation/hvmf_mcl3l_selective_control_transfer_v1/SCIENTIFIC_REPORT.md": {
+      "sha256": "6ce7930791886b4bda54e8150db126c50b4376bd0682bf5fe5e055cdca4327b4",
+      "bytes": 15544
+    },
+    "results/human_view_motion_foundation/hvmf_mcl4_control_recovery_v1/SCIENTIFIC_REPORT.md": {
+      "sha256": "c0c630c1efb96c8f2f5197ed5aabb74ba2a80a12868f6d36e3b5cabf470bda80",
+      "bytes": 26493
+    },
+    "results/human_view_motion_foundation/hvmf_mcl5_targeted_control_recovery_v1/MAIN_REPORT.md": {
+      "sha256": "edc9e86adcbed258df3be74ee1388f4f9bba10626eaacd9a1b3fd8c9a9489634",
+      "bytes": 25116
+    },
+    "results/human_view_motion_foundation/hvmf_mcl6_reliable_stochastic_control_v1/MAIN_REPORT.md": {
+      "sha256": "03d544de4c3dcacd5525246e03835509c860bb22bd01dea8dfe1f49a4d854d33",
+      "bytes": 13610
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/report_facts.json": {
+      "sha256": "9dedfbc2658937fb11612ef93eacedf07e68c3a2db75baec4a87e82a01f11656",
+      "bytes": 519817
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/selection.json": {
+      "sha256": "010883ceb417b39d22b54278709cdd8b9ff9aa8409bb1664cf4d8f365da7e44f",
+      "bytes": 28374
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/evaluation/CANDIDATE/gates.json": {
+      "sha256": "c5eae2883e52c690afa4c86f11ba2245b1210c431720f8ab6a093185a4a22102",
+      "bytes": 78412
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/additional_analysis.json": {
+      "sha256": "6d2d0fcd0cacde30e2651d82d66d059bcee382a054a185a5c169a8ce9c2fb6d1",
+      "bytes": 10971115
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/outer_supplement_assessment.json": {
+      "sha256": "add7ed9f54e53b45601cc2530e423e6591cc6a03dcb6ff37cd933631398344b9",
+      "bytes": 73777899
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/inner_assessment_HORIZON_POSITION.json": {
+      "sha256": "97c8335d03f661f81e1367077919d5c0d387e9173714a81cba390b0f79186ee8",
+      "bytes": 65259454
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/inner_assessment_HORIZON_JOINT.json": {
+      "sha256": "6ac696296de1d3e028c59d2acbf69014151c5111ee93a0661506a196f628d15b",
+      "bytes": 65262462
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/inner_assessment_HORIZON_VALID.json": {
+      "sha256": "e26899644a0cac994a99e08ecb76b424ee6217f85affcde8a1254b9bf13acc72",
+      "bytes": 65253399
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/inner_assessment_HORIZON_VALID_UNPOOLED.json": {
+      "sha256": "c40643a9cf910ef77490a4453ef411700bfabd991708552e1750e523511302f5",
+      "bytes": 65273875
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/inner_assessment_HORIZON_VALID_NOFEEDBACK.json": {
+      "sha256": "9d7353e99a94cefc8c8d4904b6e9a5f0b5502d2b51343c58780aa5a71d36ad4a",
+      "bytes": 65247413
+    },
+    "results/human_view_motion_foundation/hvmf_mcl7_dynamics_preserving_joint_control_v1/outer_supplement/human_comparison.json": {
+      "sha256": "34b92b6dbd8046489387aac2d4f30a7cd2a5fcb9c8b763829c87280697066cbe",
+      "bytes": 18083961
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/report_facts.json": {
+      "sha256": "b16b3d59c0ab519022f03c7b7cacd25bed631f11450f5e2af4fe494c27794259",
+      "bytes": 1276113
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/selection.json": {
+      "sha256": "26e96fed00ad6dabe28b5f5d8fefe26a29d96e9e803502aa3f5acf043f130eef",
+      "bytes": 38975
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/scientific_decision.json": {
+      "sha256": "e473114f63a8642895867aa13957d47b065915c1cd4ac8d4ee99a4ebf73f2c32",
+      "bytes": 1099363
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/outer_supplement_assessment.json": {
+      "sha256": "d9df851f607579cc043914ca9e1cc8d47a35ca778e82c1e57de7c8811aade7d7",
+      "bytes": 177895131
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/evaluation_receipt.json": {
+      "sha256": "9eb50dd6ad864b553802d9ec886ba3ecabde77f83b788f2bf3ab6bc8ad708b06",
+      "bytes": 64187
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/long_assessment_outer_CONTINUOUS_HORIZON.json": {
+      "sha256": "b7cd287afd5481614a302c1d956c11af65ccf6c5baf69055eff30aba54f9768b",
+      "bytes": 2358355
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/report_details.json": {
+      "sha256": "f32a8b69dcf497e70f6867bffd9342b89d33ed28b4e6d271c7c541da1310b9c1",
+      "bytes": 66182
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/long_execution_outer_CONTINUOUS_HORIZON_manifest.json": {
+      "sha256": "cdfef2e1168f7fc82c31d6c1c33f7e6cdd0cb99d587bc96cf754a6653f52cbc7",
+      "bytes": 51242
+    },
+    "results/human_view_motion_foundation/hvmf_mcl8_continuous_transition_execution_v1/MAIN_REPORT.md": {
+      "sha256": "7086e194d83020f35e736910a28a8c9b80910db103f7df26229cd87de06455a1",
+      "bytes": 32486
+    },
+    "results/hvmf_demo1_visual_refinement_v1/generation_independent_verification_v2.json": {
+      "sha256": "7ea9bff9950bd4eba4c1b1155dec7cf907545a6e5dedd2a015e20cd82e8a3441",
+      "bytes": 102866
+    },
+    "results/hvmf_demo1_visual_refinement_v1/attempt03/walk60_final_realtime_verification.json": {
+      "sha256": "73e8b7c6b37cf278f03ef01f295aa53dbfbbab0a5f3d8c82bfb0f3209d7c7d43",
+      "bytes": 6644
+    },
+    "results/hvmf_demo1_visual_refinement_v1/fixed_follow_pair_verification.json": {
+      "sha256": "ea1ecc8ff36f17b2bdc685b706b21ffee292875a6b19eb0b9b3bbc5438e7c87a",
+      "bytes": 2196
+    },
+    "docs/PROJECT_RESEARCH_BASELINE.md": {
+      "sha256": "ea877b50612535f803fcc218117c9ab0c8983b6df850b3e564021d068c670fb5",
+      "bytes": 12234
+    },
+    "docs/RESEARCH_STATE.md": {
+      "sha256": "d1b63a11b79772185f328001f74af1bb5069890973ffe5e8897b0cdc6aa315fd",
+      "bytes": 75212
+    },
+    "handoff/HVMF_DEMO1_VISUAL_REFINEMENT/Docs/HEADING_AND_SCALE_METHODS.md": {
+      "sha256": "ab9f6afbc1ea49c4edc170efbbee3ac520257ba6f026e634901ab38fc4764609",
+      "bytes": 11770
+    },
+    "handoff/HVMF_DEMO1_VISUAL_REFINEMENT/Viewer/checks/final_validation_index.json": {
+      "sha256": "a8fcbb655738b816fbadcba1614038dbfebcc593686d039dc278d6ccf8a777f1",
+      "bytes": 11963
+    }
+  }
+}

@@ -47,6 +47,7 @@ BANNED_SUFFIXES = {
     ".pickle",
     ".pkl",
     ".pth",
+    ".pt",
     ".tar",
     ".zip",
 }
@@ -108,6 +109,24 @@ def main() -> int:
     candidate_set = set(candidates)
     total_bytes = 0
 
+    # The HVMF collaboration explicitly permits a minimal reviewed inference
+    # bundle. This is an exact hash-bound exception, not a models/ prefix bypass.
+    hvmf_allowed: set[str] = set()
+    hvmf_release_path = ROOT / "release/hvmf_collaboration_v1.json"
+    if hvmf_release_path.exists():
+        try:
+            hvmf_release = json.loads(hvmf_release_path.read_text(encoding="utf-8"))
+            for relative, bound in hvmf_release["files"].items():
+                if not relative.startswith("models/hvmf/"):
+                    continue
+                path = ROOT / relative
+                if path.is_file() and path.stat().st_size == bound["bytes"] and sha256(path) == bound["sha256"]:
+                    hvmf_allowed.add(relative)
+                else:
+                    errors.append(f"HVMF reviewed asset binding mismatch: {relative}")
+        except (KeyError, OSError, json.JSONDecodeError) as exc:
+            errors.append(f"cannot validate HVMF contribution manifest: {exc}")
+
     missing = sorted(REQUIRED - candidate_set)
     errors.extend(f"required public file is missing from candidate set: {p}" for p in missing)
 
@@ -121,7 +140,7 @@ def main() -> int:
 
         if parts & BANNED_DIRECTORY_PARTS:
             errors.append(f"generated/private directory is publishable: {posix}")
-        if path.suffix.lower() in BANNED_SUFFIXES:
+        if path.suffix.lower() in BANNED_SUFFIXES and posix not in hvmf_allowed:
             errors.append(f"banned binary/archive is publishable: {posix}")
         if path.stat().st_size > MAX_FILE_BYTES:
             errors.append(
@@ -143,7 +162,7 @@ def main() -> int:
             or posix.startswith("results/unity_semantic_fixture/")
         ):
             errors.append(f"local result is publishable instead of release summary: {posix}")
-        if posix.startswith("models/") and posix not in {
+        if posix.startswith("models/") and posix not in hvmf_allowed and posix not in {
             "models/.gitkeep",
             "models/normal_hmd_v4_metadata.json",
             "models/unity_decision_brain_v0_unity.json",
