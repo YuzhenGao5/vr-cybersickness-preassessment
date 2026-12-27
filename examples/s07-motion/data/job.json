@@ -1,0 +1,30 @@
+{
+  "start": 7,
+  "signs": 2,
+  "interface": "W",
+  "basis": "H1",
+  "look_commands": [],
+  "step_ms": 20,
+  "camera_ms": 27,
+  "max_k": 200,
+  "noise_seed": 128071,
+  "head_seed": 128072,
+  "coarse_goals": [
+    {
+      "ms": 0,
+      "xz": [
+        0.0,
+        4.0
+      ]
+    },
+    {
+      "ms": 2400,
+      "xz": [
+        -1.7,
+        4.6
+      ]
+    }
+  ],
+  "scene_units_per_L": 1.0,
+  "metres_per_scene_unit": 1.0
+}

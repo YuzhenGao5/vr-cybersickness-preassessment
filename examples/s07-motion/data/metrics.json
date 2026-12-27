@@ -1,0 +1,152 @@
+{
+  "scene": "CanopyCourt S07",
+  "duration_sim_s": 5.4,
+  "unpaced_loop_wall_s": 7.953000000037719,
+  "unity_process_wall_s": 17.07799999997951,
+  "generator": "MCL8 CONTINUOUS_HORIZON",
+  "blocks": 9,
+  "members": 8,
+  "driver": 0,
+  "knots": 54,
+  "slots": 270,
+  "physical_receipts": 460,
+  "hit_pieces": 0,
+  "max_delta_error_m": 2.2309461156368533e-07,
+  "phases": [
+    {
+      "start_ms": 0,
+      "end_ms": 2400,
+      "from_xz": [
+        0.0,
+        0.11999999731779099
+      ],
+      "to_xz": [
+        -0.006756120827049017,
+        1.5421849489212036
+      ],
+      "path_m": 1.4385379687077378,
+      "chord_heading_deg": -0.2721828106393003
+    },
+    {
+      "start_ms": 2400,
+      "end_ms": 5400,
+      "from_xz": [
+        -0.006756120827049017,
+        1.5421849489212036
+      ],
+      "to_xz": [
+        -0.7729517221450806,
+        3.1611034870147705
+      ],
+      "path_m": 1.8308671243523968,
+      "chord_heading_deg": -25.32707935759413
+    }
+  ],
+  "path_20ms_m": 3.269405093060135,
+  "net_displacement_m": 3.1377961692586394,
+  "turn_deg": -25.05489654695483,
+  "mean_path_m_s": 0.6054453876037287,
+  "head_steps": 200,
+  "head_hidden_digests": 201,
+  "max_composition_error_deg": 6.892144334619535e-06,
+  "H1_held_after_start": 5,
+  "last_H1_deg": -17.198194870262682,
+  "last_camera_yaw_deg": -14.154500715970194,
+  "camera_yaw_deg": {
+    "n": 201,
+    "mean": -9.071420466134496,
+    "median": -9.75465157199329,
+    "min": -38.15648914798137,
+    "max": 11.707488302434355,
+    "sample_std": 12.574562739339799
+  },
+  "camera_speed_m_s": {
+    "n": 200,
+    "mean": 0.6052274970125374,
+    "median": 0.6082087054266193,
+    "min": 0.13240713033754303,
+    "max": 0.9018205785705029,
+    "sample_std": 0.11599234112439812
+  },
+  "camera_acceleration_m_s2": {
+    "n": 199,
+    "mean": 0.9177448217996733,
+    "median": 0.12854766170632556,
+    "min": 0.0,
+    "max": 5.638029862788049,
+    "sample_std": 1.3142011073345887
+  },
+  "camera_rotation_deg_s": {
+    "n": 200,
+    "mean": 27.179717304641652,
+    "median": 21.49732896215727,
+    "min": 0.0182709949646245,
+    "max": 85.51997779699349,
+    "sample_std": 20.3198080792442
+  },
+  "max_rotation_end_ms": 216,
+  "hfov_deg": {
+    "n": 201,
+    "mean": 97.11433785764449,
+    "median": 97.11433785764447,
+    "min": 97.11433785764447,
+    "max": 97.11433785764447,
+    "sample_std": 1.424633755374559e-14
+  },
+  "vfov_deg": {
+    "n": 201,
+    "mean": 65.00000390297737,
+    "median": 65.00000390297737,
+    "min": 65.00000390297737,
+    "max": 65.00000390297737,
+    "sample_std": 0.0
+  },
+  "sickness_model_called": false,
+  "score": null,
+  "model_call": {
+    "runtime_revision": "1bc95e5f69658767863988fcf26418bcd675e565",
+    "drive": "W",
+    "fold": 0,
+    "training_seed": 2902,
+    "basis": "H1",
+    "head": "R4 V / R11 binding / R12 DirectionTrial",
+    "head_parent": "d11",
+    "head_observer": "legacy",
+    "manual_keyboard": false,
+    "look_commands": [],
+    "optimizer_updates": 0,
+    "full_horizon": false,
+    "early_stop": true,
+    "final_goal_met": null
+  },
+  "recording": {
+    "scene_sha256": "d6ebd422fc0bd0b2818fb88343645b37d4c41ecbfb432b4fbef57cad31c08c2a",
+    "unity_version": "6000.2.9f1",
+    "width": 960,
+    "height": 540,
+    "frames": 201,
+    "timebase_ms": 27,
+    "first_ms": 0,
+    "last_ms": 5400,
+    "capture_rgb_matches_from_original_lossless_archive": 201,
+    "lossless_archive_included": false,
+    "synthetic_motion": true,
+    "media_sha256": {
+      "review.png": "5db5e4180707d414ec01ee0e5ccb3d97fec81ab748a74a706bc2d407c2c9971a",
+      "start.png": "c380b9ca25da7b660fc4b51d6efb3dcd3f3298f8b178d3d77ec18a7be0207ca0",
+      "walk.mp4": "83eabc22a43b19d4a474ca9fe81bbe54dd14d2eb2d95fb02e2a84b9a18c928d5",
+      "walk.webm": "6a39277797af15e7e9060174a3c53f4eb49a8b0444c633be72c3fcdd2084677b"
+    }
+  },
+  "repeat": {
+    "loop_wall_s": 7.344000000040978,
+    "process_wall_s": 14.34299999999348,
+    "steps_equal": true,
+    "head_arrays_equal": true,
+    "ticks_equal": true,
+    "packets_equal": true,
+    "identical_raw_frames": 201,
+    "identical_videos": true,
+    "independent_process": true
+  }
+}

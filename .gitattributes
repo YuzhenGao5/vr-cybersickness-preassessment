@@ -1,0 +1,19 @@
+* text=auto eol=lf
+# Preserve Unity's serialized bytes and the exact model trial receipts.
+UnityCanopyCourt/Assets/** -text
+UnityCanopyCourt/Packages/** -text
+UnityCanopyCourt/ProjectSettings/** -text
+*.asset -text whitespace=-blank-at-eol
+*.unity -text whitespace=-blank-at-eol
+*.mat -text whitespace=-blank-at-eol
+*.meta -text whitespace=-blank-at-eol
+# Keep original CRLF on imported receipts, the guide's data and Unity inputs.
+UnityCanopyCourt/Packages/manifest.json -text whitespace=cr-at-eol
+UnityCanopyCourt/ProjectSettings/ProjectVersion.txt -text whitespace=cr-at-eol
+preview/Checks/geometry.js -text whitespace=cr-at-eol
+examples/s07-motion/data/job.json -text whitespace=cr-at-eol
+examples/s07-motion/data/review-data.js -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol
+*.png binary
+*.mp4 binary
+*.webm binary

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>栖山美术馆 · 起点与视线</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153c3e;--teal:#11696a;--accent:#b44423;--muted:#546966;--line:#d9dfd7}
+body{margin:0;background:#f6f5ef;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1390px;margin:auto;padding:28px 4vw 36px}
+header,.eyebrow,.row,.views,footer,.facts{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:21px}
+.eyebrow{color:var(--teal);font:700 12px/1.4 Arial,sans-serif;letter-spacing:3.4px}
+.mark{display:inline-flex;align-items:flex-end;gap:3px}
+.mark b{border-radius:12px 12px 0 0;height:18px;background:#b64e2d;width:7px}
+.mark b:nth-child(2){height:25px}
+h1{font-size:30px;font-weight:700;margin:0;letter-spacing:2px}
+header div:last-child{font-size:14px;color:var(--muted)}
+kbd{font:600 15px/1.4 Consolas,monospace;background:#ecece3;color:var(--ink);border:1px solid #d6dcd3;border-bottom-width:2px;padding:1px 7px;border-radius:5px}
+section{display:grid;grid-template-columns:1fr 1.18fr;gap:3.6%;margin:22px 0}
+.map{position:relative;min-width:0;align-self:start}
+svg{display:block;width:100%;height:auto;background:#eeeee5;border-radius:15px}
+text{fill:var(--ink);text-anchor:middle;dominant-baseline:central;font-weight:600}
+.pin{cursor:pointer}
+.pin text{fill:white;font:700 13px Arial;pointer-events:none}
+.pin circle{fill:var(--teal);stroke:#fffcee;stroke-width:2}
+.pin path{fill:var(--teal)}
+.pin.on circle,.pin:hover circle,.pin:focus circle,.pin.on path,.pin:hover path{fill:var(--accent)}
+.pin:focus{outline:none}
+.pin:focus circle{stroke:#e6ac48;stroke-width:4}
+h2{margin:0;font-size:23px;line-height:1.4}
+h3{font-size:16px;margin:0}
+.map p,footer{font-size:13px;color:var(--muted)}
+.map p{margin:11px 0 0}
+article{min-width:0}
+#key{background:var(--accent);color:#fff9ec;border-radius:5px;font-weight:700;padding:3px 11px;font-size:17px}
+.facts{gap:18px;color:var(--muted);font-size:13px;margin:6px 0 13px;font-variant-numeric:tabular-nums}
+img{display:block;width:100%;aspect-ratio:16/9;border-radius:10px;background:#e8e9e2}
+button{font:inherit;cursor:pointer;border:none;border-radius:6px;color:var(--ink);background:none}
+button:focus-visible{outline:3px solid #dba444}
+button:hover{background:#d9e9e4}
+.views{gap:7px;margin:13px 0}
+.views button{font-size:14px;padding:5px 13px;border:1px solid var(--line);background:#fffefa}
+.views button.active{color:#fff;background:var(--teal);border-color:var(--teal)}
+#task{font-size:17px;margin:8px 0;line-height:1.65}
+#note{font-size:14px;margin:0;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+nav button{font-size:14px;border:1px solid var(--line);padding:6px 11px;background:#fffefa}
+nav button b{margin-right:8px;color:var(--teal)}
+nav button.active,nav button.active b{color:white;background:#174848;border-color:#174848}
+footer{border-top:1px solid var(--line);margin-top:23px;padding-top:17px;justify-content:space-between}
+.mapOnly main,.mapOnly body{margin:0;padding:0;width:100vw;max-width:none}
+.mapOnly section{display:block;margin:0}
+.mapOnly header,.mapOnly footer,.mapOnly article,.mapOnly nav,.mapOnly p{display:none}
+.mapOnly svg{border-radius:0}
+@media(max-width:850px){section{display:flex;flex-direction:column-reverse;gap:20px}.map{max-width:610px;width:100%;margin:auto}header{gap:6px}.eyebrow{display:none}main{padding-top:20px}.facts{gap:11px}}
+</style>
+<main>
+<header>
+<div class="row"><span class="mark" aria-hidden="true"><b></b><b></b><b></b></span><h1>栖山美术馆</h1><span class="eyebrow">CANOPY COURT</span></div>
+<div>点击起点预览　·　在 Unity 内按相同的键进入，<kbd>Tab</kbd> 展开面板</div>
+</header>
+<section>
+<div class="map">
+<svg viewBox="0 0 610 610" xmlns="http://www.w3.org/2000/svg" aria-label="栖山美术馆平面图，北为正 Z">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse" x="305" y="231"><path d="M0 0 H24 V24" stroke="#d8ddd2" stroke-width="1" fill="none"/></pattern></defs>
+<rect width="610" height="610" fill="url(#grid)"/>
+<g id="floor"></g>
+<g id="walls"></g>
+<g id="features"></g>
+<g id="labels" font-size="15">
+<text x="111" y="81">一号厅</text><text x="499" y="81">二号厅</text>
+<text x="305" y="56">中 庭</text>
+<text x="380" y="177" font-size="13">展板</text>
+<text x="111" y="262">西步道</text><text x="499" y="262">东步道</text>
+<text x="305" y="307" font-size="13">南廊</text>
+<text x="364" y="378" font-size="13">十字口</text>
+<text x="240" y="483" font-size="13">尽头画廊</text><text x="425" y="441">回环</text>
+<text x="354" y="494" font-size="13">岔口</text>
+<text x="578" y="26" font-size="13">N / +Z</text>
+<path d="M578 40 L571 59 L578 55 L585 59 Z" fill="#173e3f"/>
+<text x="74" y="29" font-size="13">21.2 × 20.5 m</text>
+<path d="M43 568v10h120v-10 M103 570v8" stroke="#173e3f" stroke-width="2" fill="none"/>
+<text x="103" y="592" font-size="13">5 m</text>
+<text x="421" y="573" font-size="14">4 和 6 同点异向　·　圆点为按键</text>
+<text x="421" y="595" font-size="12" style="fill:#607973">三角表示初始朝向　·　虚线框为可选地贴</text>
+</g>
+<g id="pins"></g>
+</svg>
+<p>平面来自 Unity 碰撞体回读。4、6 的标记分开显示，白色小点是共用起点。可走面还需给角色半径留出余量。</p>
+</div>
+<article aria-live="polite">
+<div class="row"><span id="key"></span><h2 id="name"></h2></div>
+<div class="facts" id="facts"></div>
+<a id="full" target="_blank" rel="noopener"><img id="image" alt="Unity 第一人称画面"></a>
+<div class="views" id="views"></div>
+<p id="task"></p>
+<p id="note"></p>
+</article>
+</section>
+<nav id="nav" aria-label="全部起点"></nav>
+<footer><span>仅供操作者选条件。预览使用 Unity 实际取景，不向观察端提供平面图或路线。</span><span>960 × 540　/　垂直视场 65°　/　眼高 1.65 m</span></footer>
+</main>
+<script src="Checks/geometry.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const keys=["1","2","3","4","5","6","7","8","9","0","F2"];
+const items=[
+ ["十字回廊","选择入口","从环形地面嵌线处出发，找通往指定展厅的方向。","起始画面看不到两端的编号。可分别记录转向、首次进入哪一支和是否改选。",[["向西看","West"],["向东看","East"]]],
+ ["迎墙岔路","搜索两侧","正前方是挂画的实墙。从两侧选一条可以离开的通路。","可记录正面受阻后如何转向。向左、向右的图片均为原地取景。",[["向左看","T_left"],["向右看","T_right"]]],
+ ["尽头画廊","退出与重访","离开只有一个出口的画廊。需要测试记忆时，在同一段行走里再回到岔口。","仅从这个起点退出能检查折返。记忆还需要保留到访历史，并设置可比较的条件。",[["转身后","S03_out"]]],
+ ["东厅入口","完整可见","找到二号厅并穿过入口，或只报告看见的编号。","可与 5、6 使用同一任务。入口可直接穿行，没有开门动作。",[]],
+ ["展板旁","部分遮挡","寻找二号厅。可自行改变站位或朝向，再决定去哪里。","“移位后”展示几何复核时的画面。场景不会自动绕开展板。",[["移位后","S05_clear"]]],
+ ["西厅入口","目标在画外","仍然寻找二号厅，或改为辨认当前位置可见的入口。","与 4 共用位置。目标起初留在画外，原地转向就能重新入镜。",[["转向东厅","S04"]]],
+ ["庭树","接近与停留","靠近庭树，在舒适的位置停下，面向树并停留。","可分开看距离、实际速度、镜头与目标的夹角和持续时间。碰到树池不会自动判为完成。",[["向右看","Court"],["回望南廊","Return"]]],
+ ["西侧步道","按标记变速","沿步道走向展厅。按人工给定的规则回应地贴。","按 V 在原位复测另一标记或空白地面。地贴没有触发器，不会自行改变速度。",[["对调标记","S08_swap"],["移除标记","S08_plain"]]],
+ ["东侧步道","换侧对照","在另一条等长步道上按同一规则行走。","V 可以对调两侧的标记。两侧背景不同，比较标记本身时优先在同一侧切换。",[]],
+ ["一号厅","跨区行走","从一号厅经中庭前往二号厅，或只到中庭为止。","两厅各有一个朝向中庭的开口和一个侧廊出口。可分别记录离厅和入厅。",[["看厅内作品","Gallery1"]]],
+ ["二号厅","反向跨区","从二号厅返回一号厅，或只到中庭为止。","同一组空间可反向复测。画面中的数字、颜色和作品都属于场景线索。",[["看厅内作品","Gallery2"]]]
+];
+function node(who,type,props){
+ const n=document.createElementNS("http://www.w3.org/2000/svg",type);
+ for(const [k,v] of Object.entries(props))n.setAttribute(k,v);
+ (typeof who==="string"?$(who):who).appendChild(n);return n;
+}
+const X=x=>305+24*x,Z=z=>231-24*z;
+function block(layer,x,z,w,h,fill,other={}){
+ return node(layer,"rect",{x:X(x-w/2),y:Z(z+h/2),width:w*24,height:h*24,fill,...other});
+}
+for(const [type,x,z,w,h] of layout.layers){
+ if(type==="Floor")block("floor",x,z,w+.01,h+.01,w===5?(x<0?"#c5e3dd":"#f1d2ba"):"#fffdf5");
+ else if(type==="Stone planter"){
+  node("features","circle",{cx:X(x),cy:Z(z),r:w*12,fill:"#b95323",stroke:"#905735","stroke-width":3});
+  for(let j=0;j<11;j++)node("features","circle",{cx:X(x)+Math.cos(j*2.4)*13,cy:Z(z)+Math.sin(j*2.4)*13,r:8,fill:["#e88032","#f0a43a","#c64f22"][j%3]});
+ } else if(type!=="Trunk"){
+  const col=type==="Garden glazing"?"#6ba985":["Screen plinth","Freestanding screen","Bench"].includes(type)?"#a36e48":"#254c4d";
+  block("walls",x,z,w+(type==="Wall"&&w>h?.23:0),h+(type==="Wall"&&h>w?.23:0),col,{rx:.7});
+ }
+}
+for(const s of [-1,1]){
+ block("features",8.1*s,-3.68,1.58,2.06,"#ebebd8",{stroke:"#996d35","stroke-dasharray":"4 3","stroke-width":1.6});
+ for(let j=0;j<5;j++)node("features","circle",{cx:X(s*9.86),cy:Z(.14-j*1.06),r:7,fill:"#a3b99c"});
+}
+const pins=[],buttons=[];
+layout.starts.forEach(([x,z,yaw],i)=>{
+ let px=X(x),pz=Z(z);
+ if(i===3 || i===5){
+  node("pins","circle",{cx:px,cy:pz,r:4,fill:"white",stroke:"#294e4d","stroke-width":1.6});
+  px+=i===3?20:-20;
+ }
+ let g=node("pins","g",{class:"pin",role:"button",tabindex:0,"aria-label":keys[i]+" "+items[i][0],transform:"translate("+px+" "+pz+")"});
+ node(g,"path",{d:"M0 -24L-6 -15H6Z",transform:"rotate("+yaw+")"});
+ node(g,"circle",{r:14.2});node(g,"text",{x:0,y:.5}).textContent=keys[i];
+ g.onclick=()=>select(i);g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select(i)}};
+ pins.push(g);
+ const b=document.createElement("button");b.innerHTML="<b>"+keys[i]+"</b>"+items[i][0];b.onclick=()=>select(i);
+ $("nav").appendChild(b);buttons.push(b);
+});
+function select(i){
+ const [name,kind,task,note,others]=items[i];
+ const [x,z,yaw,pitch]=layout.starts[i];
+ if(location.search!=="?map")history.replaceState(null,"","#S"+String(i+1).padStart(2,"0"));
+ $("key").textContent=keys[i];$("name").textContent=name+" · "+kind;
+ $("facts").replaceChildren(...["起点 X / Z　"+x.toFixed(2)+" / "+z.toFixed(2)+" m","朝向 "+yaw+"°","俯仰 "+pitch+"°"].map(t=>{let n=document.createElement("span");n.textContent=t;return n}));
+ $("task").textContent=task;$("note").textContent=note;
+ $("views").replaceChildren();
+ for (let [caption,id] of [["起始画面","S"+String(i+1).padStart(2,"0")],...others]){
+  let b=document.createElement("button");b.textContent=caption;
+  b.onclick=()=>{
+   $("image").src=$("full").href="Checks/Views/"+id+".png";
+   $("image").alt=name+" · "+caption;
+   for(let q of $("views").children)q.classList.toggle("active",q===b);
+  };
+  $("views").appendChild(b);
+ }
+ $("views").firstChild.click();
+ if(!others.length)$("views").replaceChildren();
+ pins.forEach((q,j)=>{q.classList.toggle("on",i===j); buttons[j].classList.toggle("active",i===j)});
+}
+window.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;let i=keys.indexOf(e.key);if(i>=0){e.preventDefault();select(i)}});
+if(location.search==="?map")document.documentElement.className="mapOnly";
+else {let n=Number(location.hash.slice(2));select(n>=1&&n<=11?n-1:6)}
+</script>
+</html>

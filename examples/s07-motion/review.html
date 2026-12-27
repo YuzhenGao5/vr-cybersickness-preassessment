@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>中庭短走 · 栖山美术馆</title>
+<style>
+:root{--paper:#f5f3ee;--ink:#19312f;--jade:#006b62;--rust:#b24b28;--line:#d8ddd6;--pale:#e7eee9;--soft:#576760}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1320px,94vw);margin:0 auto 38px}
+header,section,.row,.controls,.quick,.legend,.meta{display:flex;align-items:center}
+header{justify-content:space-between;padding:20px 0 13px;border-bottom:1px solid #ccd2ca}
+.brand{font:600 18px/1.3 'Microsoft YaHei UI',sans-serif;letter-spacing:3px;display:flex;align-items:center;gap:13px}
+.brand small,.cap{display:block;font:600 10px/1.6 Arial,sans-serif;color:var(--soft);letter-spacing:2.4px}
+.brand small{margin-top:3px}
+.meta{gap:14px;letter-spacing:.5px;font-size:13px;color:var(--soft)}
+.meta b{font-weight:500;padding:3px 10px;background:#e2eae6;border-radius:2px;color:#135147}
+h1{font:600 clamp(26px,2.1vw,34px)/1.45 "Microsoft YaHei UI",sans-serif;margin:0;letter-spacing:1px}
+h2{font-size:16px;letter-spacing:.4px;margin:0}
+p{margin:0}
+section{align-items:flex-end;gap:20px;justify-content:space-between;margin:18px 0}
+section p{color:var(--soft);font-size:14px;margin-top:3px}
+.stats{display:flex;gap:22px;align-items:center;margin-bottom:3px}
+.stat{padding-left:18px;border-left:1px solid #d5d8d2;min-width:78px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat b{font:600 25px/1.3 Arial,sans-serif;letter-spacing:-.6px}
+.stat small{margin-left:3px;font-size:13px}
+.stat span,.vals span{display:block;font-size:12px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:minmax(0,2.26fr) minmax(300px,1fr);gap:16px}
+.viewer,.map,.graph{background:#fff;border:1px solid var(--line);border-radius:9px;overflow:hidden;min-width:0}
+video{width:100%;aspect-ratio:16/9;display:block;background:#101b1a;cursor:pointer}
+.controls{gap:14px;padding:11px 16px}
+button,select{font:inherit;background:white;color:var(--ink);cursor:pointer;border:1px solid var(--line);border-radius:5px;padding:6px 12px}
+button:hover,select:hover{background:var(--pale)}
+button:focus-visible,input:focus-visible,select:focus-visible,video:focus-visible{outline:3px solid #d3954c;outline-offset:2px}
+#play{color:white;background:var(--jade);border:0;min-width:84px;height:35px;font-size:14px}
+#play:hover{background:#065b54}
+input{flex:1;min-width:30px;accent-color:var(--jade);cursor:pointer}
+#time{font:14px Consolas,monospace;white-space:nowrap}
+#rate{font-size:13px;padding:4px 5px}
+.quick{gap:8px;flex-wrap:wrap;padding:0 16px 13px}
+.quick button{font-size:13px;line-height:1.35;padding:5px 10px}
+.quick button.active{background:var(--pale);border-color:#8baba0}
+.quick span{margin-left:auto;color:var(--soft);font-size:12px}
+.row{justify-content:space-between;gap:8px}
+.map{padding:16px 18px;display:flex;flex-direction:column}
+.map svg{display:block;width:100%;flex:1;min-height:214px;max-height:438px}
+.map text,.graph text{font-family:"Microsoft YaHei UI",sans-serif;fill:var(--soft)}
+.map .row span,.graph .row span{font-size:12px;color:var(--soft)}
+.vals{border-top:1px solid var(--line);padding:13px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.vals b{font:600 19px/1.45 Arial,sans-serif;white-space:nowrap}
+.vals i{font-style:normal;font-size:12px;color:var(--soft)}
+.graph{margin-top:16px;padding:15px 22px 13px}
+.legend{gap:22px;font-size:13px}
+.legend i{display:inline-block;width:18px;margin:0 7px 4px 0;border-top:3px solid var(--jade)}
+.legend i.body{border-top:2px dashed var(--rust)}
+.graph svg{width:100%;display:block;cursor:crosshair;touch-action:pan-y}
+.graph p{font-size:13px;color:var(--soft)}
+.foot{margin-top:16px;display:flex;gap:18px;justify-content:space-between;align-items:flex-start;color:var(--soft);font-size:13px}
+.foot p{max-width:775px}
+.links{display:flex;gap:15px;flex-wrap:wrap}
+a{color:var(--jade);text-decoration-thickness:1px;text-underline-offset:4px}
+#error{padding:10px;background:#ffe5ce}
+@media(max-width:940px){section{flex-wrap:wrap;gap:12px}.stat b{font-size:21px}.grid{grid-template-columns:minmax(0,1.7fr) minmax(260px,1fr)}.map{padding:12px}.quick span{display:none}.map svg{max-height:300px}.vals b{font-size:17px}.controls{gap:9px;padding:10px}.foot{flex-direction:column}.quick{padding:0 10px 12px}.stats{gap:14px}.stat{padding-left:14px}}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:10px}.map svg{max-height:320px}.map{padding:15px}.meta{font-size:11px}.meta>span{display:none}.brand{font-size:16px}.graph{padding:13px}.graph .row{flex-wrap:wrap;align-items:flex-start}.graph h2{font-size:15px}.graph .legend{gap:12px}.foot{font-size:12px}.vals{grid-template-columns:1fr 1fr}.stats{width:100%;justify-content:space-between;gap:4px}.stat{min-width:0;padding-left:9px}.stat b{font-size:20px}.stat span{font-size:11px}.stat small{font-size:11px}.quick{gap:6px}.quick button{padding:5px 7px;font-size:12px}.controls{gap:7px}#time{font-size:12px}#play{min-width:60px;padding:4px 7px;font-size:13px}#rate{font-size:12px;width:58px}.graph svg{height:136px}section{margin:14px 0}header{padding-top:15px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand"><svg width="48" height="38" viewBox="0 0 48 38" aria-hidden="true">
+ <circle cx="32" cy="10" r="8" fill="#c56038"/><path d="M2 28L17 7L33 28M2 34L17 13L33 34M17 28L28 14L46 34M17 34L28 20L42 36" fill="none" stroke="#135147" stroke-width="2.4" stroke-linejoin="round"/></svg>
+ <div>栖山美术馆<small>QISHAN ART MUSEUM</small></div></div>
+ <div class="meta"><span>Unity 6000.2.9f1　/　S07</span><b>示例回放</b></div>
+</header>
+<section>
+ <div><h1>中庭短走与左转</h1><p>从南口向枫树方向起步，2.40 秒时将目标移到左前方。录制时由模型驱动。</p></div>
+ <div class="stats">
+ <div class="stat"><span>模拟时长</span><b>5.40</b><small>秒</small></div>
+ <div class="stat"><span>实际路程</span><b>3.27</b><small>米</small></div>
+ <div class="stat"><span>路线左偏</span><b>25.1°</b></div>
+ <div class="stat"><span>碰撞标记</span><b>0</b><small>/ 460</small></div>
+ </div>
+</section>
+<div id="error" hidden>无法加载视频，请保留本页与 media、data 的相对位置，或直接打开 walk.mp4。</div>
+<div class="grid">
+ <article class="viewer">
+ <video id="movie" muted playsinline preload="auto" poster="media/start.png" aria-label="第一人称录制，点击播放或暂停" tabindex="0">
+ <source type='video/mp4; codecs="avc1.64001f"' src="media/walk.mp4">
+ <source type='video/webm; codecs="vp9"' src="media/walk.webm">
+ </video>
+ <div class="controls"><button id="play">▶　播放</button>
+ <input id="slider" type="range" aria-label="逐帧定位" min="0" max="200" step="1" value="0">
+ <span id="time">0.000 / 5.400 s</span>
+ <select id="rate" aria-label="播放速度"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option></select>
+ <button id="full" title="全屏" aria-label="全屏播放">⛶</button></div>
+ <div class="quick">
+ <button data-k="0">起步</button><button data-k="8">转速峰值</button>
+ <button data-k="89" title="切换后的首帧，2.403 秒">更换目标</button>
+ <button data-k="120">左转中</button><button data-k="200">末帧</button>
+ <span id="frame">帧 0 / 200</span></div>
+ </article>
+ <aside class="map">
+ <div class="row"><h2>中庭实走轨迹</h2><span>箭头为镜头朝向</span></div>
+ <svg viewBox="0 0 352 348" role="img" aria-label="中庭平面示意，依据 Unity 实位绘制中心轨迹，北朝上">
+ <defs><pattern id="tiles" width="34" height="34" x="6" y="4" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#f6f4ef"/><path d="M0 34V0H34" stroke="#e6e5de" stroke-width="1.3" fill="none"/></pattern></defs>
+ <rect x="40" y="38" width="272" height="272" fill="url(#tiles)"/>
+ <path d="M0 136.6H45V211.4H0M352 136.6H307V211.4H352M134 305H218V348H134" fill="#f6f4ef"/>
+ <path d="M0 136.6H40V38H312V136.6H352M0 211.4H40V310H134V348M352 211.4H312V310H218V348" stroke="#86958a" stroke-width="5" fill="none"/>
+ <g font-size="12"><text x="2" y="179">一号厅</text><text x="313" y="179">二号厅</text>
+ <text x="147" y="335">南口</text><text x="184" y="335">S07</text>
+ <text x="263" y="235">展板</text><text x="68" y="252">切换目标</text><text x="75" y="198">末帧</text>
+ <text x="297" y="22">北 ↑</text><text x="74" y="289" text-anchor="middle">1 m</text></g>
+ <path d="M57 292v6m0-3h34m0-3v6" stroke="#53665e" stroke-width="1.5"/>
+ <rect x="228.2" y="205.8" width="14" height="49.3" rx="2" fill="#c09260"/><path d="M237 230h21" stroke="#9a8e7c"/>
+ <circle cx="176" cy="114.16" r="34.34" fill="#f5e3c7" stroke="#d9af78" stroke-width="3"/>
+ <circle cx="176" cy="114.16" r="26" fill="none" stroke="#d38c68" stroke-dasharray="2 4" stroke-width="3"/>
+ <text x="176" y="119" text-anchor="middle" font-size="12" style="fill:#87401f">枫树</text>
+ <path d="M126 248H154L172 257M106 194H135L148 202" stroke="#879990" fill="none"/>
+ <path id="trace" stroke="#acc6be" stroke-width="4" fill="none" stroke-linejoin="round"/>
+ <path id="done" stroke="#006b62" stroke-width="4.5" fill="none" stroke-linejoin="round"/>
+ <circle cx="176" cy="305.92" r="4.8" fill="white" stroke="#006b62" stroke-width="2"/>
+ <circle id="pivot" r="4.5" fill="#b24b28" stroke="white" stroke-width="1.3"/>
+ <circle id="end" r="4.8" fill="#006b62" stroke="white" stroke-width="1.5"/>
+ <g id="eye"><path d="M0 0L-28 -25A38 38 0 0 1 28 -25Z" fill="#006b62" opacity=".14"/>
+ <path d="M0 -17L9 7L0 4L-9 7Z" fill="#006b62" stroke="white" stroke-width="1.8" stroke-linejoin="round"/></g>
+ </svg>
+ <div class="vals">
+ <div><span>实位 X / Z</span><b id="loc">0.00 / 0.12</b> <i>m</i></div>
+ <div><span>相机线速度</span><b id="speed">—</b> <i>m/s</i></div>
+ <div><span>镜头水平朝向</span><b id="heading">0.0°</b></div>
+ <div><span>相机三维角速度</span><b id="omega">—</b> <i>°/s</i></div>
+ </div>
+ </aside>
+</div>
+
+<article class="graph">
+ <div class="row"><h2>身体参考与镜头的水平朝向</h2><div class="legend"><span><i class="body"></i>H1 身体参考</span><span><i></i>实际镜头</span></div></div>
+ <svg id="chart" viewBox="0 0 1200 142" aria-label="偏航角随模拟时间变化。点击曲线可定位对应帧。"></svg>
+ <p>正北为 0°，向左为负。路线角度取两段起终点连线的方向差。镜头随头姿摆动，起步后 0.216 秒的转速最高，末帧朝向左侧 14.2°。</p>
+</article>
+<div class="foot">
+ <p>W 步行 · MCL8　/　H1　/　R4 V 头姿　·　201 帧，每帧间隔 27 ms。相同输入独立重跑一次，画面逐帧一致。未接入晕动评分器。视频按模拟时钟播放。</p>
+ <div class="links"><a href="media/walk.mp4">原画面</a><a href="data/camera.csv">相机数据</a><a href="data/metrics.json">核验记录</a><a href="README.md">示例说明</a></div>
+</div>
+</main>
+<script src="data/review-data.js"></script>
+<script>
+'use strict';
+const ui = id=>document.getElementById(id), video=ui('movie'), slider=ui('slider'), plot=ui('chart');
+const frames=trial.frames, path=trial.path, quick=[...document.querySelectorAll('[data-k]')];
+const pixel=([x,z])=>[176+34*x,310-34*z], route=path.map(pixel);
+const line=p=>p.map(([x,y],i)=>(i?'L':'M')+x.toFixed(3)+' '+y.toFixed(3)).join(' ');
+ui('trace').setAttribute('d',line(route));
+for (const [id,n] of [['pivot',120],['end',270]]) {
+ ui(id).setAttribute('cx',route[n][0]);ui(id).setAttribute('cy',route[n][1]);
+}
+let width=1200, lastFrame=0;
+const cx=ms=>49+ms/5400*(width-74), cy=a=>37-1.66*a;
+function draw(){
+ width=Math.max(310,Math.round(plot.clientWidth));
+ plot.setAttribute('viewBox','0 0 '+width+' 142');
+ const px=n=>cx(n*1000), text=(x,y,v,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-size="11.5">'+v+'</text>';
+ let parts=[];
+ for (const angle of [15,0,-20,-40]){
+   const y=cy(angle);
+   parts.push('<path d="M49 '+y+'H'+(width-25)+'" stroke="'+(angle===0?'#bacac2':'#e5e8e3')+'"/>',text(39,y+4,angle+'°','end'));
+ }
+ for (const t of [0,1,2,3,4,5.4])parts.push(text(px(t),132,t+' s'));
+ parts.push('<path stroke="#ba7958" stroke-dasharray="3 4" d="M'+px(2.4)+' 9V114"/>',text(px(2.4)+5,19,'2.4 s 换目标','start'));
+ for(const field of [3,4]){
+    const d=line(frames.map(r=>[cx(r[0]),cy(r[field])]));
+    parts.push('<path fill="none" d="'+d+'" stroke-linejoin="round" '+(field===3?'stroke="#b24b28" stroke-width="1.8" stroke-dasharray="5 4"':'stroke="#006b62" stroke-width="2.5"')+'/>');
+ }
+ parts.push('<path id="cursor" d="M0 5V114" stroke="#233c32"/><circle id="here" r="4.4" fill="#006b62" stroke="white" stroke-width="1.5"/>');
+ plot.innerHTML=parts.join(''); sync(lastFrame);
+}
+function sync(k){
+ k=Math.max(0,Math.min(200,k));lastFrame=k;
+ const [ms,x,z,body,world,speed,omega]=frames[k];
+ const point=pixel([x,z]); slider.value=k;
+ ui('time').textContent=(ms/1000).toFixed(3)+' / 5.400 s'; ui('frame').textContent='帧 '+k+' / 200';
+ ui('loc').textContent=x.toFixed(2)+' / '+z.toFixed(2);
+ ui('heading').textContent=world.toFixed(1)+'°';
+ ui('speed').textContent=k?speed.toFixed(2):'—';ui('omega').textContent=k?omega.toFixed(1):'—';
+ ui('done').setAttribute('d',line(route.slice(0,Math.floor(ms/20)+1).concat([point])));
+ ui('eye').setAttribute('transform','translate('+point.join(' ')+') rotate('+world+')');
+ ui('cursor').setAttribute('transform','translate('+cx(ms)+' 0)');
+ ui('here').setAttribute('cx',cx(ms));ui('here').setAttribute('cy',cy(world));
+ quick.forEach(el=>el.classList.toggle('active',+el.dataset.k===k));
+}
+function seek(k){
+ video.pause();k=Math.min(200,Math.max(0,k));
+ video.currentTime=k*.027+.0005;sync(k);
+}
+function toggle(){
+ if(video.paused){if(video.ended||lastFrame===200)video.currentTime=0;video.play().catch(()=>ui('error').hidden=false)}
+ else video.pause();
+}
+video.onclick=ui('play').onclick=toggle;
+video.onplay=()=>ui('play').textContent='Ⅱ　暂停';
+video.onpause=()=>ui('play').textContent='▶　播放';
+video.onended=()=>sync(200);
+video.onerror=()=>ui('error').hidden=false;
+if(video.error)ui('error').hidden=false;
+slider.oninput=()=>seek(+slider.value);
+ui('rate').onchange=e=>video.playbackRate=+e.target.value;
+ui('full').onclick=()=>{if(video.requestFullscreen){video.controls=true;video.requestFullscreen().catch(()=>video.controls=false)}};
+document.onfullscreenchange=()=>{video.controls=!!document.fullscreenElement};
+quick.forEach(b=>b.onclick=()=>seek(+b.dataset.k));
+plot.onclick=e=>{const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(plot.getScreenCTM().inverse());seek(Math.round((pt.x-49)/(width-74)*200))};
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('button,select,input'))return;
+ if(['ArrowLeft','ArrowRight',' '].includes(e.key)){
+  e.preventDefault();if(e.key===' ')toggle();else seek(lastFrame+(e.key==='ArrowLeft'?-1:1));
+ }
+});
+if('requestVideoFrameCallback'in video){
+ const rendered=(t,meta)=>{sync(Math.round(meta.mediaTime/.027));video.requestVideoFrameCallback(rendered)};
+ video.requestVideoFrameCallback(rendered);
+}else video.ontimeupdate=()=>sync(Math.floor((video.currentTime+.0001)/.027));
+window.onresize=draw;draw();
+</script>
+</body></html>
